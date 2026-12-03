@@ -2587,7 +2587,7 @@ modalContent['dubai-mall'] = {
         <div class="modal-booking-section">
             <h5>Temperature: 22�C - Perfect Climate Control</h5>
             <div class="booking-buttons">
-                <a href="https://dubai.platinumlist.net/event-tickets/house-of-hype-dubai-mall" class="btn btn-primary" target="_blank" rel="noopener">Book House of Hype</a>
+                <a href="https://dubai.platinumlist.net/event-tickets/house-of-hype-dubai-mall?ref=yjzkmgy&link=" class="btn btn-primary" target="_blank" rel="noopener">Book House of Hype</a>
                 <a href="https://dubai.platinumlist.net/event-tickets/dubai-ice-rink?ref=yjzkmgy&link=" class="btn btn-secondary" target="_blank" rel="noopener">Ice Rink Tickets</a>
             </div>
         </div>
@@ -2616,8 +2616,8 @@ modalContent['mall-emirates'] = {
         <div class="modal-booking-section">
             <h5>Temperature: 18�C - Real Alpine Climate</h5>
             <div class="booking-buttons">
-                <a href="https://dubai.platinumlist.net/event-tickets/ski-dubai" class="btn btn-primary" target="_blank" rel="noopener">Book Ski Dubai</a>
-                <a href="https://dubai.platinumlist.net/event-tickets/ski-dubai-snow-premium-with-penguin-encounter" class="btn btn-secondary" target="_blank" rel="noopener">Penguin Encounters</a>
+                <a href="https://dubai.platinumlist.net/event-tickets/ski-dubai?ref=yjzkmgy&link=" class="btn btn-primary" target="_blank" rel="noopener">Book Ski Dubai</a>
+                <a href="https://dubai.platinumlist.net/event-tickets/ski-dubai-snow-premium-with-penguin-encounter?ref=yjzkmgy&link=" class="btn btn-secondary" target="_blank" rel="noopener">Penguin Encounters</a>
             </div>
         </div>
 
@@ -2883,8 +2883,8 @@ window.bookExperience = function(platform, experienceId) {
             'skydiving': 'https://dubai.platinumlist.net/attraction/skydive-dubai?ref=yjzkmgy&link=',
             'extreme-water': 'https://dubai.platinumlist.net/attraction/water-sports/jet-ski?ref=yjzkmgy&link=',
             'yacht': 'https://dubai.platinumlist.net/attraction/attractions-yacht-brunches?ref=yjzkmgy&link=',
-            'louvre-abu-dhabi': 'https://abu-dhabi.platinumlist.net/event-tickets/louvre-abu-dhabi-museum-light-and-peace-museum',
-            'yas-island': 'https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world'
+            'louvre-abu-dhabi': 'https://abu-dhabi.platinumlist.net/event-tickets/louvre-abu-dhabi-museum-light-and-peace-museum?ref=yjzkmgy&link=',
+            'yas-island': 'https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world?ref=yjzkmgy&link='
         };
 
         const affiliateUrl = experienceUrls[experienceId];

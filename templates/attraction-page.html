@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- GENERATED FILE: edit data/attractions/$slug.json and run `python scripts/build-attraction-pages.py` -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="$meta_description">
+    <title>$title</title>
+    <link rel="canonical" href="https://uaesurfer.com/$slug.html">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="UAESurfer">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uaesurfer.com/$slug.html">
+    <meta property="og:title" content="$title">
+    <meta property="og:description" content="$meta_description">
+    <meta property="og:image" content="$og_image">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="UAESurfer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="$title">
+    <meta name="twitter:description" content="$meta_description">
+    <meta name="twitter:image" content="$og_image">
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css?v=$css_version">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+$schema_json
+    </script>
+</head>
+<body class="att-page">
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><h1>UAESurfer</h1></a>
+            </div>
+            <nav class="nav">
+                <button class="nav-search-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </button>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#essentials">Travel Info</a></li>
+                    <li><a href="index.html#emirates">Emirates</a></li>
+                    <li><a href="index.html#experiences">Experiences</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="guide-hero">
+        <div class="container">
+            <p class="att-breadcrumb"><a href="index.html">Home</a> / <a href="$emirate_guide_url">$emirate_name</a> / $name</p>
+            <h1>$h1</h1>
+            <p class="hero-subtitle">$subtitle</p>
+            <p class="att-updated">Last updated: $updated_human</p>
+            <p class="pl-hero-cta"><a class="pl-book-btn pl-book-btn--hero" href="$primary_url" target="_blank" rel="sponsored noopener">$cta_top</a></p>
+            <p class="pl-disclosure pl-disclosure--hero">Affiliate link: we earn a commission at no extra cost to you.</p>
+        </div>
+    </section>
+
+    <main class="guide-content">
+        <div class="container att-container">
+
+            <div class="att-answer">
+                <h2>$answer_heading</h2>
+                $answer_html
+            </div>
+
+            <section class="content-section" id="prices">
+                <h2>$name ticket prices</h2>
+                <div class="places-table-wrapper">
+                    <table class="places-table att-price-table">
+                        <thead>
+                            <tr><th>Ticket</th><th>What you get</th><th>Price (from)</th><th></th></tr>
+                        </thead>
+                        <tbody>
+$price_rows
+                        </tbody>
+                    </table>
+                </div>
+                <p class="att-price-note">Prices checked on Platinumlist on <strong>$prices_checked_human</strong>. "From" is the lowest price listed that day; prices change by date and time slot. $price_note</p>
+            </section>
+
+            <section class="content-section" id="which-ticket">
+                <h2>$which_heading</h2>
+$which_html
+            </section>
+$mid_cta
+            <section class="content-section" id="best-time">
+                <h2>Best time to visit</h2>
+$best_time_html
+            </section>
+
+            <section class="content-section" id="getting-there">
+                <h2>How to get there</h2>
+$getting_there_html
+            </section>
+
+            <section class="content-section" id="tips">
+                <h2>Insider tips</h2>
+$tips_html
+            </section>
+
+            <section class="content-section" id="before-you-go">
+                <h2>What to know before you go</h2>
+$before_html
+            </section>
+
+            <section class="content-section att-faq" id="faq">
+                <h2>$name FAQ</h2>
+$faq_html
+            </section>
+$end_cta
+            <section class="related-guides att-related">
+                <h3>Plan the rest of your trip</h3>
+                <div class="att-related-grid">
+$related_html
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>UAESurfer</h3>
+                    <p>Your trusted guide to exploring all 7 emirates of the UAE with insider knowledge and practical tips.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#experiences">Experiences</a></li>
+                        <li><a href="index.html#emirates">Emirates</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>UAE Guides</h4>
+                    <ul>
+                        <li><a href="dubai-travel-guide.html">Dubai Guide</a></li>
+                        <li><a href="abu-dhabi-travel-guide.html">Abu Dhabi Guide</a></li>
+                        <li><a href="visa-requirements.html">Visa Requirements</a></li>
+                        <li><a href="alcohol-laws-uae.html">Alcohol Laws</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; UAESurfer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="search.js"></script>
+</body>
+</html>

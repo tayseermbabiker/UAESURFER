@@ -2,6 +2,12 @@
 (function () {
   var SEARCH_INDEX = [
     {
+      url: 'burj-khalifa-tickets.html',
+      title: 'Burj Khalifa Tickets & Prices',
+      description: 'Burj Khalifa ticket prices: Level 124/125 vs Level 148 vs VIP lounge, best time slot, entrance location and tips.',
+      keywords: 'burj khalifa tickets price entry fee at the top 124 125 148 observation deck sunset dubai mall'
+    },
+    {
       url: 'visa-requirements.html',
       title: 'UAE Visa & Entry Requirements',
       description: '100+ nationalities get free visa on arrival to the UAE including US, UK and EU. Full list of visa-free countries, tourist visa costs, overstay fines and how to apply.',

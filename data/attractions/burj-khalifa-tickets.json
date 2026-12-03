@@ -1,0 +1,124 @@
+{
+  "slug": "burj-khalifa-tickets",
+  "name": "Burj Khalifa",
+  "title": "Burj Khalifa Tickets 2027: Prices, Which Ticket to Buy & Tips",
+  "h1": "Burj Khalifa Tickets 2027",
+  "subtitle": "Ticket prices, Level 124/125 vs Level 148, and how to pick the right time slot",
+  "meta_description": "Burj Khalifa ticket prices checked December 2026: Level 124/125 from AED 161, Level 148 from AED 448.75. Which ticket to buy, best time to go and tips.",
+  "og_image": "https://uaesurfer.com/images/hero-skyline.jpg",
+  "emirate_name": "Dubai",
+  "emirate_guide_url": "dubai-travel-guide.html",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "prices_checked": "2026-12-03",
+  "cta_top": "Check Burj Khalifa ticket prices",
+
+  "answer_heading": "How much are Burj Khalifa tickets?",
+  "answer": [
+    "The cheapest way up is the <strong>At the Top Silver</strong> ticket (Levels 124 and 125), from <strong>AED 161 for adults</strong> and <strong>AED 127 for children aged 3 to 8</strong> on Platinumlist when we checked. <strong>Gold</strong> adds the Level 148 lounge and starts at <strong>AED 448.75</strong>. The top tier, <strong>Platinum</strong>, takes you to the VIP lounge on Levels 152 to 154 from <strong>AED 769</strong>.",
+    "Afternoon and sunset slots cost more than early-morning and late-evening ones, so the time you pick changes the price as much as the level does."
+  ],
+
+  "tickets": [
+    {"name": "Silver (Levels 124 &amp; 125)", "includes": "Standard entry to the two main observation decks, with telescopes", "price": "Adult AED 161<br>Child (3-8) AED 127", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top"},
+    {"name": "Silver Fast Track", "includes": "Levels 124 &amp; 125 with priority entry, so you skip the main queue", "price": "AED 323", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-burj-khalifa-124th-125th-floor-fast-track-access"},
+    {"name": "Gold (Level 148)", "includes": "Levels 124, 125 and 148: guest ambassador, SKY lounge and terrace with refreshments", "price": "AED 448.75", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-burj-khalifa-sky-level-148"},
+    {"name": "Platinum (Levels 152-154)", "includes": "VIP lounge at 585 m with drinks, canapes and priority entry", "price": "AED 769", "url": "https://dubai.platinumlist.net/event-tickets/the-vip-lounge-at-the-top-level-152-153-154"},
+    {"name": "Silver + Dubai Aquarium", "includes": "Levels 124 &amp; 125 plus Dubai Aquarium &amp; Underwater Zoo in the same mall", "price": "AED 343", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-dubai-aquarium"},
+    {"name": "Gold + Sky Views", "includes": "Levels 124, 125 and 148 plus the Sky Views Observatory next door", "price": "AED 633", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-burj-khalifa-att-sky-148-sky-views"}
+  ],
+  "price_note": "Silver is the only ticket with a published child rate on Platinumlist; for the others, select your date to see child pricing.",
+
+  "which_heading": "Level 124/125 vs Level 148: which ticket should you buy?",
+  "which": [
+    {"h3": "Silver (124/125): right for most visitors"},
+    "Level 124 sits about 452 metres up, and the view over Downtown, the Dubai Fountain and the coast is the same view most people come for. If this is your first visit and you are watching the budget, Silver is the one to book. Pick an early-morning or late-evening slot to keep the price down.",
+    {"h3": "Gold (148): worth it if queues and crowds bother you"},
+    "Level 148 is around 555 metres up, but the bigger difference is the experience: a guest ambassador takes you through, the lounge is far quieter than the main deck, and refreshments are included. It costs roughly three times Silver, so it makes sense for a special occasion or if you hate crowds.",
+    {"h3": "Platinum (152-154): a luxury add-on, not a better view"},
+    "The VIP lounge is the highest point visitors can reach, but you are paying for the lounge, drinks and service rather than a dramatically different view. Book it as a treat, not for the photos.",
+    {"h3": "Fast Track and combos"},
+    "Fast Track roughly doubles the Silver price to skip the queue. That is worth it at sunset in peak season, but rarely in the morning. If you are visiting Dubai Aquarium anyway, the Silver + Aquarium combo is the simplest way to do both in one trip to Dubai Mall."
+  ],
+  "mid_cta": {
+    "title": "Compare Burj Khalifa tickets",
+    "note": "Prices change by date and time slot. Select your date on Platinumlist to see the exact price.",
+    "links": [
+      {"label": "Silver: Levels 124 &amp; 125", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top"},
+      {"label": "Gold: Level 148", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-burj-khalifa-sky-level-148"},
+      {"label": "Platinum: VIP lounge", "url": "https://dubai.platinumlist.net/event-tickets/the-vip-lounge-at-the-top-level-152-153-154"}
+    ]
+  },
+
+  "best_time": [
+    "Sunset is the most popular and most expensive slot. In December and January the sun sets at around 5:30pm, moving towards 6:15pm by March. Book a slot about 45 minutes before sunset and you will see the city in daylight, at sunset and lit up at night in one visit.",
+    "Platinumlist lists the peak period for Silver tickets as 1pm to 7pm. Before 12:30pm and after 7:30pm are the cheaper off-peak windows, and early mornings are usually the quietest with the clearest air.",
+    "Avoid hazy or dusty days if your dates are flexible: visibility drops a lot. In peak season (December to March), book sunset slots several days ahead."
+  ],
+
+  "getting_there": [
+    "The entrance to At the Top is inside <strong>The Dubai Mall</strong>, on the lower ground (LG) floor, opposite the food court. You do not enter from the tower itself.",
+    [
+      "<strong>Metro:</strong> Red Line to Burj Khalifa/Dubai Mall station, then follow the air-conditioned walkway into the mall.",
+      "<strong>Taxi:</strong> ask for Dubai Mall. Every driver knows it.",
+      "<strong>Car:</strong> park in The Dubai Mall car parks and follow signs to At the Top on the LG floor."
+    ],
+    "Allow 15 to 20 minutes to walk from the metro or car park to the entrance. Dubai Mall is huge."
+  ],
+
+  "tips": [
+    [
+      "Arrive 15 to 20 minutes before your time slot. Entry is timed and the security check takes a few minutes.",
+      "Time your visit so you can watch the Dubai Fountain show from above. Evening shows run every 30 minutes, and Level 124 has the best angle.",
+      "The outdoor terrace on Level 124 has no glass reflection, so go there for photos.",
+      "Wear dark clothes if you want to photograph through the glass: light colours reflect in the windows.",
+      "After you come down, walk out to the fountain lake for the show at ground level. It is free."
+    ]
+  ],
+
+  "before_you_go": [
+    [
+      "<strong>Tickets are non-refundable</strong> once bought, so check your date and time slot carefully.",
+      "Bring <strong>photo ID</strong> (passport or Emirates ID).",
+      "No food, drinks, glassware or alcohol can be taken in.",
+      "<strong>Dress code:</strong> casual is fine, but no beachwear.",
+      "The At the Top experience is <strong>wheelchair accessible</strong>.",
+      "Plan on <strong>about two hours</strong> including queues, the exhibition and time on the decks."
+    ]
+  ],
+
+  "faq": [
+    {"q": "How much is a Burj Khalifa ticket?", "a": "On Platinumlist on 3 December 2026, the Silver ticket (Levels 124 and 125) started at AED 161 for adults and AED 127 for children aged 3 to 8. Gold (Level 148) started at AED 448.75 and Platinum (Levels 152 to 154) at AED 769. Prices vary by date and time slot."},
+    {"q": "Is there an entry fee to go inside Burj Khalifa?", "a": "Visiting Dubai Mall and walking around the base of the tower and the fountain is free. To go up to any of the observation decks you need an At the Top ticket. The cheapest is Silver, for Levels 124 and 125."},
+    {"q": "Is Level 148 worth it compared with Level 124?", "a": "For most first-time visitors, Level 124 gives the classic view at a third of the price. Level 148 is worth it if you want a quieter, guided experience with lounge access and refreshments, or for a special occasion."},
+    {"q": "What is the best time to visit Burj Khalifa?", "a": "Book about 45 minutes before sunset to see the city by day, at sunset and at night in one visit. That slot costs the most. For the lowest price and the fewest crowds, go early in the morning or after 7:30pm."},
+    {"q": "How long does the Burj Khalifa visit take?", "a": "Plan on about two hours, including security, the exhibition, the lift ride and time on the observation decks."},
+    {"q": "Are Burj Khalifa tickets refundable?", "a": "No. At the Top tickets are non-refundable once purchased, so double-check your date and time slot before paying."},
+    {"q": "Where is the Burj Khalifa entrance?", "a": "The At the Top entrance is on the lower ground floor of The Dubai Mall, opposite the food court. The nearest metro station is Burj Khalifa/Dubai Mall on the Red Line."}
+  ],
+
+  "end_cta": {
+    "title": "Ready to book?",
+    "note": "Book through Platinumlist and pick your time slot. Sunset slots sell out first in December to March.",
+    "links": [
+      {"label": "Book Silver (124/125)", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top"},
+      {"label": "Book Gold (148)", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-burj-khalifa-sky-level-148"},
+      {"label": "Burj Khalifa + Aquarium combo", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top-dubai-aquarium"}
+    ]
+  },
+
+  "related": [
+    {"url": "dubai-travel-guide.html", "title": "Dubai Travel Guide", "blurb": "Where to stay, what to do and a 3-day itinerary"},
+    {"url": "museum-of-the-future-tickets.html", "title": "Museum of the Future Tickets", "blurb": "Prices, time slots and what is inside"},
+    {"url": "dubai-frame-tickets.html", "title": "Dubai Frame Tickets", "blurb": "Old and new Dubai from the sky bridge"},
+    {"url": "dubai-miracle-garden-tickets.html", "title": "Dubai Miracle Garden Tickets", "blurb": "Winter-only flower park: prices and tips"},
+    {"url": "desert-safari-dubai.html", "title": "Desert Safari Dubai", "blurb": "Morning vs evening vs overnight"},
+    {"url": "weather-guide-uae.html", "title": "UAE Weather Guide", "blurb": "Best months for clear skyline views"}
+  ],
+
+  "search": {
+    "title": "Burj Khalifa Tickets & Prices",
+    "description": "Burj Khalifa ticket prices: Level 124/125 vs Level 148 vs VIP lounge, best time slot, entrance location and tips.",
+    "keywords": "burj khalifa tickets price entry fee at the top 124 125 148 observation deck sunset dubai mall"
+  }
+}

@@ -6360,3 +6360,31 @@ img[loading="lazy"].loaded {
     .pl-book { padding: 18px 16px; }
     .pl-book-btn { flex: 1 1 100%; text-align: center; }
 }
+
+/* ===== Attraction ticket guide pages (generated, Dec 2026) ===== */
+.att-container { max-width: 900px; }
+.att-breadcrumb { font-size: 0.85rem; margin: 0 0 10px; opacity: 0.9; }
+.att-breadcrumb a { color: #fff; text-decoration: underline; }
+.att-updated { color: #faad14; font-size: 14px; margin-top: 10px; }
+.att-answer { background: #fff; border: 2px solid #7C8BD4; border-radius: 16px; padding: 1.75rem 2rem; margin: 2rem 0; box-shadow: 0 4px 16px rgba(124, 139, 212, 0.12); }
+.att-answer h2 { margin: 0 0 0.75rem; font-size: 1.4rem; }
+.att-answer p { margin: 0 0 0.75rem; line-height: 1.75; }
+.att-answer p:last-child { margin-bottom: 0; }
+.att-price-table td { vertical-align: middle; }
+.att-price { font-weight: 700; color: #3d2a5c; white-space: nowrap; }
+.att-row-btn { display: inline-block; padding: 7px 14px; border-radius: 50px; background: #764ba2; color: #fff !important; font-size: 0.85rem; font-weight: 600; text-decoration: none !important; white-space: nowrap; }
+.att-row-btn:hover { background: #5a3d8a; }
+.att-price-note { font-size: 0.9rem; color: #666; margin-top: 12px; }
+.att-faq-item { border: 1px solid #e4dcf0; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; background: #fff; }
+.att-faq-item summary { cursor: pointer; font-weight: 600; color: #333; }
+.att-faq-item p { margin: 10px 0 0; line-height: 1.7; }
+.att-related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.att-related .guide-link-card { display: block; padding: 1.1rem 1.25rem; background: #fff; border-radius: 12px; text-decoration: none; border: 1px solid #e0e7ff; }
+.att-related .guide-link-card strong { display: block; color: #6b4c96; margin-bottom: 0.25rem; }
+.att-related .guide-link-card span { color: #666; font-size: 0.9rem; }
+.att-todo { background: #fff3cd; color: #8a6d3b; padding: 0 4px; border-radius: 4px; }
+@media (max-width: 768px) {
+    .att-related-grid { grid-template-columns: 1fr; }
+    .att-answer { padding: 1.25rem; }
+    .att-price-table th:nth-child(2), .att-price-table td:nth-child(2) { display: none; }
+}

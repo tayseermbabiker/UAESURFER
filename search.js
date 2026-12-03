@@ -2,6 +2,24 @@
 (function () {
   var SEARCH_INDEX = [
     {
+      url: 'dubai-miracle-garden-tickets.html',
+      title: 'Dubai Miracle Garden Tickets & Prices',
+      description: 'Dubai Miracle Garden ticket prices, combo deals, opening hours and how to get there by metro and bus.',
+      keywords: 'miracle garden tickets price entry fee flowers butterfly garden al barsha emirates a380 opening hours season'
+    },
+    {
+      url: 'dubai-frame-tickets.html',
+      title: 'Dubai Frame Tickets & Prices',
+      description: 'Dubai Frame ticket prices, opening hours, best time to visit, combo tickets and how to get there.',
+      keywords: 'dubai frame tickets price entry fee zabeel park sky bridge glass floor opening hours'
+    },
+    {
+      url: 'desert-safari-dubai.html',
+      title: 'Desert Safari Dubai: Prices & Which to Book',
+      description: 'Desert safari Dubai prices: morning vs evening vs overnight, what is included, pickup, and tips for first-timers.',
+      keywords: 'desert safari dubai price morning evening overnight dune bashing camel bbq dinner camp sandboarding red dunes'
+    },
+    {
       url: 'burj-khalifa-tickets.html',
       title: 'Burj Khalifa Tickets & Prices',
       description: 'Burj Khalifa ticket prices: Level 124/125 vs Level 148 vs VIP lounge, best time slot, entrance location and tips.',

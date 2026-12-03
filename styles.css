@@ -6371,7 +6371,7 @@ img[loading="lazy"].loaded {
 .att-answer p { margin: 0 0 0.75rem; line-height: 1.75; }
 .att-answer p:last-child { margin-bottom: 0; }
 .att-price-table td { vertical-align: middle; }
-.att-price { font-weight: 700; color: #3d2a5c; white-space: nowrap; }
+.att-price { font-weight: 700; color: #3d2a5c; min-width: 120px; }
 .att-row-btn { display: inline-block; padding: 7px 14px; border-radius: 50px; background: #764ba2; color: #fff !important; font-size: 0.85rem; font-weight: 600; text-decoration: none !important; white-space: nowrap; }
 .att-row-btn:hover { background: #5a3d8a; }
 .att-price-note { font-size: 0.9rem; color: #666; margin-top: 12px; }

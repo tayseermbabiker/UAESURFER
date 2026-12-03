@@ -19,7 +19,7 @@ from string import Template
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "attractions"
 TEMPLATE = ROOT / "templates" / "attraction-page.html"
-CSS_VERSION = "122"
+CSS_VERSION = "123"
 AFF = "ref=yjzkmgy&link="
 MAX_PRICE_AGE_DAYS = 45
 TODAY = datetime.date.today()

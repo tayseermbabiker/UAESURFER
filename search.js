@@ -2,6 +2,12 @@
 (function () {
   var SEARCH_INDEX = [
     {
+      url: 'global-village-tickets.html',
+      title: 'Global Village Tickets & Prices',
+      description: 'Global Village ticket prices for Season 31, opening hours, free entry rules, Tuesday family day and bus routes.',
+      keywords: 'global village tickets price entry fee season 31 opening hours pavilions stunt show fireworks bus 102 103 104 106 tuesday family'
+    },
+    {
       url: 'dubai-miracle-garden-tickets.html',
       title: 'Dubai Miracle Garden Tickets & Prices',
       description: 'Dubai Miracle Garden ticket prices, combo deals, opening hours and how to get there by metro and bus.',

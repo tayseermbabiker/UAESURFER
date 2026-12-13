@@ -2,6 +2,12 @@
 (function () {
   var SEARCH_INDEX = [
     {
+      url: 'things-to-do-in-dubai.html',
+      title: 'Things to Do in Dubai',
+      description: 'The best things to do in Dubai: icons, old Dubai, desert, theme parks, beaches, free things and day trips.',
+      keywords: 'things to do in dubai attractions activities what to do free kids night first time itinerary best places visit'
+    },
+    {
       url: 'global-village-tickets.html',
       title: 'Global Village Tickets & Prices',
       description: 'Global Village ticket prices for Season 31, opening hours, free entry rules, Tuesday family day and bus routes.',

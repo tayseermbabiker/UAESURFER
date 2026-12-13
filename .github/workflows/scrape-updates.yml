@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   scrape:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # 26.04 breaks Playwright (failed Nov 5 - Dec 12 2026)
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4

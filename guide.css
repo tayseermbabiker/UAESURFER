@@ -335,14 +335,14 @@ body.guide .g-day-panel {
 }
 html.g-js body.guide .g-day-title { display: none; }
 body.guide .g-day-title { font: 700 17px 'Plus Jakarta Sans', sans-serif; margin: 0 0 10px; color: var(--teal); }
-body.guide .g-slots { display: grid; grid-template-columns: repeat(3, 1fr); }
+body.guide .g-slots { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
 body.guide .g-slots > div { padding: 4px 18px; border-left: 1px solid var(--sand-border); }
 body.guide .g-slots > div:first-child { border-left: 0; padding-left: 0; }
 body.guide .g-slots strong { display: block; font: 700 16px 'Fraunces', Georgia, serif; color: var(--ink); margin-bottom: 4px; }
 body.guide .g-slots p { margin: 0; font-size: 14.5px; }
 @media (max-width: 700px) {
     html.g-js body.guide .g-days { grid-template-columns: 1fr; }
-    body.guide .g-slots { grid-template-columns: 1fr; gap: 12px; }
+    body.guide .g-slots { grid-auto-flow: row; grid-template-columns: 1fr; gap: 12px; }
     body.guide .g-slots > div { border-left: 0; padding: 0; }
 }
 

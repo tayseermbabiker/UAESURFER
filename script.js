@@ -3117,6 +3117,7 @@ window.showDining = function(category, targetElement) {
 
     // Show dining content
     const contentDiv = document.getElementById('dining-content');
+    if (!contentDiv) return; // pages without the dining section (e.g. emirate guides)
     const categoryData = diningCategories[category];
 
     if (categoryData) {

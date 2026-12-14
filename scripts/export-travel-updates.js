@@ -19,12 +19,24 @@ async function exportUpdates() {
     .select({
       filterByFormula: '{is_active} = TRUE()',
       sort: [{ field: 'published_date', direction: 'desc' }],
-      maxRecords: 5,
+      maxRecords: 60, // read more, keep only travel-relevant ones below
       fields: ['headline', 'summary', 'source_name', 'category', 'published_date'],
     })
     .all();
 
-  const updates = records.map(rec => ({
+  // Ticker is for visitors: keep The National's travel section, and only WAM items that
+  // mention travel topics (drops e.g. tax forums, diplomatic congratulations).
+  const TRAVEL_RE = /\b(touris\w*|travel\w*|visitors?|flights?|airlines?|airports?|Emirates airline|Etihad|flydubai|Air Arabia|visas?|passports?|hotels?|resorts?|festival\w*|museums?|Louvre|exhibitions?|concerts?|events?|season|holidays?|long weekend|beach\w*|desert|safari|parks?|metro|RTA|tram|bus(es)?|taxis?|roads?|traffic|weather|rain|fog|storm|temperatures?|heat|New Year|fireworks|Global Village|Expo|island|heritage|souq|souk|mall|attractions?|theme park|cruise)\b/i;
+  const NOT_TRAVEL_RE = /\b(congratulat\w*|condolences?|Freezone|summit|forum|charity|aid programmes?|investment|oil|tax)\b/i;
+  const relevant = records
+    .filter(rec => {
+      const h = rec.get('headline') || '';
+      if (rec.get('source_name') === 'The National') return true;
+      return TRAVEL_RE.test(h) && !NOT_TRAVEL_RE.test(h);
+    })
+    .slice(0, 5);
+
+  const updates = relevant.map(rec => ({
     id: rec.id,
     headline: rec.get('headline') || '',
     summary: rec.get('summary') || '',
@@ -55,7 +67,7 @@ async function exportUpdates() {
     JSON.stringify(output)
   );
 
-  console.log(`Exported ${records.length} active updates (${updates.length} total with tips) to travel-updates.json`);
+  console.log(`Exported ${relevant.length} of ${records.length} active updates (${updates.length} total with tips) to travel-updates.json`);
 }
 
 exportUpdates().catch(err => {

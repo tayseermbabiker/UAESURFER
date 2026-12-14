@@ -108,8 +108,13 @@ async function fetchWhatsOn() {
   const parser = new XMLParser({ ignoreAttributes: false, isArray: (name) => name === 'item' || name === 'category' });
   const feed = parser.parse(xml);
 
+  // whatson.ae also publishes local news (parking rules, TV shows, property). Keep things to do.
+  const NEWS_CATS = ['news', 'celebrities', 'property', 'business', 'opinion', 'competitions', 'win', 'residents'];
+  const catNames = item => (Array.isArray(item.category) ? item.category : [item.category || ''])
+    .map(c => stripHtml(typeof c === 'string' ? c : (c?.['#text'] || '')).toLowerCase());
   return (feed?.rss?.channel?.item || [])
     .filter(item => !isExcluded(item.title))
+    .filter(item => !catNames(item).some(c => NEWS_CATS.includes(c)))
     .slice(0, 12)
     .map(item => {
       const cats = (Array.isArray(item.category) ? item.category : [item.category || ''])

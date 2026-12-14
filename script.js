@@ -540,7 +540,7 @@ const modalContent = {
                         <h5>Peak Season (Nov-Mar)</h5>
                         <div class="season-badge best">Best Weather</div>
                         <ul>
-                            <li><strong>Temperature:</strong> 20-30�C (68-86�F)</li>
+                            <li><strong>Temperature:</strong> 20-30°C (68-86°F)</li>
                             <li><strong>Humidity:</strong> Low and comfortable</li>
                             <li><strong>Rainfall:</strong> Minimal</li>
                             <li><strong>Crowds:</strong> High tourist season</li>
@@ -551,7 +551,7 @@ const modalContent = {
                         <h5>Shoulder Season (Apr-May, Oct)</h5>
                         <div class="season-badge good">Good Balance</div>
                         <ul>
-                            <li><strong>Temperature:</strong> 25-35�C (77-95�F)</li>
+                            <li><strong>Temperature:</strong> 25-35°C (77-95°F)</li>
                             <li><strong>Humidity:</strong> Moderate</li>
                             <li><strong>Rainfall:</strong> Rare</li>
                             <li><strong>Crowds:</strong> Fewer tourists</li>
@@ -562,7 +562,7 @@ const modalContent = {
                         <h5>Summer (Jun-Sep)</h5>
                         <div class="season-badge challenging">Very Hot</div>
                         <ul>
-                            <li><strong>Temperature:</strong> 35-45�C (95-113�F)</li>
+                            <li><strong>Temperature:</strong> 35-45°C (95-113°F)</li>
                             <li><strong>Humidity:</strong> Very high (80%+)</li>
                             <li><strong>Rainfall:</strong> Occasional storms</li>
                             <li><strong>Crowds:</strong> Lowest tourist numbers</li>
@@ -1231,7 +1231,7 @@ const modalContent = {
             <div class="experience-highlights">
                 <div class="highlight-card">
                     <h5>World's Tallest Building</h5>
-                    <p>Visit the iconic 828-meter skyscraper with breathtaking 360� views from levels 124, 125, and exclusive level 148</p>
+                    <p>Visit the iconic 828-meter skyscraper with breathtaking 360° views from levels 124, 125, and exclusive level 148</p>
                 </div>
                 <div class="highlight-card">
                     <h5>Dubai Mall Experience</h5>
@@ -1286,7 +1286,7 @@ const modalContent = {
 
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -1508,7 +1508,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -1575,7 +1575,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -1632,7 +1632,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -1689,7 +1689,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -1747,7 +1747,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -1965,7 +1965,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -2023,7 +2023,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -2081,7 +2081,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -2139,7 +2139,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -2184,7 +2184,7 @@ const modalContent = {
                     <div class="logistics-card">
                         <h5>Best Time</h5>
                         <p><strong>Cool Season:</strong> Nov-Mar<br>
-                        <strong>Mountain Weather:</strong> 10�C cooler<br>
+                        <strong>Mountain Weather:</strong> 10°C cooler<br>
                         <strong>Adventure Season:</strong> Oct-Apr</p>
                     </div>
                     <div class="logistics-card">
@@ -2197,7 +2197,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -2255,7 +2255,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     },
@@ -2313,7 +2313,7 @@ const modalContent = {
             </div>
 
             <div class="modal-guide-hint">
-                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% � at no extra cost to you, it also helps us keep this guide running</p>
+                <p><strong>Pro tip:</strong> Book through our Partner links to enjoy discounts of up to 25% — at no extra cost to you, it also helps us keep this guide running</p>
             </div>
         `
     }
@@ -2425,7 +2425,7 @@ const diningCategories = {
             <div class="modal-section">
                 <h4>Summer Benefits</h4>
                 <ul class="simple-included-list">
-                    <li>Constant 22�C climate control & premium air conditioning</li>
+                    <li>Constant 22°C climate control & premium air conditioning</li>
                     <li>Metro-connected access & covered walkways</li>
                     <li>Stroller-friendly pathways & baby changing facilities</li>
                     <li>Family prayer rooms & kids play areas</li>
@@ -2450,7 +2450,7 @@ const diningCategories = {
             <div class="experience-highlights">
                 <div class="highlight-card">
                     <h5>Ski Dubai</h5>
-                    <p>Real snow skiing and snowboarding in 18�C alpine conditions</p>
+                    <p>Real snow skiing and snowboarding in 18°C alpine conditions</p>
                 </div>
                 <div class="highlight-card">
                     <h5>Penguin Encounters</h5>
@@ -2474,7 +2474,7 @@ const diningCategories = {
 
             <div class="modal-section">
                 <h4>Climate & Comfort</h4>
-                <p><strong>Temperature:</strong> Main mall 20�C, Ski Dubai 18�C</p>
+                <p><strong>Temperature:</strong> Main mall 20°C, Ski Dubai 18°C</p>
                 <p><strong>Clothing:</strong> Winter gear provided for snow activities</p>
                 <p><strong>Summer Special:</strong> 40% off ski packages during peak heat season</p>
             </div>
@@ -2514,7 +2514,7 @@ const diningCategories = {
 
             <div class="modal-section">
                 <h4>Facilities</h4>
-                <p><strong>Temperature:</strong> Consistent 20�C throughout all courts</p>
+                <p><strong>Temperature:</strong> Consistent 20°C throughout all courts</p>
                 <p><strong>Accessibility:</strong> Metro-connected with covered walkways</p>
                 <p><strong>Summer Offer:</strong> 25% off cinema tickets and dining combos</p>
             </div>
@@ -2554,7 +2554,7 @@ const diningCategories = {
 
             <div class="modal-section">
                 <h4>Location Benefits</h4>
-                <p><strong>Temperature:</strong> 21�C with sea breeze circulation</p>
+                <p><strong>Temperature:</strong> 21°C with sea breeze circulation</p>
                 <p><strong>Views:</strong> Direct Marina and yacht views from dining areas</p>
                 </div>
 
@@ -2585,7 +2585,7 @@ modalContent['dubai-mall'] = {
         </div>
 
         <div class="modal-booking-section">
-            <h5>Temperature: 22�C - Perfect Climate Control</h5>
+            <h5>Temperature: 22°C - Perfect Climate Control</h5>
             <div class="booking-buttons">
                 <a href="https://dubai.platinumlist.net/event-tickets/house-of-hype-dubai-mall?ref=yjzkmgy&link=" class="btn btn-primary" target="_blank" rel="noopener">Book House of Hype</a>
                 <a href="https://dubai.platinumlist.net/event-tickets/dubai-ice-rink?ref=yjzkmgy&link=" class="btn btn-secondary" target="_blank" rel="noopener">Ice Rink Tickets</a>
@@ -2601,7 +2601,7 @@ modalContent['mall-emirates'] = {
         <div class="experience-highlights">
             <div class="highlight-card">
                 <h5>Ski Dubai</h5>
-                <p>Real snow skiing and snowboarding in 18�C alpine conditions</p>
+                <p>Real snow skiing and snowboarding in 18°C alpine conditions</p>
             </div>
             <div class="highlight-card">
                 <h5>Penguin Encounters</h5>
@@ -2614,7 +2614,7 @@ modalContent['mall-emirates'] = {
         </div>
 
         <div class="modal-booking-section">
-            <h5>Temperature: 18�C - Real Alpine Climate</h5>
+            <h5>Temperature: 18°C - Real Alpine Climate</h5>
             <div class="booking-buttons">
                 <a href="https://dubai.platinumlist.net/event-tickets/ski-dubai?ref=yjzkmgy&link=" class="btn btn-primary" target="_blank" rel="noopener">Book Ski Dubai</a>
                 <a href="https://dubai.platinumlist.net/event-tickets/ski-dubai-snow-premium-with-penguin-encounter?ref=yjzkmgy&link=" class="btn btn-secondary" target="_blank" rel="noopener">Penguin Encounters</a>
@@ -2643,7 +2643,7 @@ modalContent['ibn-battuta'] = {
         </div>
 
         <div class="modal-booking-section">
-            <h5>Temperature: 20�C - Cultural Comfort | Free Entry</h5>
+            <h5>Temperature: 20°C - Cultural Comfort | Free Entry</h5>
         </div>
 
         <div class="modal-guide-hint">
@@ -2671,7 +2671,7 @@ modalContent['marina-mall'] = {
         </div>
 
         <div class="modal-booking-section">
-            <h5>Temperature: 21�C - Marina Breeze | Free Entry</h5>
+            <h5>Temperature: 21°C - Marina Breeze | Free Entry</h5>
         </div>
 
         <div class="modal-guide-hint">
@@ -2964,21 +2964,21 @@ window.showHeatCategory = function(category, targetElement) {
                 {
                     name: 'Dubai Mall',
                     features: ['Worlds largest aquarium', 'VR Park gaming', 'Ice rink skating', 'Fashion Avenue luxury'],
-                    temp: '22�C',
+                    temp: '22°C',
                     discount: '30% OFF',
                     highlight: 'Aquarium + VR + Ice Rink'
                 },
                 {
                     name: 'Mall of the Emirates',
                     features: ['Ski Dubai snow experience', 'Luxury brand outlets', 'Cinema complex', 'Family entertainment'],
-                    temp: '18�C',
+                    temp: '18°C',
                     discount: '40% OFF',
                     highlight: 'Sub-zero Alpine Experience'
                 },
                 {
                     name: 'City Centre Mirdif',
                     features: ['Exclusive beach clubs', 'Premium shopping', 'Family zones', 'Covered walkways'],
-                    temp: '20�C',
+                    temp: '20°C',
                     discount: '25% OFF',
                     highlight: 'Beach Club Access'
                 }
@@ -2991,21 +2991,21 @@ window.showHeatCategory = function(category, targetElement) {
                 {
                     name: 'Louvre Abu Dhabi',
                     features: ['World-class art collection', 'Saadiyat Cultural District', 'Interactive exhibits', 'Educational programs'],
-                    temp: '21�C',
+                    temp: '21°C',
                     discount: '35% OFF',
                     highlight: 'Global Art Masterpieces'
                 },
                 {
                     name: 'Museum of the Future',
                     features: ['Futuristic exhibitions', 'Interactive technology', 'Climate innovation', 'Space exploration'],
-                    temp: '23�C',
+                    temp: '23°C',
                     discount: '20% OFF',
                     highlight: 'Tomorrows Technology Today'
                 },
                 {
                     name: 'Dubai Opera',
                     features: ['World-class performances', 'Cultural events', 'Premium dining', 'Architectural marvel'],
-                    temp: '22�C',
+                    temp: '22°C',
                     discount: '50% OFF',
                     highlight: 'Live Cultural Performances'
                 }
@@ -3018,21 +3018,21 @@ window.showHeatCategory = function(category, targetElement) {
                 {
                     name: 'Ski Dubai',
                     features: ['Sub-zero alpine experience', 'Penguin encounters', 'Snow activities', 'Winter sports'],
-                    temp: '-4�C',
+                    temp: '-4°C',
                     discount: '45% OFF',
                     highlight: 'Real Snow in the Desert'
                 },
                 {
                     name: 'CLYMB Abu Dhabi',
                     features: ['Indoor climbing walls', 'Skydiving simulator', 'Adventure courses', 'Fitness challenges'],
-                    temp: '19�C',
+                    temp: '19°C',
                     discount: '30% OFF',
                     highlight: 'Worlds Largest Climbing Wall'
                 },
                 {
                     name: 'Bounce Dubai',
                     features: ['Trampoline parks', 'Ninja courses', 'Basketball zones', 'Family activities'],
-                    temp: '20�C',
+                    temp: '20°C',
                     discount: '35% OFF',
                     highlight: 'Ultimate Trampoline Experience'
                 }
@@ -3732,7 +3732,7 @@ async function fetchWeatherData() {
         const tempElement = widget.querySelector('.temp');
 
         if (!cityCoordinates[city]) {
-            tempElement.textContent = '--�';
+            tempElement.textContent = '--°';
             widget.classList.add('error');
             continue;
         }
@@ -3749,7 +3749,7 @@ async function fetchWeatherData() {
             if (response.ok) {
                 const data = await response.json();
                 const temperature = Math.round(data.main.temp);
-                tempElement.textContent = `${temperature}�C`;
+                tempElement.textContent = `${temperature}°C`;
                 widget.classList.remove('loading', 'error');
 
                 // Add weather icon if available
@@ -3771,7 +3771,7 @@ async function fetchWeatherData() {
                 'Ras Al Khaimah': 28,
                 'Fujairah': 30
             };
-            tempElement.textContent = `${fallbackTemps[city] || 30}�C`;
+            tempElement.textContent = `${fallbackTemps[city] || 30}°C`;
             widget.classList.remove('loading');
             widget.classList.add('error');
         }
@@ -3828,13 +3828,11 @@ function showMainTab(tabName) {
 }
 
 function showHotelCategory(categoryName) {
-    // Remove active class from all category tabs
-    document.querySelectorAll('.category-tab-btn').forEach(btn => {
+    // Only the hotel tabs (the experience filter tabs share the class)
+    document.querySelectorAll('.hotel-category-tabs .category-tab-btn').forEach(btn => {
         btn.classList.remove('active');
     });
-
-    // Add active class to clicked category tab
-    document.querySelector(`[data-category="${categoryName}"]`).classList.add('active');
+    document.querySelector(`.hotel-category-tabs [data-category="${categoryName}"]`).classList.add('active');
 
     // Hide all hotel category content
     document.querySelectorAll('.hotel-category-content').forEach(content => {

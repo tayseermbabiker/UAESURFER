@@ -43,10 +43,11 @@
     <meta name="author" content="UAESurfer">
     <meta name="keywords" content="umm al quwain day trip from dubai, things to do in umm al quwain, umm al quwain water park, dreamland aqua park, quiet emirate near dubai for relaxing, camping and mangroves umm al quwain, UAQ travel guide">
 
-    <link rel="stylesheet" href="styles.css?v=116">
+    <link rel="stylesheet" href="styles.css?v=123">
+    <link rel="stylesheet" href="guide.css?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -114,7 +115,7 @@
     }
     </script>
 </head>
-<body>
+<body class="guide">
     <!-- Navigation -->
     <header class="header">
         <div class="container">
@@ -137,260 +138,229 @@
                     <li><a href="index.html#experiences">Experiences</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                 </ul>
+                <a href="index.html#trip-planner" class="g-plan-btn">Plan My Trip</a>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="guide-hero" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.85) 0%, rgba(118, 75, 162, 0.85) 30%, rgba(240, 147, 251, 0.85) 70%, rgba(245, 87, 108, 0.85) 100%), url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&auto=format&fit=crop&q=90') center/cover;">
+    <!-- Hero -->
+    <section class="g-hero">
         <div class="container">
-            <h1>Umm Al Quwain Travel Guide</h1>
-            <p class="page-subtitle">UAE's quietest emirate - mangroves, lagoons & peace</p>
-            <div class="hero-stats">
-                <span class="stat-item"><strong>Best for:</strong> Nature & Escape</span>
-                <span class="stat-item"><strong>Stay:</strong> 1-2 days</span>
-                <span class="stat-item"><strong>Budget:</strong> $50-100/day</span>
+            <nav class="g-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#emirates">Emirates</a> / <span>Umm Al Quwain</span></nav>
+            <div class="g-hero-card" style="--hero-img:url('https://plus.unsplash.com/premium_photo-1661893427047-16f6ddc173f6?w=1920&auto=format&fit=crop&q=85')">
+                <h1>Umm Al Quwain Travel Guide</h1>
+                <p class="g-hero-sub">UAE's quietest emirate - mangroves, lagoons & peace</p>
+                <div class="g-pills">
+                    <span><strong>Best for:</strong> Nature &amp; Escape</span>
+                    <span><strong>Stay:</strong> 1-2 days</span>
+                    <span><strong>Budget:</strong> $50-100/day</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="guide-content">
+    <!-- Sticky section menu -->
+    <nav class="g-jump" aria-label="On this page">
+        <div class="container">
+            <a href="#glance">At a Glance</a>
+            <a href="#things-to-do">Top Things to Do</a>
+            <a href="#where-to-stay">Where to Stay</a>
+            <a href="#itinerary">Itineraries</a>
+            <a href="#tips">Local Tips</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+
+    <main class="g-main">
         <div class="container">
 
-            <!-- Snippet Answer -->
-            <div class="snippet-answer">
+            <div class="g-answer">
                 <h2>Is Umm Al Quwain worth visiting?</h2>
                 <p>Umm Al Quwain is worth visiting for a truly off-the-beaten-path UAE experience. It is the least touristy emirate, offering the Dreamland Aqua Park water park, excellent mangrove kayaking, a historic old town with traditional watchtowers, and some of the most affordable beachfront in the UAE. It is a 45-minute drive from Dubai and perfect for travellers who want to see the authentic, unhurried side of the country.</p>
-                <p class="snippet-source">Source: <a href="https://uaq.ae" target="_blank" rel="noopener">Umm Al Quwain Government Portal</a></p>
+                <p class="g-source">Source: <a href="https://uaq.ae" target="_blank" rel="noopener">Umm Al Quwain Government Portal</a></p>
             </div>
 
-            <!-- At a Glance Section -->
-            <section class="content-section at-a-glance">
-                <h2>Umm Al Quwain at a Glance</h2>
-                <div class="glance-grid">
-                    <div class="glance-item">
-                        <strong>Best Time to Visit</strong>
-                        <span>October - April (kayaking, camping weather)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Daily Budget</strong>
-                        <span>Budget $40-60 | Mid $80-120 | Camping $30-50</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Getting Around</strong>
-                        <span>Car essential (very limited public transport)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Alcohol</strong>
-                        <span>Available in licensed hotels + liquor stores</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>From Dubai</strong>
-                        <span>45-60 mins by car</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Vibe</strong>
-                        <span>Quiet, nature-focused, "pre-oil UAE"</span>
-                    </div>
+            <section class="g-section" id="glance">
+                <h2><span class="g-num">1.</span> Umm Al Quwain at a Glance</h2>
+                <div class="g-glance">
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong>Best Time to Visit</strong><span>October - April (kayaking, camping weather)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 12.5h2M3 10h18"/></svg></span><div><strong>Daily Budget</strong><span>Budget $40-60 | Mid $80-120 | Camping $30-50</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/></svg></span><div><strong>Getting Around</strong><span>Car essential (very limited public transport)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3z"/><path d="M12 14v6M8 21h8"/></svg></span><div><strong>Alcohol</strong><span>Available in licensed hotels + liquor stores</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 1.9-1.4h7.2a2 2 0 0 1 1.9 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></span><div><strong>From Dubai</strong><span>45-60 mins by car</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3-3 6-3 9 0s6 3 9 0"/><circle cx="12" cy="8" r="3"/><path d="M12 2v1M5.6 5.6l.7.7M18.4 5.6l-.7.7"/></svg></span><div><strong>Vibe</strong><span>Quiet, nature-focused, "pre-oil UAE"</span></div></div>
                 </div>
-            </section>
 
-            <!-- Why UAQ Section -->
-            <section class="content-section">
-                <h2>Why Visit Umm Al Quwain</h2>
+                <h3 class="g-sub">Why visit Umm Al Quwain</h3>
                 <p>If you're looking for a <strong>quiet emirate near Dubai for relaxing</strong>, UAQ is the answer. This is the UAE before the skyscrapers - shallow lagoons, pristine mangroves, flamingos, and a pace of life that Dubai forgot decades ago. It's not undeveloped; it's deliberately peaceful. The kind of place where <strong>camping and mangroves</strong> are the main attractions, not mega-malls.</p>
-
                 <p>UAQ's khor (lagoon) system is perfect for kayaking, SUP, and kitesurfing in protected, calm waters. <strong>Dreamland Aqua Park</strong> has been a UAE family favourite since before Dubai's waterparks existed - it's nostalgic, fun, and significantly cheaper. The old town has genuine heritage without the restoration-for-tourists feel. This is where Dubai residents come to escape Dubai.</p>
-
-                <div class="highlight-box">
-                    <strong>Escape tip:</strong> UAQ is ideal for a northern emirates loop: Dubai → Sharjah (culture) → Ajman (beach) → UAQ (nature) → back to Dubai. Or just come for sunrise kayaking and leave the city behind.
-                </div>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> The mangrove kayaking tours in Umm Al Quwain are a hidden gem. Book through Noukhada Adventure Company for guided sunrise tours. You will see flamingos, herons, and a completely different side of the UAE.
-                </div>
+                <div class="g-callout"><strong>Escape tip:</strong> UAQ is ideal for a northern emirates loop: Dubai → Sharjah (culture) → Ajman (beach) → UAQ (nature) → back to Dubai. Or just come for sunrise kayaking and leave the city behind.</div>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> The mangrove kayaking tours in Umm Al Quwain are a hidden gem. Book through Noukhada Adventure Company for guided sunrise tours. You will see flamingos, herons, and a completely different side of the UAE.</div>
             </section>
 
-            <!-- Things to Do Section -->
-            <section class="content-section">
-                <h2>Things to Do in Umm Al Quwain</h2>
-                <p class="section-intro"><strong>Things to do in Umm Al Quwain</strong> - mangroves, waterpark & genuine quiet</p>
-
-                <div class="places-table-wrapper">
-                    <table class="places-table">
-                        <thead>
-                            <tr>
-                                <th>Place</th>
-                                <th>What It Is</th>
-                                <th>Cost (Approx.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Mangrove Beach & UAQ Mangroves</strong></td>
-                                <td>Quiet beach and protected mangrove area with calm lagoons ideal for kayaking, SUP and bird-watching.</td>
-                                <td>Beach access low-cost; kayak/SUP tours 150-250 AED.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Dreamland Aqua Park</strong></td>
-                                <td>One of UAE's classic waterparks; good value full-day option for families compared to bigger Dubai parks.</td>
-                                <td>Tickets 100-200+ AED depending on age/promotions.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>UAQ National Museum & Old Town</strong></td>
-                                <td>Fort-based museum plus surrounding streets showing traditional life, pearl-diving and trading history.</td>
-                                <td>Entry low (tens of AED); walking old town is free.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Sinniyah Island (boat trips)</strong></td>
-                                <td>Protected island and surrounding waters with mangroves and birdlife; usually visited on organised eco-tours.</td>
-                                <td>Access via paid tours; typically a few hundred AED per person.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Kite Beach Center UAQ</strong></td>
-                                <td>Chilled beach spot popular with kitesurfers, paddlers and campers; strong "hidden gem" feel vs Dubai beaches.</td>
-                                <td>Small access/bed rental fees; board hire or lessons extra.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Falaj Al Mualla & Desert</strong></td>
-                                <td>Inland oasis town and fort with farms and desert scenery; good for half-day heritage and desert drive.</td>
-                                <td>Fort and local attractions inexpensive; main cost is transport.</td>
-                            </tr>
-                        </tbody>
-                    </table>
+            <section class="g-section" id="things-to-do">
+                <h2><span class="g-num">2.</span> Things to Do in Umm Al Quwain</h2>
+                <p class="g-intro"><strong>Things to do in Umm Al Quwain</strong> - mangroves, waterpark & genuine quiet.</p>
+                <div class="g-filters" role="group" aria-label="Filter things to do">
+                    <button type="button" class="g-filter active" data-filter="all">All (6)</button>
+                    <button type="button" class="g-filter" data-filter="cheap">Free &amp; low cost</button>
+                    <button type="button" class="g-filter" data-filter="culture">Culture</button>
+                    <button type="button" class="g-filter" data-filter="outdoors">Outdoors</button>
+                    <button type="button" class="g-filter" data-filter="family">Family</button>
+                </div>
+                <div class="g-cards" id="g-things">
+                    <article class="g-card" data-tags="outdoors family">
+                        <span class="g-kicker">Nature</span>
+                        <h3>Mangrove Beach & UAQ Mangroves</h3>
+                        <p>Quiet beach and protected mangrove area with calm lagoons ideal for kayaking, SUP and bird-watching.</p>
+                        <p class="g-cost"><span class="g-badge">Low cost</span> Beach access low-cost; kayak/SUP tours 150-250 AED.</p>
+                    </article>
+                    <article class="g-card" data-tags="family">
+                        <span class="g-kicker">Waterpark</span>
+                        <h3>Dreamland Aqua Park</h3>
+                        <p>One of UAE's classic waterparks; good value full-day option for families compared to bigger Dubai parks.</p>
+                        <p class="g-cost"><span class="g-badge">100-200+ AED</span> Depending on age/promotions.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap culture">
+                        <span class="g-kicker">Heritage</span>
+                        <h3>UAQ National Museum & Old Town</h3>
+                        <p>Fort-based museum plus surrounding streets showing traditional life, pearl-diving and trading history.</p>
+                        <p class="g-cost"><span class="g-badge">Tens of AED</span> Walking the old town is free.</p>
+                    </article>
+                    <article class="g-card" data-tags="outdoors">
+                        <span class="g-kicker">Boat trips</span>
+                        <h3>Al Sinniyah Island (boat trips)</h3>
+                        <p>Protected island and surrounding waters with mangroves and birdlife; usually visited on organised eco-tours.</p>
+                        <p class="g-cost"><span class="g-badge">Paid tours</span> Typically a few hundred AED per person.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap outdoors">
+                        <span class="g-kicker">Beach</span>
+                        <h3>Kite Beach Center UAQ</h3>
+                        <p>Chilled beach spot popular with kitesurfers, paddlers and campers; strong "hidden gem" feel vs Dubai beaches.</p>
+                        <p class="g-cost"><span class="g-badge">Small fees</span> Access/bed rental; board hire or lessons extra.</p>
+                    </article>
+                    <article class="g-card" data-tags="culture outdoors">
+                        <span class="g-kicker">Oasis &amp; desert</span>
+                        <h3>Falaj Al Mualla & Desert</h3>
+                        <p>Inland oasis town and fort with farms and desert scenery; good for half-day heritage and desert drive.</p>
+                        <p class="g-cost"><span class="g-badge">Low cost</span> Fort and local attractions inexpensive; main cost is transport.</p>
+                    </article>
                 </div>
 
-                <p class="table-footer">
-                    Looking for more adventures? <a href="index.html#experiences">Browse all UAE experiences →</a>
-                </p>
+                <p class="g-links">Looking for more adventures? <a href="index.html#experiences">Browse all UAE experiences &rarr;</a></p>
             </section>
 
-            <!-- Where to Stay Section -->
-            <section class="content-section">
-                <h2>Where to Stay in Umm Al Quwain</h2>
-                <p><strong>Beachfront area</strong> for waterpark access and beach. <strong>Flamingo Beach Resort</strong> for the classic UAQ experience. <strong>Camping</strong> is popular in designated areas - bring gear or join organised trips. Limited hotel options, which is part of the charm.</p>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> Dreamland Aqua Park is the oldest water park in the UAE and much cheaper than the Dubai parks. Visit on a weekday for almost zero queues. It is great for families with younger children.
-                </div>
-            </section>
-
-            <!-- Insider Tips Section -->
-            <section class="content-section insider-tips">
-                <h2>Insider Tips (From Someone Who Lives Here)</h2>
-                <div class="tips-grid">
-                    <div class="tip-item">
-                        <strong>This is the real quiet</strong>
-                        <p>Not "quiet compared to Dubai" - genuinely quiet. If you need stimulation, stay elsewhere. If you need peace, this is it.</p>
+            <section class="g-section" id="where-to-stay">
+                <h2><span class="g-num">3.</span> Where to Stay in Umm Al Quwain</h2>
+                <div class="g-hoods">
+                    <div class="g-hood">
+                        <h3>Beachfront area <span>Waterpark &amp; beach</span></h3>
+                        <p>Close to the waterpark and the beach.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Sunrise kayaking is magic</strong>
-                        <p>Book a mangrove kayak tour for sunrise. Flat water, flamingos, no noise. Best nature experience in the UAE, bar none.</p>
+                    <div class="g-hood">
+                        <h3>Flamingo Beach Resort <span>Classic UAQ</span></h3>
+                        <p>The classic UAQ experience.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Dreamland is retro fun</strong>
-                        <p>It's not Atlantis - it's better in its own way. Nostalgic, less crowded, cheaper, and kids love it. Adults too, secretly.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Bring a car</strong>
-                        <p>Public transport is basically non-existent. You need wheels to explore mangroves, beaches, and inland areas.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Camping is a thing</strong>
-                        <p>UAQ is one of the best spots for beach camping in the UAE. Winter nights under stars, waves as your soundtrack.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Combine with northern loop</strong>
-                        <p>Don't come just for UAQ unless you really want peace. Combine with Ajman, Sharjah, or RAK for a varied trip.</p>
+                    <div class="g-hood">
+                        <h3>Camping <span>Under the stars</span></h3>
+                        <p>Popular in designated areas - bring gear or join organised trips.</p>
                     </div>
                 </div>
+                <p>Limited hotel options, which is part of the charm.</p>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> Dreamland Aqua Park is the oldest water park in the UAE and much cheaper than the Dubai parks. Visit on a weekday for almost zero queues. It is great for families with younger children.</div>
+                <p class="g-links"><a href="index.html#booking">Browse Umm Al Quwain hotels by category &rarr;</a></p>
             </section>
 
-            <!-- Sample Itinerary Section -->
-            <section class="content-section">
-                <h2 id="itinerary">Umm Al Quwain Itineraries</h2>
+            <section class="g-section" id="itinerary-section">
+                <h2 id="itinerary"><span class="g-num">4.</span> Umm Al Quwain Itineraries</h2>
                 <p>Whether you're doing an <strong>Umm Al Quwain day trip from Dubai</strong> or staying longer:</p>
-
-                <div class="itinerary-days">
-                    <div class="itinerary-day">
-                        <h3>Half Day (from Dubai)</h3>
-                        <ul>
-                            <li>Morning: Mangrove kayaking (sunrise tour)</li>
-                            <li>Late morning: UAQ Museum + old town walk</li>
-                            <li>Lunch: Local cafe</li>
-                            <li>Back to Dubai by afternoon</li>
-                        </ul>
+                <div class="g-days" role="tablist" aria-label="Itinerary length">
+                    <button type="button" class="g-day active" role="tab" aria-selected="true" aria-controls="day-1" id="tab-day-1">Half Day (from Dubai)</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-2" id="tab-day-2">Full Day</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-3" id="tab-day-3">Overnight / Weekend</button>
+                </div>
+                <div class="g-day-panel" id="day-1" role="tabpanel" aria-labelledby="tab-day-1">
+                    <h3 class="g-day-title">Half Day (from Dubai)</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Mangrove kayaking (sunrise tour)</p></div>
+                        <div><strong>Late morning</strong><p>UAQ Museum + old town walk</p></div>
+                        <div><strong>Lunch</strong><p>Local cafe</p></div>
+                        <div><strong>Return</strong><p>Back to Dubai by afternoon</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>Full Day</h3>
-                        <ul>
-                            <li>Morning: Mangrove kayaking or SUP</li>
-                            <li>Midday: Dreamland Aqua Park (half day)</li>
-                            <li>OR: Beach time, museum, old town</li>
-                            <li>Evening: Sunset on Kite Beach, return</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-2" role="tabpanel" aria-labelledby="tab-day-2">
+                    <h3 class="g-day-title">Full Day</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Mangrove kayaking or SUP</p></div>
+                        <div><strong>Midday</strong><p>Dreamland Aqua Park (half day)</p></div>
+                        <div><strong>OR</strong><p>Beach time, museum, old town</p></div>
+                        <div><strong>Evening</strong><p>Sunset on Kite Beach, return</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>Overnight / Weekend</h3>
-                        <ul>
-                            <li>Day 1: Kayaking, beach, camping setup</li>
-                            <li>Night: Beach camping under stars</li>
-                            <li>Day 2: Dreamland or island boat trip</li>
-                            <li>Combine with: Ajman (beach) or Sharjah (culture)</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-3" role="tabpanel" aria-labelledby="tab-day-3">
+                    <h3 class="g-day-title">Overnight / Weekend</h3>
+                    <div class="g-slots">
+                        <div><strong>Day 1</strong><p>Kayaking, beach, camping setup</p></div>
+                        <div><strong>Night</strong><p>Beach camping under stars</p></div>
+                        <div><strong>Day 2</strong><p>Dreamland or island boat trip</p></div>
+                        <div><strong>Combine with</strong><p>Ajman (beach) or Sharjah (culture)</p></div>
                     </div>
                 </div>
             </section>
 
-            <!-- FAQ Section -->
-            <section class="content-section faq-section">
-                <h2>Frequently Asked Questions</h2>
+            <section class="g-section" id="tips">
+                <h2><span class="g-num">5.</span> Insider Tips (From Someone Who Lives Here)</h2>
+                <div class="g-tips">
+                    <div class="g-tip"><strong>This is the real quiet</strong><p>Not "quiet compared to Dubai" - genuinely quiet. If you need stimulation, stay elsewhere. If you need peace, this is it.</p></div>
+                    <div class="g-tip"><strong>Sunrise kayaking is magic</strong><p>Book a mangrove kayak tour for sunrise. Flat water, flamingos, no noise. Best nature experience in the UAE, bar none.</p></div>
+                    <div class="g-tip"><strong>Dreamland is retro fun</strong><p>It's not Atlantis - it's better in its own way. Nostalgic, less crowded, cheaper, and kids love it. Adults too, secretly.</p></div>
+                    <div class="g-tip"><strong>Bring a car</strong><p>Public transport is basically non-existent. You need wheels to explore mangroves, beaches, and inland areas.</p></div>
+                    <div class="g-tip"><strong>Camping is a thing</strong><p>UAQ is one of the best spots for beach camping in the UAE. Winter nights under stars, waves as your soundtrack.</p></div>
+                    <div class="g-tip"><strong>Combine with northern loop</strong><p>Don't come just for UAQ unless you really want peace. Combine with Ajman, Sharjah, or RAK for a varied trip.</p></div>
+                </div>
+            </section>
 
-                <div class="faq-accordion">
-                    <details class="faq-item">
+            <section class="g-section" id="faq">
+                <h2><span class="g-num">6.</span> Frequently Asked Questions</h2>
+                <div class="g-faq">
+                    <details>
                         <summary>Why visit Umm Al Quwain instead of Dubai?</summary>
                         <p>UAQ is the UAE's quietest emirate - pristine mangroves, calm lagoons, and an "old UAE" feel. Perfect if you want kayaking, kitesurfing, and camping in peaceful nature rather than malls and skyscrapers.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Is UAQ good for kayaking and water sports?</summary>
                         <p>Excellent. The shallow lagoon system and mangroves are perfect for beginner-friendly kayaking, SUP, and kitesurfing in protected waters. Eco-tours focus on wildlife and quiet scenery.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Can tourists drink alcohol in Umm Al Quwain?</summary>
                         <p>Yes - UAQ is relaxed about alcohol. Non-Muslim visitors over 21 can drink in licensed hotels, beach bars, and liquor stores without a personal licence. Public drinking is still illegal.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>How many days do I need in UAQ?</summary>
                         <p>1 day for kayaking + waterpark or museum. 2 days adds beach time, camping, or island trips. Many visitors combine UAQ with a northern emirates loop (Ajman, Sharjah, RAK).</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>How do I get from Dubai to Umm Al Quwain?</summary>
                         <p>Drive - 45-60 minutes from Dubai. Intercity buses exist but a car gives flexibility to reach mangroves, beaches, and inland areas. Public transport is very limited.</p>
                     </details>
                 </div>
             </section>
 
-            <!-- Explore Other Emirates Section -->
-            <section class="content-section related-pages">
+            <section class="g-section">
                 <h2>Explore Other Emirates</h2>
                 <p>UAQ is just one of seven. Consider adding these:</p>
-                <div class="related-grid">
-                    <a href="ajman-travel-guide.html" class="related-card">
+                <div class="g-related">
+                    <a href="ajman-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1593334305856-1c6281efaa18?w=600&auto=format&fit=crop&q=80" alt="Ajman beach" loading="lazy">
                         <h3>Ajman</h3>
                         <p>Next door - quiet beaches + budget hotels</p>
                     </a>
-                    <a href="sharjah-travel-guide.html" class="related-card">
+                    <a href="sharjah-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1683471546843-3dd6eace89b5?w=600&auto=format&fit=crop&q=80" alt="Sharjah" loading="lazy">
                         <h3>Sharjah</h3>
                         <p>30 mins away - museums and culture</p>
                     </a>
-                    <a href="ras-al-khaimah-travel-guide.html" class="related-card">
+                    <a href="ras-al-khaimah-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1542878447-e2b6df2526fa?w=600&auto=format&fit=crop&q=80" alt="Ras Al Khaimah" loading="lazy">
                         <h3>Ras Al Khaimah</h3>
                         <p>Further north - mountains and adventure</p>
@@ -398,22 +368,16 @@
                 </div>
             </section>
 
-        </div>
-    </main>
-
-    <!-- Author Bio - E-E-A-T -->
-    <section class="guide-content">
-        <div class="container">
-            <div class="author-bio">
-                <div class="author-avatar">US</div>
-                <div class="author-info">
+            <div class="g-author">
+                <div class="g-avatar">US</div>
+                <div>
                     <strong>Written by a Local Abu Dhabi Resident</strong>
                     <p>This guide is written and regularly updated by a UAE resident based in Abu Dhabi with first-hand knowledge of life, culture, and travel across all 7 emirates.</p>
-                    <p class="last-updated">Last updated: February 2026</p>
+                    <p class="g-updated">Last updated: December 2026</p>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -431,309 +395,8 @@
         </div>
     </footer>
 
-    <style>
-    /* UAQ Guide Specific Styles */
-    .hero-stats {
-        display: flex;
-        gap: 2rem;
-        margin-top: 1.5rem;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .stat-item {
-        background: rgba(255,255,255,0.2);
-        padding: 0.5rem 1rem;
-        border-radius: 20px;
-        font-size: 14px;
-    }
-
-    .at-a-glance {
-        background: #f8f9fa;
-        padding: 2rem;
-        border-radius: 12px;
-        margin-bottom: 2rem;
-    }
-
-    .glance-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1rem;
-        margin-top: 1.5rem;
-    }
-
-    .glance-item {
-        background: white;
-        padding: 1rem;
-        border-radius: 8px;
-        border-left: 4px solid #3C7850;
-    }
-
-    .glance-item strong {
-        display: block;
-        color: var(--text-primary);
-        margin-bottom: 0.25rem;
-    }
-
-    .glance-item span {
-        color: var(--text-secondary);
-        font-size: 14px;
-    }
-
-    .highlight-box {
-        background: linear-gradient(135deg, rgba(60, 120, 80, 0.1), rgba(40, 80, 55, 0.1));
-        border-left: 4px solid #3C7850;
-        padding: 1rem 1.5rem;
-        margin: 1.5rem 0;
-        border-radius: 0 8px 8px 0;
-    }
-
-    .places-table-wrapper {
-        overflow-x: auto;
-        margin: 1.5rem 0;
-    }
-
-    .places-table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 14px;
-        background: white;
-        border-radius: 8px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .places-table th {
-        background: #7C8BD4;
-        color: white;
-        padding: 1rem;
-        text-align: left;
-        font-weight: 600;
-    }
-
-    .places-table td {
-        padding: 1rem;
-        border-bottom: 1px solid #eee;
-        vertical-align: top;
-    }
-
-    .places-table tr:last-child td {
-        border-bottom: none;
-    }
-
-    .places-table tr:hover {
-        background: #f8f9fa;
-    }
-
-    .places-table td:first-child {
-        white-space: nowrap;
-    }
-
-    .table-footer {
-        text-align: center;
-        margin-top: 1.5rem;
-        font-size: 15px;
-    }
-
-    .table-footer a {
-        color: #3C7850;
-        font-weight: 600;
-        text-decoration: none;
-    }
-
-    .table-footer a:hover {
-        text-decoration: underline;
-    }
-
-    .tips-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .tip-item {
-        background: #f8f9fa;
-        padding: 1.25rem;
-        border-radius: 8px;
-    }
-
-    .tip-item strong {
-        display: block;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .tip-item p {
-        margin: 0;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    .itinerary-days {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .itinerary-day {
-        background: white;
-        padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #eee;
-    }
-
-    .itinerary-day h3 {
-        color: #3C7850;
-        margin-bottom: 1rem;
-        font-size: 18px;
-    }
-
-    .itinerary-day ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .itinerary-day li {
-        padding: 0.5rem 0;
-        border-bottom: 1px solid #f0f0f0;
-        font-size: 14px;
-    }
-
-    .itinerary-day li:last-child {
-        border-bottom: none;
-    }
-
-    /* FAQ Accordion Styles */
-    .faq-accordion {
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-        margin-top: 1.5rem;
-    }
-
-    .faq-item {
-        background: white;
-        border: 1px solid #eee;
-        border-radius: 8px;
-        overflow: hidden;
-        transition: box-shadow 0.2s;
-    }
-
-    .faq-item:hover {
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .faq-item[open] {
-        border-color: #3C7850;
-        box-shadow: 0 4px 12px rgba(60, 120, 80, 0.15);
-    }
-
-    .faq-item summary {
-        padding: 1rem 1.25rem;
-        font-weight: 600;
-        color: var(--text-primary);
-        cursor: pointer;
-        list-style: none;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        transition: background 0.2s;
-    }
-
-    .faq-item summary::-webkit-details-marker {
-        display: none;
-    }
-
-    .faq-item summary::after {
-        content: '+';
-        font-size: 1.25rem;
-        font-weight: 400;
-        color: #3C7850;
-        transition: transform 0.2s;
-    }
-
-    .faq-item[open] summary::after {
-        content: '-';
-    }
-
-    .faq-item summary:hover {
-        background: #f8f9fa;
-    }
-
-    .faq-item p {
-        padding: 0 1.25rem 1.25rem;
-        margin: 0;
-        color: var(--text-secondary);
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    .related-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .related-card {
-        text-decoration: none;
-        color: inherit;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .related-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-    }
-
-    .related-card img {
-        width: 100%;
-        height: 140px;
-        object-fit: cover;
-    }
-
-    .related-card h3 {
-        margin: 1rem;
-        margin-bottom: 0.25rem;
-        font-size: 18px;
-    }
-
-    .related-card p {
-        margin: 0 1rem 1rem;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    /* Snippet Answer */
-    .snippet-answer { background: #fff; border: 2px solid #7C8BD4; border-radius: 16px; padding: 2rem; margin: 2rem 0; box-shadow: 0 4px 16px rgba(124, 139, 212, 0.12); }
-    .snippet-answer h2 { margin: 0 0 1rem 0; font-size: 1.4rem; color: #333; font-weight: 700; }
-    .snippet-answer p { margin: 0; color: #444; font-size: 1.05rem; line-height: 1.8; }
-    .snippet-answer .snippet-source { margin-top: 0.75rem; font-size: 0.85rem; color: #888; }
-    .snippet-answer .snippet-source a { color: #7C8BD4; text-decoration: none; }
-    .snippet-answer .snippet-source a:hover { text-decoration: underline; }
-
-    @media (max-width: 768px) {
-        .hero-stats {
-            flex-direction: column;
-            gap: 0.75rem;
-            align-items: center;
-        }
-
-        .glance-grid,
-        .tips-grid,
-        .itinerary-days {
-            grid-template-columns: 1fr;
-        }
-    }
-    </style>
-
     <script src="script.js"></script>
     <script src="search.js"></script>
+    <script src="guide.js?v=1" defer></script>
 </body>
 </html>

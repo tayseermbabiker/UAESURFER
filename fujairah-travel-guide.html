@@ -43,10 +43,11 @@
     <meta name="author" content="UAESurfer">
     <meta name="keywords" content="fujairah day trip from dubai, things to do in fujairah uae, fujairah beaches, snorkeling in fujairah, dubai to fujairah by car, best beach resorts in fujairah, Fujairah travel guide">
 
-    <link rel="stylesheet" href="styles.css?v=116">
+    <link rel="stylesheet" href="styles.css?v=123">
+    <link rel="stylesheet" href="guide.css?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -114,7 +115,7 @@
     }
     </script>
 </head>
-<body>
+<body class="guide">
     <!-- Navigation -->
     <header class="header">
         <div class="container">
@@ -137,279 +138,252 @@
                     <li><a href="index.html#experiences">Experiences</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                 </ul>
+                <a href="index.html#trip-planner" class="g-plan-btn">Plan My Trip</a>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="guide-hero" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.85) 0%, rgba(118, 75, 162, 0.85) 30%, rgba(240, 147, 251, 0.85) 70%, rgba(245, 87, 108, 0.85) 100%), url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&auto=format&fit=crop&q=90') center/cover;">
+    <!-- Hero -->
+    <section class="g-hero">
         <div class="container">
-            <h1>Fujairah Travel Guide</h1>
-            <p class="page-subtitle">UAE's east coast - beaches, mountains & snorkeling</p>
-            <div class="hero-stats">
-                <span class="stat-item"><strong>Best for:</strong> Beaches & Diving</span>
-                <span class="stat-item"><strong>Stay:</strong> 1-3 days</span>
-                <span class="stat-item"><strong>Budget:</strong> $80-150/day</span>
+            <nav class="g-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#emirates">Emirates</a> / <span>Fujairah</span></nav>
+            <div class="g-hero-card" style="--hero-img:url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&auto=format&fit=crop&q=85')">
+                <h1>Fujairah Travel Guide</h1>
+                <p class="g-hero-sub">UAE's east coast - beaches, mountains & snorkeling</p>
+                <div class="g-pills">
+                    <span><strong>Best for:</strong> Beaches &amp; Diving</span>
+                    <span><strong>Stay:</strong> 1-3 days</span>
+                    <span><strong>Budget:</strong> $80-150/day</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="guide-content">
+    <!-- Sticky section menu -->
+    <nav class="g-jump" aria-label="On this page">
+        <div class="container">
+            <a href="#glance">At a Glance</a>
+            <a href="#things-to-do">Top Things to Do</a>
+            <a href="#where-to-stay">Where to Stay</a>
+            <a href="#itinerary">Itineraries</a>
+            <a href="#tips">Local Tips</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+
+    <main class="g-main">
         <div class="container">
 
-            <!-- Snippet Answer -->
-            <div class="snippet-answer">
+            <div class="g-answer">
                 <h2>Is Fujairah worth visiting?</h2>
                 <p>Fujairah is absolutely worth visiting for its dramatic contrast to the rest of the UAE. Located on the east coast facing the Indian Ocean, it offers rugged Hajar Mountains, pristine snorkelling spots at Snoopy Island, and a cooler beach scene away from the Gulf humidity. The drive from Dubai takes about 90 minutes through stunning mountain scenery. It is ideal for a weekend escape.</p>
-                <p class="snippet-source">Source: <a href="https://www.visitfujairah.ae" target="_blank" rel="noopener">Visit Fujairah Official Portal</a></p>
+                <p class="g-source">Source: <a href="https://www.visitfujairah.ae" target="_blank" rel="noopener">Visit Fujairah Official Portal</a></p>
             </div>
 
-            <!-- At a Glance Section -->
-            <section class="content-section at-a-glance">
-                <h2>Fujairah at a Glance</h2>
-                <div class="glance-grid">
-                    <div class="glance-item">
-                        <strong>Best Time to Visit</strong>
-                        <span>October - April (cooler, clear water)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Daily Budget</strong>
-                        <span>Budget $60-90 | Mid $100-180 | Luxury $250+</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Getting Around</strong>
-                        <span>Rental car recommended (limited public transport)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Alcohol</strong>
-                        <span>Available in licensed hotels & bars</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>From Dubai</strong>
-                        <span>1.5-2 hours by car (scenic mountain drive)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Water</strong>
-                        <span>Gulf of Oman - clearer & calmer than Arabian Gulf</span>
-                    </div>
+            <section class="g-section" id="glance">
+                <h2><span class="g-num">1.</span> Fujairah at a Glance</h2>
+                <div class="g-glance">
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong>Best Time to Visit</strong><span>October - April (cooler, clear water)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 12.5h2M3 10h18"/></svg></span><div><strong>Daily Budget</strong><span>Budget $60-90 | Mid $100-180 | Luxury $250+</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/></svg></span><div><strong>Getting Around</strong><span>Rental car recommended (limited public transport)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3z"/><path d="M12 14v6M8 21h8"/></svg></span><div><strong>Alcohol</strong><span>Available in licensed hotels & bars</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 1.9-1.4h7.2a2 2 0 0 1 1.9 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></span><div><strong>From Dubai</strong><span>1.5-2 hours by car (scenic mountain drive)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></span><div><strong>Water</strong><span>Gulf of Oman - clearer & calmer than Arabian Gulf</span></div></div>
                 </div>
-            </section>
 
-            <!-- Why Fujairah Section -->
-            <section class="content-section">
-                <h2>Why Visit Fujairah</h2>
+                <h3 class="g-sub">Why visit Fujairah</h3>
                 <p>Fujairah is the UAE's only emirate on the Gulf of Oman - and that makes all the difference. The water here is clearer, calmer, and actually good for <strong>snorkeling in Fujairah</strong>. While Dubai's Arabian Gulf beaches are murky, Fujairah's east coast offers genuine coral reefs, marine life, and dive sites that attract serious divers. It's the perfect <strong>day trip from Dubai</strong> for anyone wanting to actually see fish.</p>
-
                 <p>The <strong>Dubai to Fujairah drive</strong> is half the experience - 1.5-2 hours through dramatic Hajar Mountain passes, wadi valleys, and the famous Friday Market at Masafi. <strong>Best beach resorts in Fujairah</strong> like Le Meridien Al Aqah and Fairmont Fujairah offer beachfront luxury at prices below Dubai equivalents, with actual snorkeling off the beach. This feels like a different country from Dubai - mountains meeting sea, no skyscrapers, genuine nature.</p>
-
-                <div class="highlight-box">
-                    <strong>Weekend tip:</strong> Many Dubai residents do Fujairah as a weekend escape. Leave Friday morning, enjoy the mountain drive, snorkel Saturday, return Sunday. It's the closest "real beach" to Dubai.
-                </div>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> Snoopy Island at Sandy Beach Hotel in Fujairah is the best snorkelling spot in the UAE. The water is clearer on the east coast than the Gulf side. Go early morning for the calmest water and best visibility.
-                </div>
+                <div class="g-callout"><strong>Weekend tip:</strong> Many Dubai residents do Fujairah as a weekend escape. Leave Friday morning, enjoy the mountain drive, snorkel Saturday, return Sunday. It's the closest "real beach" to Dubai.</div>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> Snoopy Island at Sandy Beach Hotel in Fujairah is the best snorkelling spot in the UAE. The water is clearer on the east coast than the Gulf side. Go early morning for the calmest water and best visibility.</div>
             </section>
 
-            <!-- Things to Do Section -->
-            <section class="content-section">
-                <h2>Things to Do in Fujairah</h2>
-                <p class="section-intro"><strong>Things to do in Fujairah UAE</strong> - beaches, snorkeling, mountains & heritage</p>
-
-                <div class="places-table-wrapper">
-                    <table class="places-table">
-                        <thead>
-                            <tr>
-                                <th>Place</th>
-                                <th>What It Is</th>
-                                <th>Cost (Approx.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Al Aqah Beach & Snoopy Island</strong></td>
-                                <td>Fujairah's signature beach with clear water and a small offshore island famous for snorkeling and diving.</td>
-                                <td>Public access can be free; resort day passes 150-400+ AED.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Khor Fakkan Beach</strong></td>
-                                <td>Scenic east-coast town with curved beach, corniche, amphitheatre and good snorkeling.</td>
-                                <td>Beach and promenade free; pay for cafes, boat trips, snorkel tours.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Fujairah Fort & Heritage Village</strong></td>
-                                <td>One of UAE's oldest forts with restored houses nearby, showing traditional life between mountains and sea.</td>
-                                <td>Entry inexpensive (tens of AED); often combined with city tours.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Bidya Mosque</strong></td>
-                                <td>The oldest mosque in the UAE, built from mud and stone on a hill with views over farms and sea.</td>
-                                <td>No formal ticket; donations and respectful dress expected.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Fujairah Museum</strong></td>
-                                <td>Compact museum covering archaeology and local history; good first stop to understand the emirate.</td>
-                                <td>Entry low (tens of AED); 1-2 hours enough.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Fujairah Adventure Park & Wadis</strong></td>
-                                <td>Outdoor hub for hiking, biking, climbing, kayaking set against Hajar Mountains.</td>
-                                <td>Some trails free; activities 100-300+ AED.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Friday Market (near Masafi)</strong></td>
-                                <td>Roadside market on the Dubai-Fujairah drive for fruit, pottery, carpets and souvenirs.</td>
-                                <td>No entry fee; pay for what you buy, bargaining expected.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Umbrella Beach & Corniche</strong></td>
-                                <td>Modern beachfront area with food trucks, cafes and family spaces; lively evenings.</td>
-                                <td>Free to walk; food and activities extra.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Ain Al Madhab Hot Springs</strong></td>
-                                <td>Park with mineral hot spring pools and green space; good for relaxed afternoon.</td>
-                                <td>Small entry fee; separate pool access charges; budget-friendly.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Bithnah Fort & Mountain Drives</strong></td>
-                                <td>Fort overlooking lush valley, plus dramatic mountain roads and wadis far from city life.</td>
-                                <td>Fort entry low-cost; main expense is car rental or tour.</td>
-                            </tr>
-                        </tbody>
-                    </table>
+            <section class="g-section" id="things-to-do">
+                <h2><span class="g-num">2.</span> Things to Do in Fujairah</h2>
+                <p class="g-intro"><strong>Things to do in Fujairah UAE</strong> - beaches, snorkeling, mountains & heritage.</p>
+                <div class="g-filters" role="group" aria-label="Filter things to do">
+                    <button type="button" class="g-filter active" data-filter="all">All (10)</button>
+                    <button type="button" class="g-filter" data-filter="cheap">Free &amp; low cost</button>
+                    <button type="button" class="g-filter" data-filter="culture">Culture</button>
+                    <button type="button" class="g-filter" data-filter="outdoors">Outdoors</button>
+                    <button type="button" class="g-filter" data-filter="family">Family</button>
                 </div>
+                <div class="g-cards" id="g-things">
+                    <article class="g-card" data-tags="cheap outdoors">
+                        <span class="g-kicker">Beach &amp; snorkeling</span>
+                        <h3>Al Aqah Beach & Snoopy Island</h3>
+                        <p>Fujairah's signature beach with clear water and a small offshore island famous for snorkeling and diving.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Often free</span> Public access can be free; resort day passes 150-400+ AED.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap outdoors family">
+                        <span class="g-kicker">East coast town</span>
+                        <h3>Khor Fakkan Beach</h3>
+                        <p>Scenic east-coast town with curved beach, corniche, amphitheatre and good snorkeling.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free</span> Beach and promenade free; pay for cafes, boat trips, snorkel tours.</p>
+                    </article>
+                    <article class="g-card" data-tags="culture">
+                        <span class="g-kicker">Heritage</span>
+                        <h3>Fujairah Fort & Heritage Village</h3>
+                        <p>One of UAE's oldest forts with restored houses nearby, showing traditional life between mountains and sea.</p>
+                        <p class="g-cost"><span class="g-badge">Tens of AED</span> Often combined with city tours.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap culture">
+                        <span class="g-kicker">Oldest mosque</span>
+                        <h3>Al Bidya Mosque</h3>
+                        <p>The oldest mosque in the UAE, built from mud and stone on a hill with views over farms and sea.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">No ticket</span> Donations and respectful dress expected.</p>
+                    </article>
+                    <article class="g-card" data-tags="culture">
+                        <span class="g-kicker">Museum</span>
+                        <h3>Fujairah Museum</h3>
+                        <p>Compact museum covering archaeology and local history; good first stop to understand the emirate.</p>
+                        <p class="g-cost"><span class="g-badge">Tens of AED</span> 1-2 hours enough.</p>
+                    </article>
+                    <article class="g-card" data-tags="outdoors">
+                        <span class="g-kicker">Adventure</span>
+                        <h3>Fujairah Adventure Park & Wadis</h3>
+                        <p>Outdoor hub for hiking, biking, climbing, kayaking set against Hajar Mountains.</p>
+                        <p class="g-cost"><span class="g-badge">100-300+ AED</span> Activities; some trails free.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap culture">
+                        <span class="g-kicker">On the drive</span>
+                        <h3>Friday Market (near Masafi)</h3>
+                        <p>Roadside market on the Dubai-Fujairah drive for fruit, pottery, carpets and souvenirs.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">No entry fee</span> Pay for what you buy; bargaining expected.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap family outdoors">
+                        <span class="g-kicker">Evenings</span>
+                        <h3>Umbrella Beach & Corniche</h3>
+                        <p>Modern beachfront area with food trucks, cafes and family spaces; lively evenings.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free to walk</span> Food and activities extra.</p>
+                    </article>
+                    <article class="g-card" data-tags="family">
+                        <span class="g-kicker">Hot springs</span>
+                        <h3>Ain Al Madhab Hot Springs</h3>
+                        <p>Park with mineral hot spring pools and green space; good for relaxed afternoon.</p>
+                        <p class="g-cost"><span class="g-badge">Small entry fee</span> Separate pool access charges; budget-friendly.</p>
+                    </article>
+                    <article class="g-card" data-tags="culture outdoors">
+                        <span class="g-kicker">Mountain drive</span>
+                        <h3>Bithnah Fort & Mountain Drives</h3>
+                        <p>Fort overlooking lush valley, plus dramatic mountain roads and wadis far from city life.</p>
+                        <p class="g-cost"><span class="g-badge">Low cost</span> Fort entry low-cost; main expense is car rental or tour.</p>
+                    </article>
+                </div>
+                <button type="button" class="g-more" id="g-things-more">Show all 10</button>
 
-                <p class="table-footer">
-                    Looking for diving trips? <a href="index.html#experiences">Browse all UAE experiences →</a>
-                </p>
+                <p class="g-links">Looking for diving trips? <a href="index.html#experiences">Browse all UAE experiences &rarr;</a></p>
             </section>
 
-            <!-- Where to Stay Section -->
-            <section class="content-section">
-                <h2>Where to Stay in Fujairah</h2>
-                <p><strong>Al Aqah</strong> for the best beach resorts with snorkeling access (Le Meridien, Fairmont, Sandy Beach). <strong>Fujairah city</strong> for budget options and heritage sites. <strong>Khor Fakkan</strong> (technically Sharjah) for quieter beach alternative.</p>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> Stay at one of the east coast resorts like Le Meridien or Fairmont Fujairah for a weekend. Friday afternoon to Saturday is the UAE weekend and these resorts offer excellent half-board packages.
-                </div>
-            </section>
-
-            <!-- Insider Tips Section -->
-            <section class="content-section insider-tips">
-                <h2>Insider Tips (From Someone Who Lives Here)</h2>
-                <div class="tips-grid">
-                    <div class="tip-item">
-                        <strong>The drive is half the fun</strong>
-                        <p>Dubai to Fujairah by car takes 1.5-2 hours through stunning mountain passes. Don't rush it - stop at viewpoints and Friday Market.</p>
+            <section class="g-section" id="where-to-stay">
+                <h2><span class="g-num">3.</span> Where to Stay in Fujairah</h2>
+                <div class="g-hoods">
+                    <div class="g-hood">
+                        <h3>Al Aqah <span>Beach resorts</span></h3>
+                        <p>The best beach resorts with snorkeling access (Le Meridien, Fairmont, Sandy Beach).</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Water is actually clear here</strong>
-                        <p>Gulf of Oman is completely different from Dubai's murky Arabian Gulf. You can actually see fish. Bring snorkel gear.</p>
+                    <div class="g-hood">
+                        <h3>Fujairah city <span>Budget &amp; heritage</span></h3>
+                        <p>Budget options close to the heritage sites.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Snoopy Island is real</strong>
-                        <p>The island really does look like Snoopy lying down. Snorkeling around it is the best in the UAE. Swim from Al Aqah beach.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Rent a car, not a tour</strong>
-                        <p>Public transport is very limited. A rental car gives you freedom to explore wadis, stop at viewpoints, and go at your own pace.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Friday Market is daily</strong>
-                        <p>Despite the name, Masafi Friday Market is open daily. Best for carpets, pottery, honey, and fruit. Bargain hard.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Cooler evenings, even summer</strong>
-                        <p>East coast gets sea breezes that Dubai doesn't. Summer evenings are noticeably more comfortable here.</p>
+                    <div class="g-hood">
+                        <h3>Khor Fakkan <span>Quieter beach</span></h3>
+                        <p>A quieter beach alternative (technically part of Sharjah).</p>
                     </div>
                 </div>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> Stay at one of the east coast resorts like Le Meridien or Fairmont Fujairah for a weekend. Friday afternoon to Saturday is the UAE weekend and these resorts offer excellent half-board packages.</div>
+                <p class="g-links"><a href="index.html#booking">Browse Fujairah hotels by category &rarr;</a></p>
             </section>
 
-            <!-- Sample Itinerary Section -->
-            <section class="content-section">
-                <h2 id="itinerary">Fujairah Itineraries</h2>
+            <section class="g-section" id="itinerary-section">
+                <h2 id="itinerary"><span class="g-num">4.</span> Fujairah Itineraries</h2>
                 <p>Whether you're doing a <strong>Fujairah day trip from Dubai</strong> or staying longer:</p>
-
-                <div class="itinerary-days">
-                    <div class="itinerary-day">
-                        <h3>1 Day (from Dubai)</h3>
-                        <ul>
-                            <li>Morning: Drive from Dubai (stop at Friday Market)</li>
-                            <li>Midday: Fujairah Fort + Al Bidya Mosque</li>
-                            <li>Afternoon: Al Aqah Beach / Snoopy Island snorkeling</li>
-                            <li>Evening: Return via mountain route</li>
-                        </ul>
+                <div class="g-days" role="tablist" aria-label="Itinerary length">
+                    <button type="button" class="g-day active" role="tab" aria-selected="true" aria-controls="day-1" id="tab-day-1">1 Day (from Dubai)</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-2" id="tab-day-2">2-3 Days (Weekend)</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-3" id="tab-day-3">Add-ons</button>
+                </div>
+                <div class="g-day-panel" id="day-1" role="tabpanel" aria-labelledby="tab-day-1">
+                    <h3 class="g-day-title">1 Day (from Dubai)</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Drive from Dubai (stop at Friday Market)</p></div>
+                        <div><strong>Midday</strong><p>Fujairah Fort + Al Bidya Mosque</p></div>
+                        <div><strong>Afternoon</strong><p>Al Aqah Beach / Snoopy Island snorkeling</p></div>
+                        <div><strong>Evening</strong><p>Return via mountain route</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>2-3 Days (Weekend)</h3>
-                        <ul>
-                            <li>Day 1: Drive, settle into beach resort, sunset beach</li>
-                            <li>Day 2: Morning snorkeling, afternoon wadi trip or museum</li>
-                            <li>Day 3: Khor Fakkan, Bithnah Fort, drive back via different route</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-2" role="tabpanel" aria-labelledby="tab-day-2">
+                    <h3 class="g-day-title">2-3 Days (Weekend)</h3>
+                    <div class="g-slots">
+                        <div><strong>Day 1</strong><p>Drive, settle into beach resort, sunset beach</p></div>
+                        <div><strong>Day 2</strong><p>Morning snorkeling, afternoon wadi trip or museum</p></div>
+                        <div><strong>Day 3</strong><p>Khor Fakkan, Bithnah Fort, drive back via different route</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>Add-ons</h3>
-                        <ul>
-                            <li>Scuba diving (half-day or full-day)</li>
-                            <li>Wadi adventure (hiking, swimming in pools)</li>
-                            <li>Hot springs at Ain Al Madhab</li>
-                            <li>Combine with Hatta (Dubai's mountain enclave)</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-3" role="tabpanel" aria-labelledby="tab-day-3">
+                    <h3 class="g-day-title">Add-ons</h3>
+                    <div class="g-slots">
+                        <div><strong>Diving</strong><p>Scuba diving (half-day or full-day)</p></div>
+                        <div><strong>Wadis</strong><p>Wadi adventure (hiking, swimming in pools)</p></div>
+                        <div><strong>Hot springs</strong><p>Hot springs at Ain Al Madhab</p></div>
+                        <div><strong>Hatta</strong><p>Combine with Hatta (Dubai's mountain enclave)</p></div>
                     </div>
                 </div>
             </section>
 
-            <!-- FAQ Section -->
-            <section class="content-section faq-section">
-                <h2>Frequently Asked Questions</h2>
+            <section class="g-section" id="tips">
+                <h2><span class="g-num">5.</span> Insider Tips (From Someone Who Lives Here)</h2>
+                <div class="g-tips">
+                    <div class="g-tip"><strong>The drive is half the fun</strong><p>Dubai to Fujairah by car takes 1.5-2 hours through stunning mountain passes. Don't rush it - stop at viewpoints and Friday Market.</p></div>
+                    <div class="g-tip"><strong>Water is actually clear here</strong><p>Gulf of Oman is completely different from Dubai's murky Arabian Gulf. You can actually see fish. Bring snorkel gear.</p></div>
+                    <div class="g-tip"><strong>Snoopy Island is real</strong><p>The island really does look like Snoopy lying down. Snorkeling around it is the best in the UAE. Swim from Al Aqah beach.</p></div>
+                    <div class="g-tip"><strong>Rent a car, not a tour</strong><p>Public transport is very limited. A rental car gives you freedom to explore wadis, stop at viewpoints, and go at your own pace.</p></div>
+                    <div class="g-tip"><strong>Friday Market is daily</strong><p>Despite the name, Masafi Friday Market is open daily. Best for carpets, pottery, honey, and fruit. Bargain hard.</p></div>
+                    <div class="g-tip"><strong>Cooler evenings, even summer</strong><p>East coast gets sea breezes that Dubai doesn't. Summer evenings are noticeably more comfortable here.</p></div>
+                </div>
+            </section>
 
-                <div class="faq-accordion">
-                    <details class="faq-item">
+            <section class="g-section" id="faq">
+                <h2><span class="g-num">6.</span> Frequently Asked Questions</h2>
+                <div class="g-faq">
+                    <details>
                         <summary>Why visit Fujairah instead of staying in Dubai?</summary>
                         <p>Fujairah offers clearer water on the Gulf of Oman (actual snorkeling/diving), dramatic Hajar Mountains, cooler breezes, and a nature-focused escape from Dubai's urban intensity. Many visitors combine city days in Dubai with 1-3 nights in Fujairah.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Is Fujairah good for beaches and snorkeling?</summary>
                         <p>Yes - it's the best in the UAE. Al Aqah, Khor Fakkan and Snoopy Island have clean sand, clear water and easy access to coral reefs. Dive centres offer trips for beginners and experienced divers.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Can tourists drink alcohol in Fujairah?</summary>
                         <p>Yes - Fujairah is relaxed about alcohol. Non-Muslim visitors over 21 can drink in licensed hotel bars, restaurants and some shops without a personal licence. Public drinking is still illegal.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>How many days do I need in Fujairah?</summary>
                         <p>1 day for a taster (fort, mosque, beach). 2-3 days for proper snorkeling/diving plus wadi exploring and relaxed evenings. Many Dubai residents come for weekends.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>How do I get from Dubai to Fujairah?</summary>
                         <p>Drive or join a tour - 1.5-2 hours through scenic mountain passes. Intercity buses exist but a car gives flexibility to stop at viewpoints, Friday Market, and explore wadis. The drive itself is beautiful.</p>
                     </details>
                 </div>
             </section>
 
-            <!-- Explore Other Emirates Section -->
-            <section class="content-section related-pages">
+            <section class="g-section">
                 <h2>Explore Other Emirates</h2>
                 <p>Fujairah is just one of seven. Consider adding these:</p>
-                <div class="related-grid">
-                    <a href="dubai-travel-guide.html" class="related-card">
+                <div class="g-related">
+                    <a href="dubai-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&auto=format&fit=crop&q=80" alt="Dubai skyline" loading="lazy">
                         <h3>Dubai</h3>
                         <p>1.5 hours away - combine city + beach</p>
                     </a>
-                    <a href="ras-al-khaimah-travel-guide.html" class="related-card">
+                    <a href="ras-al-khaimah-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1542878447-e2b6df2526fa?w=600&auto=format&fit=crop&q=80" alt="Ras Al Khaimah" loading="lazy">
                         <h3>Ras Al Khaimah</h3>
                         <p>More mountains, Jebel Jais zipline</p>
                     </a>
-                    <a href="sharjah-travel-guide.html" class="related-card">
+                    <a href="sharjah-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1683471546843-3dd6eace89b5?w=600&auto=format&fit=crop&q=80" alt="Sharjah" loading="lazy">
                         <h3>Sharjah</h3>
                         <p>Khor Fakkan is technically Sharjah territory</p>
@@ -417,22 +391,16 @@
                 </div>
             </section>
 
-        </div>
-    </main>
-
-    <!-- Author Bio - E-E-A-T -->
-    <section class="guide-content">
-        <div class="container">
-            <div class="author-bio">
-                <div class="author-avatar">US</div>
-                <div class="author-info">
+            <div class="g-author">
+                <div class="g-avatar">US</div>
+                <div>
                     <strong>Written by a Local Abu Dhabi Resident</strong>
                     <p>This guide is written and regularly updated by a UAE resident based in Abu Dhabi with first-hand knowledge of life, culture, and travel across all 7 emirates.</p>
-                    <p class="last-updated">Last updated: February 2026</p>
+                    <p class="g-updated">Last updated: December 2026</p>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -450,309 +418,8 @@
         </div>
     </footer>
 
-    <style>
-    /* Fujairah Guide Specific Styles */
-    .hero-stats {
-        display: flex;
-        gap: 2rem;
-        margin-top: 1.5rem;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .stat-item {
-        background: rgba(255,255,255,0.2);
-        padding: 0.5rem 1rem;
-        border-radius: 20px;
-        font-size: 14px;
-    }
-
-    .at-a-glance {
-        background: #f8f9fa;
-        padding: 2rem;
-        border-radius: 12px;
-        margin-bottom: 2rem;
-    }
-
-    .glance-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1rem;
-        margin-top: 1.5rem;
-    }
-
-    .glance-item {
-        background: white;
-        padding: 1rem;
-        border-radius: 8px;
-        border-left: 4px solid #008080;
-    }
-
-    .glance-item strong {
-        display: block;
-        color: var(--text-primary);
-        margin-bottom: 0.25rem;
-    }
-
-    .glance-item span {
-        color: var(--text-secondary);
-        font-size: 14px;
-    }
-
-    .highlight-box {
-        background: linear-gradient(135deg, rgba(0, 128, 128, 0.1), rgba(0, 90, 90, 0.1));
-        border-left: 4px solid #008080;
-        padding: 1rem 1.5rem;
-        margin: 1.5rem 0;
-        border-radius: 0 8px 8px 0;
-    }
-
-    .places-table-wrapper {
-        overflow-x: auto;
-        margin: 1.5rem 0;
-    }
-
-    .places-table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 14px;
-        background: white;
-        border-radius: 8px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .places-table th {
-        background: #7C8BD4;
-        color: white;
-        padding: 1rem;
-        text-align: left;
-        font-weight: 600;
-    }
-
-    .places-table td {
-        padding: 1rem;
-        border-bottom: 1px solid #eee;
-        vertical-align: top;
-    }
-
-    .places-table tr:last-child td {
-        border-bottom: none;
-    }
-
-    .places-table tr:hover {
-        background: #f8f9fa;
-    }
-
-    .places-table td:first-child {
-        white-space: nowrap;
-    }
-
-    .table-footer {
-        text-align: center;
-        margin-top: 1.5rem;
-        font-size: 15px;
-    }
-
-    .table-footer a {
-        color: #008080;
-        font-weight: 600;
-        text-decoration: none;
-    }
-
-    .table-footer a:hover {
-        text-decoration: underline;
-    }
-
-    .tips-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .tip-item {
-        background: #f8f9fa;
-        padding: 1.25rem;
-        border-radius: 8px;
-    }
-
-    .tip-item strong {
-        display: block;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .tip-item p {
-        margin: 0;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    .itinerary-days {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .itinerary-day {
-        background: white;
-        padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #eee;
-    }
-
-    .itinerary-day h3 {
-        color: #008080;
-        margin-bottom: 1rem;
-        font-size: 18px;
-    }
-
-    .itinerary-day ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .itinerary-day li {
-        padding: 0.5rem 0;
-        border-bottom: 1px solid #f0f0f0;
-        font-size: 14px;
-    }
-
-    .itinerary-day li:last-child {
-        border-bottom: none;
-    }
-
-    /* FAQ Accordion Styles */
-    .faq-accordion {
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-        margin-top: 1.5rem;
-    }
-
-    .faq-item {
-        background: white;
-        border: 1px solid #eee;
-        border-radius: 8px;
-        overflow: hidden;
-        transition: box-shadow 0.2s;
-    }
-
-    .faq-item:hover {
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .faq-item[open] {
-        border-color: #008080;
-        box-shadow: 0 4px 12px rgba(0, 128, 128, 0.15);
-    }
-
-    .faq-item summary {
-        padding: 1rem 1.25rem;
-        font-weight: 600;
-        color: var(--text-primary);
-        cursor: pointer;
-        list-style: none;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        transition: background 0.2s;
-    }
-
-    .faq-item summary::-webkit-details-marker {
-        display: none;
-    }
-
-    .faq-item summary::after {
-        content: '+';
-        font-size: 1.25rem;
-        font-weight: 400;
-        color: #008080;
-        transition: transform 0.2s;
-    }
-
-    .faq-item[open] summary::after {
-        content: '-';
-    }
-
-    .faq-item summary:hover {
-        background: #f8f9fa;
-    }
-
-    .faq-item p {
-        padding: 0 1.25rem 1.25rem;
-        margin: 0;
-        color: var(--text-secondary);
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    .related-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .related-card {
-        text-decoration: none;
-        color: inherit;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .related-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-    }
-
-    .related-card img {
-        width: 100%;
-        height: 140px;
-        object-fit: cover;
-    }
-
-    .related-card h3 {
-        margin: 1rem;
-        margin-bottom: 0.25rem;
-        font-size: 18px;
-    }
-
-    .related-card p {
-        margin: 0 1rem 1rem;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    /* Snippet Answer */
-    .snippet-answer { background: #fff; border: 2px solid #7C8BD4; border-radius: 16px; padding: 2rem; margin: 2rem 0; box-shadow: 0 4px 16px rgba(124, 139, 212, 0.12); }
-    .snippet-answer h2 { margin: 0 0 1rem 0; font-size: 1.4rem; color: #333; font-weight: 700; }
-    .snippet-answer p { margin: 0; color: #444; font-size: 1.05rem; line-height: 1.8; }
-    .snippet-answer .snippet-source { margin-top: 0.75rem; font-size: 0.85rem; color: #888; }
-    .snippet-answer .snippet-source a { color: #7C8BD4; text-decoration: none; }
-    .snippet-answer .snippet-source a:hover { text-decoration: underline; }
-
-    @media (max-width: 768px) {
-        .hero-stats {
-            flex-direction: column;
-            gap: 0.75rem;
-            align-items: center;
-        }
-
-        .glance-grid,
-        .tips-grid,
-        .itinerary-days {
-            grid-template-columns: 1fr;
-        }
-    }
-    </style>
-
     <script src="script.js"></script>
     <script src="search.js"></script>
+    <script src="guide.js?v=1" defer></script>
 </body>
 </html>

@@ -43,10 +43,11 @@
     <meta name="author" content="UAESurfer">
     <meta name="keywords" content="sharjah day trip from dubai, things to do in sharjah for tourists, sharjah cultural attractions, sharjah museums, is sharjah dry emirate, sharjah vs dubai for culture, Sharjah travel guide">
 
-    <link rel="stylesheet" href="styles.css?v=116">
+    <link rel="stylesheet" href="styles.css?v=123">
+    <link rel="stylesheet" href="guide.css?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -114,7 +115,7 @@
     }
     </script>
 </head>
-<body>
+<body class="guide">
     <!-- Navigation -->
     <header class="header">
         <div class="container">
@@ -137,279 +138,253 @@
                     <li><a href="index.html#experiences">Experiences</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                 </ul>
+                <a href="index.html#trip-planner" class="g-plan-btn">Plan My Trip</a>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="guide-hero" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.85) 0%, rgba(118, 75, 162, 0.85) 30%, rgba(240, 147, 251, 0.85) 70%, rgba(245, 87, 108, 0.85) 100%), url('https://images.unsplash.com/photo-1683471546843-3dd6eace89b5?w=1920&auto=format&fit=crop&q=90') center/cover;">
+    <!-- Hero -->
+    <section class="g-hero">
         <div class="container">
-            <h1>Sharjah Travel Guide</h1>
-            <p class="page-subtitle">UAE's cultural capital - museums, heritage & tradition</p>
-            <div class="hero-stats">
-                <span class="stat-item"><strong>Best for:</strong> Culture & Museums</span>
-                <span class="stat-item"><strong>Stay:</strong> 1-2 days</span>
-                <span class="stat-item"><strong>Budget:</strong> $60-120/day</span>
+            <nav class="g-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#emirates">Emirates</a> / <span>Sharjah</span></nav>
+            <div class="g-hero-card" style="--hero-img:url('https://images.unsplash.com/photo-1683471546843-3dd6eace89b5?w=1920&auto=format&fit=crop&q=85')">
+                <h1>Sharjah Travel Guide</h1>
+                <p class="g-hero-sub">UAE's cultural capital - museums, heritage & tradition</p>
+                <div class="g-pills">
+                    <span><strong>Best for:</strong> Culture &amp; Museums</span>
+                    <span><strong>Stay:</strong> 1-2 days</span>
+                    <span><strong>Budget:</strong> $60-120/day</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="guide-content">
+    <!-- Sticky section menu -->
+    <nav class="g-jump" aria-label="On this page">
+        <div class="container">
+            <a href="#glance">At a Glance</a>
+            <a href="#things-to-do">Top Things to Do</a>
+            <a href="#where-to-stay">Where to Stay</a>
+            <a href="#itinerary">Itineraries</a>
+            <a href="#tips">Local Tips</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+
+    <main class="g-main">
         <div class="container">
 
-            <!-- Snippet Answer -->
-            <div class="snippet-answer">
+            <div class="g-answer">
                 <h2>Is Sharjah worth visiting?</h2>
                 <p>Sharjah is worth visiting for its rich cultural scene, beautiful heritage areas, and significantly lower prices compared to Dubai. It is the Cultural Capital of the Arab World with over 20 museums including the Sharjah Art Museum and the stunning Al Noor Island. Sharjah is just 20 minutes from Dubai, making it an easy day trip. Note that Sharjah is a completely dry emirate with no alcohol anywhere.</p>
-                <p class="snippet-source">Source: <a href="https://www.visitsharjah.com" target="_blank" rel="noopener">Visit Sharjah Official Tourism Board</a></p>
+                <p class="g-source">Source: <a href="https://www.visitsharjah.com" target="_blank" rel="noopener">Visit Sharjah Official Tourism Board</a></p>
             </div>
 
-            <!-- At a Glance Section -->
-            <section class="content-section at-a-glance">
-                <h2>Sharjah at a Glance</h2>
-                <div class="glance-grid">
-                    <div class="glance-item">
-                        <strong>Best Time to Visit</strong>
-                        <span>November - March (20-28°C)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Daily Budget</strong>
-                        <span>Budget $50-80 | Mid $100-150 | Luxury $200+</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Getting Around</strong>
-                        <span>Taxi + Uber/Careem (no metro)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Alcohol</strong>
-                        <span>Completely dry emirate - no alcohol anywhere</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>From Dubai</strong>
-                        <span>30-60 mins by taxi (traffic dependent)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Dress Code</strong>
-                        <span>Stricter than Dubai - cover shoulders & knees</span>
-                    </div>
+            <section class="g-section" id="glance">
+                <h2><span class="g-num">1.</span> Sharjah at a Glance</h2>
+                <div class="g-glance">
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong>Best Time to Visit</strong><span>November - March (20-28°C)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 12.5h2M3 10h18"/></svg></span><div><strong>Daily Budget</strong><span>Budget $50-80 | Mid $100-150 | Luxury $200+</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/></svg></span><div><strong>Getting Around</strong><span>Taxi + Uber/Careem (no metro)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3z"/><path d="M12 14v6M8 21h8"/></svg></span><div><strong>Alcohol</strong><span>Completely dry emirate - no alcohol anywhere</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 1.9-1.4h7.2a2 2 0 0 1 1.9 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></span><div><strong>From Dubai</strong><span>30-60 mins by taxi (traffic dependent)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3l3 2 3-2 5 3-2 4-2-1v12H8V9l-2 1-2-4 5-3z"/></svg></span><div><strong>Dress Code</strong><span>Stricter than Dubai - cover shoulders & knees</span></div></div>
                 </div>
-            </section>
 
-            <!-- Why Sharjah Section -->
-            <section class="content-section">
-                <h2>Why Visit Sharjah</h2>
+                <h3 class="g-sub">Why visit Sharjah</h3>
                 <p>If you're asking "<strong>Sharjah vs Dubai - which is better for culture?</strong>" the answer is Sharjah, hands down. Named UNESCO's Cultural Capital of the Arab World, this emirate takes heritage seriously. Where Dubai builds taller and flashier, Sharjah invests in <strong>museums</strong>, heritage preservation, and authentic Emirati experiences. It's the perfect <strong>day trip from Dubai</strong> for culture-curious visitors.</p>
-
                 <p>The contrast is immediate - cross the border and you'll notice the difference. <strong>Sharjah is a dry emirate</strong> (alcohol is banned everywhere), dress codes are stricter, and the pace is slower and more traditional. But this isn't a drawback - it's an authentic glimpse into Emirati values that's harder to find in cosmopolitan Dubai. The Heart of Sharjah transports you to pre-oil Arabia with restored coral stone houses, wind towers, and bustling souks.</p>
-
-                <div class="highlight-box">
-                    <strong>Day trip tip:</strong> Most visitors do Sharjah as a half-day or full-day trip from Dubai. Morning: Heart of Sharjah + Museum of Islamic Civilization. Afternoon: Al Noor Island or Al Majaz Waterfront. Evening: Al Qasba for dinner and fountain show.
-                </div>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> Visit the Heart of Sharjah heritage district in the late afternoon. The restored traditional buildings, art galleries, and souks are beautiful in golden light and most tourists have gone back to Dubai by then.
-                </div>
+                <div class="g-callout"><strong>Day trip tip:</strong> Most visitors do Sharjah as a half-day or full-day trip from Dubai. Morning: Heart of Sharjah + Museum of Islamic Civilization. Afternoon: Al Noor Island or Al Majaz Waterfront. Evening: Al Qasba for dinner and fountain show.</div>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> Visit the Heart of Sharjah heritage district in the late afternoon. The restored traditional buildings, art galleries, and souks are beautiful in golden light and most tourists have gone back to Dubai by then.</div>
             </section>
 
-            <!-- Things to Do Section -->
-            <section class="content-section">
-                <h2>Things to Do in Sharjah</h2>
-                <p class="section-intro">Beyond museums - <strong>things to do in Sharjah for tourists</strong> who want authentic culture</p>
-
-                <div class="places-table-wrapper">
-                    <table class="places-table">
-                        <thead>
-                            <tr>
-                                <th>Place</th>
-                                <th>What It Is</th>
-                                <th>Cost (Approx.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Heart of Sharjah & Souq Al Arsah</strong></td>
-                                <td>Restored old quarter with traditional houses, narrow lanes, and Sharjah's oldest souq; feels like "Old UAE" without heavy tourist gloss.</td>
-                                <td>Walking free; museum entries 10-20 AED; guided tours extra.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Museum of Islamic Civilization</strong></td>
-                                <td>Excellent museum in a converted old souq, with Islamic art, science, and history exhibits; good for culture-curious visitors.</td>
-                                <td>Tickets ~10-20 AED; half-day is enough.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Noor Island & Al Majaz Waterfront</strong></td>
-                                <td>Island park with art installations and butterfly house, next to a lively waterfront with fountains, cafes, and family attractions.</td>
-                                <td>Island entry tens of AED; waterfront free, pay for food/activities.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Qasba & Eye of the Emirates</strong></td>
-                                <td>Canal-side area with restaurants, boat rides and a Ferris wheel; relaxed evening spot popular with families.</td>
-                                <td>Walking free; boat/wheel tickets 15-40+ AED.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Sharjah Aquarium & Maritime Museum</strong></td>
-                                <td>Combined attraction covering Gulf marine life and the emirate's seafaring history; good for kids and hot days.</td>
-                                <td>Joint ticket ~20-40 AED; family-friendly pricing.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Sharjah Desert Park & Wildlife Centre</strong></td>
-                                <td>Desert-edge complex with a small zoo, natural history museum, and petting areas; very local, educational feel.</td>
-                                <td>Entry fees modest (tens of AED) covering several sections.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Rain Room Sharjah</strong></td>
-                                <td>Immersive art installation where sensors stop the "rain" as you walk through; highly Instagrammable hidden gem.</td>
-                                <td>Timed tickets 25-40 AED; must pre-book at busy times.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Montazah Parks</strong></td>
-                                <td>Small theme park plus waterpark - less intense than Dubai parks, but fun for families staying in Sharjah.</td>
-                                <td>Day tickets 100-200+ AED; promotions common.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Khan / Al Mamzar Beach</strong></td>
-                                <td>Long sandy stretches shared between Sharjah and Dubai; quieter and more local than main Dubai beach strips.</td>
-                                <td>Public areas often free or low entry; sunbeds extra.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Khorfakkan (East Coast day trip)</strong></td>
-                                <td>Sharjah's East Coast town with beaches, amphitheatre, waterfall, and access to mountains; feels very different to Dubai.</td>
-                                <td>Public areas free; transport cost varies (rental car vs tour).</td>
-                            </tr>
-                        </tbody>
-                    </table>
+            <section class="g-section" id="things-to-do">
+                <h2><span class="g-num">2.</span> Things to Do in Sharjah</h2>
+                <p class="g-intro">Beyond museums - <strong>things to do in Sharjah for tourists</strong> who want authentic culture.</p>
+                <div class="g-filters" role="group" aria-label="Filter things to do">
+                    <button type="button" class="g-filter active" data-filter="all">All (10)</button>
+                    <button type="button" class="g-filter" data-filter="cheap">Free &amp; low cost</button>
+                    <button type="button" class="g-filter" data-filter="culture">Culture</button>
+                    <button type="button" class="g-filter" data-filter="outdoors">Outdoors</button>
+                    <button type="button" class="g-filter" data-filter="family">Family</button>
                 </div>
+                <div class="g-cards" id="g-things">
+                    <article class="g-card" data-tags="cheap culture">
+                        <span class="g-kicker">Old town</span>
+                        <h3>Heart of Sharjah & Souq Al Arsah</h3>
+                        <p>Restored old quarter with traditional houses, narrow lanes, and Sharjah's oldest souq; feels like "Old UAE" without heavy tourist gloss.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free to walk</span> Museum entries 10-20 AED; guided tours extra.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap culture">
+                        <span class="g-kicker">Museum</span>
+                        <h3>Museum of Islamic Civilization</h3>
+                        <p>Excellent museum in a converted old souq, with Islamic art, science, and history exhibits; good for culture-curious visitors.</p>
+                        <p class="g-cost"><span class="g-badge">~10-20 AED</span> Half-day is enough.</p>
+                    </article>
+                    <article class="g-card" data-tags="family outdoors">
+                        <span class="g-kicker">Island &amp; waterfront</span>
+                        <h3>Al Noor Island & Al Majaz Waterfront</h3>
+                        <p>Island park with art installations and butterfly house, next to a lively waterfront with fountains, cafes, and family attractions.</p>
+                        <p class="g-cost"><span class="g-badge">Island: tens of AED</span> Waterfront free; pay for food/activities.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap family">
+                        <span class="g-kicker">Evenings</span>
+                        <h3>Al Qasba & Eye of the Emirates</h3>
+                        <p>Canal-side area with restaurants, boat rides and a Ferris wheel; relaxed evening spot popular with families.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free to walk</span> Boat/wheel tickets 15-40+ AED.</p>
+                    </article>
+                    <article class="g-card" data-tags="family culture">
+                        <span class="g-kicker">Family</span>
+                        <h3>Sharjah Aquarium & Maritime Museum</h3>
+                        <p>Combined attraction covering Gulf marine life and the emirate's seafaring history; good for kids and hot days.</p>
+                        <p class="g-cost"><span class="g-badge">~20-40 AED</span> Joint ticket; family-friendly pricing.</p>
+                    </article>
+                    <article class="g-card" data-tags="family outdoors">
+                        <span class="g-kicker">Wildlife</span>
+                        <h3>Sharjah Desert Park & Wildlife Centre</h3>
+                        <p>Desert-edge complex with a small zoo, natural history museum, and petting areas; very local, educational feel.</p>
+                        <p class="g-cost"><span class="g-badge">Tens of AED</span> Modest entry fees covering several sections.</p>
+                    </article>
+                    <article class="g-card" data-tags="culture">
+                        <span class="g-kicker">Art installation</span>
+                        <h3>Rain Room Sharjah</h3>
+                        <p>Immersive art installation where sensors stop the "rain" as you walk through; highly Instagrammable hidden gem.</p>
+                        <p class="g-cost"><span class="g-badge">25-40 AED</span> Timed tickets; must pre-book at busy times.</p>
+                    </article>
+                    <article class="g-card" data-tags="family">
+                        <span class="g-kicker">Theme park</span>
+                        <h3>Al Montazah Parks</h3>
+                        <p>Small theme park plus waterpark - less intense than Dubai parks, but fun for families staying in Sharjah.</p>
+                        <p class="g-cost"><span class="g-badge">100-200+ AED</span> Day tickets; promotions common.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap outdoors">
+                        <span class="g-kicker">Beach</span>
+                        <h3>Al Khan / Al Mamzar Beach</h3>
+                        <p>Long sandy stretches shared between Sharjah and Dubai; quieter and more local than main Dubai beach strips.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Often free</span> Public areas free or low entry; sunbeds extra.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap outdoors">
+                        <span class="g-kicker">East Coast day trip</span>
+                        <h3>Khorfakkan (East Coast day trip)</h3>
+                        <p>Sharjah's East Coast town with beaches, amphitheatre, waterfall, and access to mountains; feels very different to Dubai.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free</span> Public areas free; transport cost varies (rental car vs tour).</p>
+                    </article>
+                </div>
+                <button type="button" class="g-more" id="g-things-more">Show all 10</button>
 
-                <p class="table-footer">
-                    Looking for more? <a href="index.html#experiences">Browse all UAE experiences →</a>
-                </p>
+                <p class="g-links">Looking for more? <a href="index.html#experiences">Browse all UAE experiences &rarr;</a></p>
             </section>
 
-            <!-- Where to Stay Section -->
-            <section class="content-section">
-                <h2>Where to Stay in Sharjah</h2>
-                <p><strong>Al Majaz/Corniche area</strong> for waterfront access and attractions. <strong>Heart of Sharjah</strong> for heritage and museums. <strong>Al Khan</strong> for beach proximity. Hotels are 30-40% cheaper than Dubai equivalents.</p>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> If using Sharjah as a budget base for Dubai, be warned that the Sharjah-Dubai commute during rush hour can take 90 minutes due to severe bridge traffic. Travel off-peak or use the new Route 88 bus service.
-                </div>
-            </section>
-
-            <!-- Insider Tips Section -->
-            <section class="content-section insider-tips">
-                <h2>Insider Tips (From Someone Who Lives Here)</h2>
-                <div class="tips-grid">
-                    <div class="tip-item">
-                        <strong>It's completely dry - plan accordingly</strong>
-                        <p>No alcohol anywhere in Sharjah. Not in hotels, not in restaurants, nowhere. If that matters to you, stay in Dubai and day-trip.</p>
+            <section class="g-section" id="where-to-stay">
+                <h2><span class="g-num">3.</span> Where to Stay in Sharjah</h2>
+                <div class="g-hoods">
+                    <div class="g-hood">
+                        <h3>Al Majaz &amp; Corniche <span>Waterfront</span></h3>
+                        <p>Waterfront access and the main attractions.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Dress code is enforced</strong>
-                        <p>Cover shoulders and knees everywhere - malls, streets, attractions. Tighter than Dubai. You will get looks or comments if you don't.</p>
+                    <div class="g-hood">
+                        <h3>Heart of Sharjah <span>Heritage</span></h3>
+                        <p>Heritage streets and museums on your doorstep.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Traffic from Dubai is brutal</strong>
-                        <p>Rush hour (7-9am, 5-8pm) can turn 30 mins into 90+ mins. Go mid-morning or early afternoon to avoid the commuter crush.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Museums are dirt cheap</strong>
-                        <p>Most cost 10-20 AED. Some are free. You can hit 3-4 museums in a day for less than one Dubai attraction.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Friday is family day</strong>
-                        <p>Waterfront areas and parks fill up with local families on Friday evenings. It's lovely to see but expect crowds.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>East Coast is worth the drive</strong>
-                        <p>Khorfakkan is 90 mins from Sharjah city but feels like a different country. Mountains, clear water, no crowds. Seriously underrated.</p>
+                    <div class="g-hood">
+                        <h3>Al Khan <span>Beach</span></h3>
+                        <p>Closest to the beach.</p>
                     </div>
                 </div>
+                <p>Hotels are 30-40% cheaper than Dubai equivalents.</p>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> If using Sharjah as a budget base for Dubai, be warned that the Sharjah-Dubai commute during rush hour can take 90 minutes due to severe bridge traffic. Travel off-peak or use the new Route 88 bus service.</div>
+                <p class="g-links"><a href="index.html#booking">Browse Sharjah hotels by category &rarr;</a></p>
             </section>
 
-            <!-- Sample Itinerary Section -->
-            <section class="content-section">
-                <h2 id="itinerary">Sharjah Itineraries</h2>
+            <section class="g-section" id="itinerary-section">
+                <h2 id="itinerary"><span class="g-num">4.</span> Sharjah Itineraries</h2>
                 <p>Whether you're doing a <strong>Sharjah day trip from Dubai</strong> or staying longer:</p>
-
-                <div class="itinerary-days">
-                    <div class="itinerary-day">
-                        <h3>Half Day (from Dubai)</h3>
-                        <ul>
-                            <li>Morning: Heart of Sharjah + Souq Al Arsah</li>
-                            <li>Midday: Museum of Islamic Civilization</li>
-                            <li>Lunch: Local cafe in heritage area</li>
-                            <li>Back to Dubai by early afternoon</li>
-                        </ul>
+                <div class="g-days" role="tablist" aria-label="Itinerary length">
+                    <button type="button" class="g-day active" role="tab" aria-selected="true" aria-controls="day-1" id="tab-day-1">Half Day (from Dubai)</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-2" id="tab-day-2">Full Day</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-3" id="tab-day-3">2 Days</button>
+                </div>
+                <div class="g-day-panel" id="day-1" role="tabpanel" aria-labelledby="tab-day-1">
+                    <h3 class="g-day-title">Half Day (from Dubai)</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Heart of Sharjah + Souq Al Arsah</p></div>
+                        <div><strong>Midday</strong><p>Museum of Islamic Civilization</p></div>
+                        <div><strong>Lunch</strong><p>Local cafe in heritage area</p></div>
+                        <div><strong>Return</strong><p>Back to Dubai by early afternoon</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>Full Day</h3>
-                        <ul>
-                            <li>Morning: Heart of Sharjah + museums</li>
-                            <li>Afternoon: Al Noor Island or Rain Room</li>
-                            <li>Evening: Al Majaz Waterfront fountain show</li>
-                            <li>Dinner: Al Qasba canal area</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-2" role="tabpanel" aria-labelledby="tab-day-2">
+                    <h3 class="g-day-title">Full Day</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Heart of Sharjah + museums</p></div>
+                        <div><strong>Afternoon</strong><p>Al Noor Island or Rain Room</p></div>
+                        <div><strong>Evening</strong><p>Al Majaz Waterfront fountain show</p></div>
+                        <div><strong>Dinner</strong><p>Al Qasba canal area</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>2 Days</h3>
-                        <ul>
-                            <li>Day 1: City attractions (above itinerary)</li>
-                            <li>Day 2: Khorfakkan East Coast day trip</li>
-                            <li>OR: Desert Park + Mleiha Archaeological Centre</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-3" role="tabpanel" aria-labelledby="tab-day-3">
+                    <h3 class="g-day-title">2 Days</h3>
+                    <div class="g-slots">
+                        <div><strong>Day 1</strong><p>City attractions (above itinerary)</p></div>
+                        <div><strong>Day 2</strong><p>Khorfakkan East Coast day trip</p></div>
+                        <div><strong>OR</strong><p>Desert Park + Mleiha Archaeological Centre</p></div>
                     </div>
                 </div>
             </section>
 
-            <!-- FAQ Section -->
-            <section class="content-section faq-section">
-                <h2>Frequently Asked Questions</h2>
+            <section class="g-section" id="tips">
+                <h2><span class="g-num">5.</span> Insider Tips (From Someone Who Lives Here)</h2>
+                <div class="g-tips">
+                    <div class="g-tip"><strong>It's completely dry - plan accordingly</strong><p>No alcohol anywhere in Sharjah. Not in hotels, not in restaurants, nowhere. If that matters to you, stay in Dubai and day-trip.</p></div>
+                    <div class="g-tip"><strong>Dress code is enforced</strong><p>Cover shoulders and knees everywhere - malls, streets, attractions. Tighter than Dubai. You will get looks or comments if you don't.</p></div>
+                    <div class="g-tip"><strong>Traffic from Dubai is brutal</strong><p>Rush hour (7-9am, 5-8pm) can turn 30 mins into 90+ mins. Go mid-morning or early afternoon to avoid the commuter crush.</p></div>
+                    <div class="g-tip"><strong>Museums are dirt cheap</strong><p>Most cost 10-20 AED. Some are free. You can hit 3-4 museums in a day for less than one Dubai attraction.</p></div>
+                    <div class="g-tip"><strong>Friday is family day</strong><p>Waterfront areas and parks fill up with local families on Friday evenings. It's lovely to see but expect crowds.</p></div>
+                    <div class="g-tip"><strong>East Coast is worth the drive</strong><p>Khorfakkan is 90 mins from Sharjah city but feels like a different country. Mountains, clear water, no crowds. Seriously underrated.</p></div>
+                </div>
+            </section>
 
-                <div class="faq-accordion">
-                    <details class="faq-item">
+            <section class="g-section" id="faq">
+                <h2><span class="g-num">6.</span> Frequently Asked Questions</h2>
+                <div class="g-faq">
+                    <details>
                         <summary>How is Sharjah different from Dubai for tourists?</summary>
                         <p>Sharjah is more traditional and focused on culture, museums, and family life, with less nightlife and glitz than Dubai. It's ideal if you want heritage districts, museums and quieter waterfronts. You can still reach Dubai in under an hour for big-city experiences.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Is Sharjah really a "dry" emirate?</summary>
                         <p>Yes, Sharjah has a total ban on alcohol: no licensed bars or shops, and it's illegal to buy, possess, or drink alcohol anywhere in the emirate. Don't arrive drunk from Dubai or carry alcohol through - penalties can be strict.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>What is the dress code in Sharjah?</summary>
                         <p>Stricter than Dubai. Both men and women should cover shoulders and knees in all public places. Tight or transparent clothing is discouraged. Swimwear only at designated pools and beaches - don't walk around streets or malls in beachwear.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Is Sharjah safe for tourists and families?</summary>
                         <p>Very safe, with low crime and a strong emphasis on families. The main risk isn't crime - it's accidentally ignoring conservative rules on dress and behaviour. Follow local customs and you'll have zero issues.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Can I stay in Dubai and day trip to Sharjah?</summary>
                         <p>Absolutely - most Western visitors do exactly this. Base yourself in Dubai and come to Sharjah for a half-day or full-day trip. By taxi it's 30-60 minutes depending on traffic. Avoid rush hours (7-9am, 5-8pm).</p>
                     </details>
                 </div>
             </section>
 
-            <!-- Explore Other Emirates Section -->
-            <section class="content-section related-pages">
+            <section class="g-section">
                 <h2>Explore Other Emirates</h2>
                 <p>Sharjah is just one of seven. Consider adding these:</p>
-                <div class="related-grid">
-                    <a href="dubai-travel-guide.html" class="related-card">
+                <div class="g-related">
+                    <a href="dubai-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&auto=format&fit=crop&q=80" alt="Dubai skyline" loading="lazy">
                         <h3>Dubai</h3>
                         <p>30 mins away - nightlife, shopping, skyscrapers</p>
                     </a>
-                    <a href="ajman-travel-guide.html" class="related-card">
+                    <a href="ajman-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1593334305856-1c6281efaa18?w=600&auto=format&fit=crop&q=80" alt="Ajman beach" loading="lazy">
                         <h3>Ajman</h3>
                         <p>Quiet beaches, even more affordable than Sharjah</p>
                     </a>
-                    <a href="ras-al-khaimah-travel-guide.html" class="related-card">
+                    <a href="ras-al-khaimah-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1542878447-e2b6df2526fa?w=600&auto=format&fit=crop&q=80" alt="Ras Al Khaimah mountains" loading="lazy">
                         <h3>Ras Al Khaimah</h3>
                         <p>Mountains, adventure sports, beach resorts</p>
@@ -417,22 +392,16 @@
                 </div>
             </section>
 
-        </div>
-    </main>
-
-    <!-- Author Bio - E-E-A-T -->
-    <section class="guide-content">
-        <div class="container">
-            <div class="author-bio">
-                <div class="author-avatar">US</div>
-                <div class="author-info">
+            <div class="g-author">
+                <div class="g-avatar">US</div>
+                <div>
                     <strong>Written by a Local Abu Dhabi Resident</strong>
                     <p>This guide is written and regularly updated by a UAE resident based in Abu Dhabi with first-hand knowledge of life, culture, and travel across all 7 emirates.</p>
-                    <p class="last-updated">Last updated: February 2026</p>
+                    <p class="g-updated">Last updated: December 2026</p>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -450,309 +419,8 @@
         </div>
     </footer>
 
-    <style>
-    /* Sharjah Guide Specific Styles */
-    .hero-stats {
-        display: flex;
-        gap: 2rem;
-        margin-top: 1.5rem;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .stat-item {
-        background: rgba(255,255,255,0.2);
-        padding: 0.5rem 1rem;
-        border-radius: 20px;
-        font-size: 14px;
-    }
-
-    .at-a-glance {
-        background: #f8f9fa;
-        padding: 2rem;
-        border-radius: 12px;
-        margin-bottom: 2rem;
-    }
-
-    .glance-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1rem;
-        margin-top: 1.5rem;
-    }
-
-    .glance-item {
-        background: white;
-        padding: 1rem;
-        border-radius: 8px;
-        border-left: 4px solid #8B5A2B;
-    }
-
-    .glance-item strong {
-        display: block;
-        color: var(--text-primary);
-        margin-bottom: 0.25rem;
-    }
-
-    .glance-item span {
-        color: var(--text-secondary);
-        font-size: 14px;
-    }
-
-    .highlight-box {
-        background: linear-gradient(135deg, rgba(139, 90, 43, 0.1), rgba(101, 67, 33, 0.1));
-        border-left: 4px solid #8B5A2B;
-        padding: 1rem 1.5rem;
-        margin: 1.5rem 0;
-        border-radius: 0 8px 8px 0;
-    }
-
-    .places-table-wrapper {
-        overflow-x: auto;
-        margin: 1.5rem 0;
-    }
-
-    .places-table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 14px;
-        background: white;
-        border-radius: 8px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .places-table th {
-        background: #7C8BD4;
-        color: white;
-        padding: 1rem;
-        text-align: left;
-        font-weight: 600;
-    }
-
-    .places-table td {
-        padding: 1rem;
-        border-bottom: 1px solid #eee;
-        vertical-align: top;
-    }
-
-    .places-table tr:last-child td {
-        border-bottom: none;
-    }
-
-    .places-table tr:hover {
-        background: #f8f9fa;
-    }
-
-    .places-table td:first-child {
-        white-space: nowrap;
-    }
-
-    .table-footer {
-        text-align: center;
-        margin-top: 1.5rem;
-        font-size: 15px;
-    }
-
-    .table-footer a {
-        color: #8B5A2B;
-        font-weight: 600;
-        text-decoration: none;
-    }
-
-    .table-footer a:hover {
-        text-decoration: underline;
-    }
-
-    .tips-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .tip-item {
-        background: #f8f9fa;
-        padding: 1.25rem;
-        border-radius: 8px;
-    }
-
-    .tip-item strong {
-        display: block;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .tip-item p {
-        margin: 0;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    .itinerary-days {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .itinerary-day {
-        background: white;
-        padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #eee;
-    }
-
-    .itinerary-day h3 {
-        color: #8B5A2B;
-        margin-bottom: 1rem;
-        font-size: 18px;
-    }
-
-    .itinerary-day ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .itinerary-day li {
-        padding: 0.5rem 0;
-        border-bottom: 1px solid #f0f0f0;
-        font-size: 14px;
-    }
-
-    .itinerary-day li:last-child {
-        border-bottom: none;
-    }
-
-    /* FAQ Accordion Styles */
-    .faq-accordion {
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-        margin-top: 1.5rem;
-    }
-
-    .faq-item {
-        background: white;
-        border: 1px solid #eee;
-        border-radius: 8px;
-        overflow: hidden;
-        transition: box-shadow 0.2s;
-    }
-
-    .faq-item:hover {
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .faq-item[open] {
-        border-color: #8B5A2B;
-        box-shadow: 0 4px 12px rgba(139, 90, 43, 0.15);
-    }
-
-    .faq-item summary {
-        padding: 1rem 1.25rem;
-        font-weight: 600;
-        color: var(--text-primary);
-        cursor: pointer;
-        list-style: none;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        transition: background 0.2s;
-    }
-
-    .faq-item summary::-webkit-details-marker {
-        display: none;
-    }
-
-    .faq-item summary::after {
-        content: '+';
-        font-size: 1.25rem;
-        font-weight: 400;
-        color: #8B5A2B;
-        transition: transform 0.2s;
-    }
-
-    .faq-item[open] summary::after {
-        content: '-';
-    }
-
-    .faq-item summary:hover {
-        background: #f8f9fa;
-    }
-
-    .faq-item p {
-        padding: 0 1.25rem 1.25rem;
-        margin: 0;
-        color: var(--text-secondary);
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    .related-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .related-card {
-        text-decoration: none;
-        color: inherit;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .related-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-    }
-
-    .related-card img {
-        width: 100%;
-        height: 140px;
-        object-fit: cover;
-    }
-
-    .related-card h3 {
-        margin: 1rem;
-        margin-bottom: 0.25rem;
-        font-size: 18px;
-    }
-
-    .related-card p {
-        margin: 0 1rem 1rem;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    /* Snippet Answer */
-    .snippet-answer { background: #fff; border: 2px solid #7C8BD4; border-radius: 16px; padding: 2rem; margin: 2rem 0; box-shadow: 0 4px 16px rgba(124, 139, 212, 0.12); }
-    .snippet-answer h2 { margin: 0 0 1rem 0; font-size: 1.4rem; color: #333; font-weight: 700; }
-    .snippet-answer p { margin: 0; color: #444; font-size: 1.05rem; line-height: 1.8; }
-    .snippet-answer .snippet-source { margin-top: 0.75rem; font-size: 0.85rem; color: #888; }
-    .snippet-answer .snippet-source a { color: #7C8BD4; text-decoration: none; }
-    .snippet-answer .snippet-source a:hover { text-decoration: underline; }
-
-    @media (max-width: 768px) {
-        .hero-stats {
-            flex-direction: column;
-            gap: 0.75rem;
-            align-items: center;
-        }
-
-        .glance-grid,
-        .tips-grid,
-        .itinerary-days {
-            grid-template-columns: 1fr;
-        }
-    }
-    </style>
-
     <script src="script.js"></script>
     <script src="search.js"></script>
+    <script src="guide.js?v=1" defer></script>
 </body>
 </html>

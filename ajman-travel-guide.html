@@ -14,7 +14,7 @@
 
     <!-- AI/LLM Discovery Meta Tags -->
     <meta name="ai.content" content="Ajman travel guide covering day trips from Dubai, quiet beaches, budget-friendly hotels, and why Ajman is cheaper than Dubai for a relaxing beach escape.">
-    <meta name="ai.authority" content="Local UAE resident, first-hand knowledge, regularly updated 2025 content">
+    <meta name="ai.authority" content="Local UAE resident, first-hand knowledge, regularly updated 2026 content">
     <meta name="ai.topics" content="Ajman travel, Ajman beaches, Ajman hotels, Ajman day trip Dubai, budget UAE beaches, Ajman vs Dubai">
 
     <!-- Open Graph / Facebook -->
@@ -43,10 +43,11 @@
     <meta name="author" content="UAESurfer">
     <meta name="keywords" content="ajman day trip from dubai, things to do in ajman uae, ajman beach hotels, ajman all inclusive resorts, ajman vs dubai for quiet beach, is ajman cheaper than dubai, Ajman travel guide">
 
-    <link rel="stylesheet" href="styles.css?v=116">
+    <link rel="stylesheet" href="styles.css?v=123">
+    <link rel="stylesheet" href="guide.css?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Mulish:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -114,7 +115,7 @@
     }
     </script>
 </head>
-<body>
+<body class="guide">
     <!-- Navigation -->
     <header class="header">
         <div class="container">
@@ -137,263 +138,228 @@
                     <li><a href="index.html#experiences">Experiences</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                 </ul>
+                <a href="index.html#trip-planner" class="g-plan-btn">Plan My Trip</a>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="guide-hero" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.85) 0%, rgba(118, 75, 162, 0.85) 30%, rgba(240, 147, 251, 0.85) 70%, rgba(245, 87, 108, 0.85) 100%), url('https://images.unsplash.com/photo-1593334305856-1c6281efaa18?w=1920&auto=format&fit=crop&q=90') center/cover;">
+    <!-- Hero -->
+    <section class="g-hero">
         <div class="container">
-            <h1>Ajman Travel Guide</h1>
-            <p class="page-subtitle">UAE's quiet beach escape - budget-friendly & relaxed</p>
-            <div class="hero-stats">
-                <span class="stat-item"><strong>Best for:</strong> Quiet Beaches</span>
-                <span class="stat-item"><strong>Stay:</strong> 1-2 days</span>
-                <span class="stat-item"><strong>Budget:</strong> $50-100/day</span>
+            <nav class="g-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#emirates">Emirates</a> / <span>Ajman</span></nav>
+            <div class="g-hero-card" style="--hero-img:url('https://images.unsplash.com/photo-1593334305856-1c6281efaa18?w=1920&auto=format&fit=crop&q=85')">
+                <h1>Ajman Travel Guide</h1>
+                <p class="g-hero-sub">UAE's quiet beach escape - budget-friendly & relaxed</p>
+                <div class="g-pills">
+                    <span><strong>Best for:</strong> Quiet Beaches</span>
+                    <span><strong>Stay:</strong> 1-2 days</span>
+                    <span><strong>Budget:</strong> $50-100/day</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="guide-content">
+    <!-- Sticky section menu -->
+    <nav class="g-jump" aria-label="On this page">
+        <div class="container">
+            <a href="#glance">At a Glance</a>
+            <a href="#things-to-do">Top Things to Do</a>
+            <a href="#where-to-stay">Where to Stay</a>
+            <a href="#itinerary">Itineraries</a>
+            <a href="#tips">Local Tips</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+
+    <main class="g-main">
         <div class="container">
 
-            <!-- Snippet Answer -->
-            <div class="snippet-answer">
+            <div class="g-answer">
                 <h2>Is Ajman worth visiting?</h2>
                 <p>Ajman is worth visiting for a relaxed, authentic Emirati experience away from the tourist crowds. It has beautiful uncrowded beaches, the historic Ajman Museum in a restored 18th-century fort, and a traditional dhow-building yard. Ajman is the smallest emirate and easily explored in half a day. It is just 30 minutes from Dubai and offers a glimpse of the quieter, traditional UAE.</p>
-                <p class="snippet-source">Source: <a href="https://www.ajmantourism.ae" target="_blank" rel="noopener">Ajman Tourism Official Portal</a></p>
+                <p class="g-source">Source: <a href="https://www.ajmantourism.ae" target="_blank" rel="noopener">Ajman Tourism Official Portal</a></p>
             </div>
 
-            <!-- At a Glance Section -->
-            <section class="content-section at-a-glance">
-                <h2>Ajman at a Glance</h2>
-                <div class="glance-grid">
-                    <div class="glance-item">
-                        <strong>Best Time to Visit</strong>
-                        <span>November - March (20-28°C)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Daily Budget</strong>
-                        <span>Budget $40-60 | Mid $80-120 | Luxury $150+</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Getting Around</strong>
-                        <span>Taxi + Uber/Careem (small & walkable)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Alcohol</strong>
-                        <span>Available in licensed hotels & bars</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>From Dubai</strong>
-                        <span>30-45 mins by car (outside rush hour)</span>
-                    </div>
-                    <div class="glance-item">
-                        <strong>Vibe</strong>
-                        <span>Quiet, local, family-friendly</span>
-                    </div>
+            <section class="g-section" id="glance">
+                <h2><span class="g-num">1.</span> Ajman at a Glance</h2>
+                <div class="g-glance">
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong>Best Time to Visit</strong><span>November - March (20-28°C)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 12.5h2M3 10h18"/></svg></span><div><strong>Daily Budget</strong><span>Budget $40-60 | Mid $80-120 | Luxury $150+</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/></svg></span><div><strong>Getting Around</strong><span>Taxi + Uber/Careem (small & walkable)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3z"/><path d="M12 14v6M8 21h8"/></svg></span><div><strong>Alcohol</strong><span>Available in licensed hotels & bars</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 1.9-1.4h7.2a2 2 0 0 1 1.9 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></span><div><strong>From Dubai</strong><span>30-45 mins by car (outside rush hour)</span></div></div>
+                    <div class="g-tile"><span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3-3 6-3 9 0s6 3 9 0"/><circle cx="12" cy="8" r="3"/><path d="M12 2v1M5.6 5.6l.7.7M18.4 5.6l-.7.7"/></svg></span><div><strong>Vibe</strong><span>Quiet, local, family-friendly</span></div></div>
                 </div>
-            </section>
 
-            <!-- Why Ajman Section -->
-            <section class="content-section">
-                <h2>Why Visit Ajman</h2>
+                <h3 class="g-sub">Why visit Ajman</h3>
                 <p>If you're wondering "<strong>Ajman vs Dubai for a quiet beach</strong>" - Ajman wins every time. This is the UAE's smallest emirate, and that's exactly its appeal. No mega-malls, no record-breaking towers, just peaceful beaches, a relaxed corniche, and prices that make your wallet happy. <strong>Is Ajman cheaper than Dubai?</strong> Yes - hotels here cost 30-50% less than equivalent Dubai properties.</p>
-
                 <p>Ajman works perfectly as a <strong>day trip from Dubai</strong> (30-45 mins drive) or as a budget-friendly base for exploring the northern emirates. The corniche has that "small resort town" vibe that Dubai lost years ago - local families on the beach, fishermen bringing in catches, sunset walks without fighting for space. If you want authentic Gulf coast without the tourist infrastructure, this is it.</p>
-
-                <div class="highlight-box">
-                    <strong>Budget tip:</strong> Stay in Ajman, day-trip to Dubai. You'll save 30-50% on accommodation while being close enough to see everything. Many expats do exactly this.
-                </div>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> Ajman Corniche beach is one of the most underrated beaches in the UAE. It is clean, uncrowded, and free. Visit on a weekday morning for an almost private beach experience just 30 minutes from Dubai.
-                </div>
+                <div class="g-callout"><strong>Budget tip:</strong> Stay in Ajman, day-trip to Dubai. You'll save 30-50% on accommodation while being close enough to see everything. Many expats do exactly this.</div>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> Ajman Corniche beach is one of the most underrated beaches in the UAE. It is clean, uncrowded, and free. Visit on a weekday morning for an almost private beach experience just 30 minutes from Dubai.</div>
             </section>
 
-            <!-- Things to Do Section -->
-            <section class="content-section">
-                <h2>Things to Do in Ajman</h2>
-                <p class="section-intro"><strong>Things to do in Ajman UAE</strong> - relaxed beaches, heritage, and nature</p>
-
-                <div class="places-table-wrapper">
-                    <table class="places-table">
-                        <thead>
-                            <tr>
-                                <th>Place</th>
-                                <th>What It Is</th>
-                                <th>Cost (Approx.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Ajman Corniche</strong></td>
-                                <td>Long beachfront promenade with cafes, family areas and sunset views; relaxed alternative to Dubai's busy strips.</td>
-                                <td>Walking free; beach access mostly free; pay for food/activities.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Ajman Beach & Beachfront Hotels</strong></td>
-                                <td>Wide sandy beach with a laid-back "small resort town" vibe; popular for quick getaways from Dubai.</td>
-                                <td>Public sections free; hotel day passes 100-300+ AED.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Ajman Museum & Heritage District</strong></td>
-                                <td>18th-century fort turned museum plus nearby heritage streets showing old trading and pearl-diving history.</td>
-                                <td>Entry fees low (tens of AED); guided tours budget-friendly.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Al Zorah Nature Reserve</strong></td>
-                                <td>Protected mangrove area with kayaking, bird-watching (including flamingos) and waterfront boardwalks.</td>
-                                <td>Some areas free; kayak/SUP tours 120-250 AED.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Ajman Marina</strong></td>
-                                <td>Compact waterfront with yachts, cafes and family activities; good for evening walk or relaxed dinner.</td>
-                                <td>Free to stroll; pay for food/drinks/activities.</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Masfout (mountain day trip)</strong></td>
-                                <td>Ajman's inland enclave in the mountains, with cooler air, hikes and small forts - nice hidden gem beyond the coast.</td>
-                                <td>Public areas free; main cost is transport (rental car or tour).</td>
-                            </tr>
-                        </tbody>
-                    </table>
+            <section class="g-section" id="things-to-do">
+                <h2><span class="g-num">2.</span> Things to Do in Ajman</h2>
+                <p class="g-intro"><strong>Things to do in Ajman UAE</strong> - relaxed beaches, heritage, and nature.</p>
+                <div class="g-filters" role="group" aria-label="Filter things to do">
+                    <button type="button" class="g-filter active" data-filter="all">All (6)</button>
+                    <button type="button" class="g-filter" data-filter="cheap">Free &amp; low cost</button>
+                    <button type="button" class="g-filter" data-filter="culture">Culture</button>
+                    <button type="button" class="g-filter" data-filter="outdoors">Outdoors</button>
+                    <button type="button" class="g-filter" data-filter="family">Family</button>
+                </div>
+                <div class="g-cards" id="g-things">
+                    <article class="g-card" data-tags="cheap family outdoors">
+                        <span class="g-kicker">Waterfront</span>
+                        <h3>Ajman Corniche</h3>
+                        <p>Long beachfront promenade with cafes, family areas and sunset views; relaxed alternative to Dubai's busy strips.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free</span> Beach access mostly free; pay for food/activities.</p>
+                    </article>
+                    <article class="g-card" data-tags="outdoors">
+                        <span class="g-kicker">Beach</span>
+                        <h3>Ajman Beach & Beachfront Hotels</h3>
+                        <p>Wide sandy beach with a laid-back "small resort town" vibe; popular for quick getaways from Dubai.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Public sections free</span> Hotel day passes 100-300+ AED.</p>
+                    </article>
+                    <article class="g-card" data-tags="culture family">
+                        <span class="g-kicker">Museum</span>
+                        <h3>Ajman Museum & Heritage District</h3>
+                        <p>18th-century fort turned museum plus nearby heritage streets showing old trading and pearl-diving history.</p>
+                        <p class="g-cost"><span class="g-badge">Tens of AED</span> Guided tours budget-friendly.</p>
+                    </article>
+                    <article class="g-card" data-tags="outdoors family">
+                        <span class="g-kicker">Nature</span>
+                        <h3>Al Zorah Nature Reserve</h3>
+                        <p>Protected mangrove area with kayaking, bird-watching (including flamingos) and waterfront boardwalks.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Some areas free</span> Kayak/SUP tours 120-250 AED.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap family">
+                        <span class="g-kicker">Evenings</span>
+                        <h3>Ajman Marina</h3>
+                        <p>Compact waterfront with yachts, cafes and family activities; good for evening walk or relaxed dinner.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free to stroll</span> Pay for food/drinks/activities.</p>
+                    </article>
+                    <article class="g-card" data-tags="cheap outdoors culture">
+                        <span class="g-kicker">Mountain day trip</span>
+                        <h3>Masfout (mountain day trip)</h3>
+                        <p>Ajman's inland enclave in the mountains, with cooler air, hikes and small forts - nice hidden gem beyond the coast.</p>
+                        <p class="g-cost"><span class="g-badge g-badge--free">Free</span> Main cost is transport (rental car or tour).</p>
+                    </article>
                 </div>
 
-                <p class="table-footer">
-                    Looking for more? <a href="index.html#experiences">Browse all UAE experiences →</a>
-                </p>
+                <p class="g-links">Looking for more? <a href="index.html#experiences">Browse all UAE experiences &rarr;</a></p>
             </section>
 
-            <!-- Where to Stay Section -->
-            <section class="content-section">
-                <h2>Where to Stay in Ajman</h2>
-                <p><strong>Corniche area</strong> for beach access and sunset views. <strong>Al Zorah</strong> for upmarket resorts with mangrove setting. <strong>Ajman beach hotels</strong> offer the best value beachfront accommodation in the UAE - 30-50% cheaper than Dubai.</p>
-                <p class="table-footer">
-                    <a href="index.html#booking">Browse Ajman hotels by category →</a>
-                </p>
-
-                <div class="tip-box">
-                    <strong>Local Tip:</strong> Visit the Ajman Fish Market early in the morning to see the daily catch being auctioned. It is a genuine local experience and you can buy incredibly fresh seafood to take back to your accommodation.
-                </div>
-            </section>
-
-            <!-- Insider Tips Section -->
-            <section class="content-section insider-tips">
-                <h2>Insider Tips (From Someone Who Lives Here)</h2>
-                <div class="tips-grid">
-                    <div class="tip-item">
-                        <strong>It's genuinely cheaper</strong>
-                        <p>Not marketing speak - Ajman hotels really are 30-50% less than Dubai. Same beach, same Gulf, fraction of the price.</p>
+            <section class="g-section" id="where-to-stay">
+                <h2><span class="g-num">3.</span> Where to Stay in Ajman</h2>
+                <div class="g-hoods">
+                    <div class="g-hood">
+                        <h3>Corniche area <span>Beach &amp; sunsets</span></h3>
+                        <p>Beach access and sunset views.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Alcohol is available</strong>
-                        <p>Unlike Sharjah, Ajman has licensed hotels and bars. You can have a beer with your beach sunset.</p>
+                    <div class="g-hood">
+                        <h3>Al Zorah <span>Upmarket resorts</span></h3>
+                        <p>Upmarket resorts in a mangrove setting.</p>
                     </div>
-                    <div class="tip-item">
-                        <strong>Dubai is 30 mins away</strong>
-                        <p>Stay here, day-trip there. You get the best of both: quiet nights, Dubai days. Many expats live this way.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Friday evening is local time</strong>
-                        <p>Corniche fills with Emirati families on Friday evenings. It's lovely to see - the beach as it should be.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Fish market is legit</strong>
-                        <p>Early morning fish market is real local life. Buy fish, have a nearby restaurant cook it for 20-30 AED. Classic Gulf experience.</p>
-                    </div>
-                    <div class="tip-item">
-                        <strong>Al Zorah for flamingos</strong>
-                        <p>The mangrove reserve has wild flamingos. Sunrise kayak tours are genuinely special - not touristy at all.</p>
+                    <div class="g-hood">
+                        <h3>Ajman beach hotels <span>Best value</span></h3>
+                        <p>The best value beachfront accommodation in the UAE - 30-50% cheaper than Dubai.</p>
                     </div>
                 </div>
+                <div class="g-callout g-callout--tip"><strong>Local tip:</strong> Visit the Ajman Fish Market early in the morning to see the daily catch being auctioned. It is a genuine local experience and you can buy incredibly fresh seafood to take back to your accommodation.</div>
+                <p class="g-links"><a href="index.html#booking">Browse Ajman hotels by category &rarr;</a></p>
             </section>
 
-            <!-- Sample Itinerary Section -->
-            <section class="content-section">
-                <h2 id="itinerary">Ajman Itineraries</h2>
+            <section class="g-section" id="itinerary-section">
+                <h2 id="itinerary"><span class="g-num">4.</span> Ajman Itineraries</h2>
                 <p>Whether you're doing an <strong>Ajman day trip from Dubai</strong> or staying longer:</p>
-
-                <div class="itinerary-days">
-                    <div class="itinerary-day">
-                        <h3>Half Day (from Dubai)</h3>
-                        <ul>
-                            <li>Morning: Ajman Museum (1-2 hours)</li>
-                            <li>Midday: Corniche walk + lunch</li>
-                            <li>Afternoon: Beach time or Al Zorah mangroves</li>
-                            <li>Back to Dubai by evening</li>
-                        </ul>
+                <div class="g-days" role="tablist" aria-label="Itinerary length">
+                    <button type="button" class="g-day active" role="tab" aria-selected="true" aria-controls="day-1" id="tab-day-1">Half Day (from Dubai)</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-2" id="tab-day-2">1 Day / Overnight</button>
+                    <button type="button" class="g-day" role="tab" aria-selected="false" aria-controls="day-3" id="tab-day-3">2+ Days (Beach Base)</button>
+                </div>
+                <div class="g-day-panel" id="day-1" role="tabpanel" aria-labelledby="tab-day-1">
+                    <h3 class="g-day-title">Half Day (from Dubai)</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Ajman Museum (1-2 hours)</p></div>
+                        <div><strong>Midday</strong><p>Corniche walk + lunch</p></div>
+                        <div><strong>Afternoon</strong><p>Beach time or Al Zorah mangroves</p></div>
+                        <div><strong>Return</strong><p>Back to Dubai by evening</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>1 Day / Overnight</h3>
-                        <ul>
-                            <li>Morning: Beach + hotel pool</li>
-                            <li>Afternoon: Museum, heritage area, fish market</li>
-                            <li>Evening: Corniche sunset, marina dinner</li>
-                            <li>Next day: Al Zorah kayaking or beach</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-2" role="tabpanel" aria-labelledby="tab-day-2">
+                    <h3 class="g-day-title">1 Day / Overnight</h3>
+                    <div class="g-slots">
+                        <div><strong>Morning</strong><p>Beach + hotel pool</p></div>
+                        <div><strong>Afternoon</strong><p>Museum, heritage area, fish market</p></div>
+                        <div><strong>Evening</strong><p>Corniche sunset, marina dinner</p></div>
+                        <div><strong>Next day</strong><p>Al Zorah kayaking or beach</p></div>
                     </div>
-                    <div class="itinerary-day">
-                        <h3>2+ Days (Beach Base)</h3>
-                        <ul>
-                            <li>Use Ajman as budget base for UAE exploring</li>
-                            <li>Day trip to Dubai (30 mins)</li>
-                            <li>Day trip to Sharjah museums (20 mins)</li>
-                            <li>Relax on beach between adventures</li>
-                        </ul>
+                </div>
+                <div class="g-day-panel" id="day-3" role="tabpanel" aria-labelledby="tab-day-3">
+                    <h3 class="g-day-title">2+ Days (Beach Base)</h3>
+                    <div class="g-slots">
+                        <div><strong>Base</strong><p>Use Ajman as budget base for UAE exploring</p></div>
+                        <div><strong>Dubai</strong><p>Day trip to Dubai (30 mins)</p></div>
+                        <div><strong>Sharjah</strong><p>Day trip to Sharjah museums (20 mins)</p></div>
+                        <div><strong>Downtime</strong><p>Relax on beach between adventures</p></div>
                     </div>
                 </div>
             </section>
 
-            <!-- FAQ Section -->
-            <section class="content-section faq-section">
-                <h2>Frequently Asked Questions</h2>
+            <section class="g-section" id="tips">
+                <h2><span class="g-num">5.</span> Insider Tips (From Someone Who Lives Here)</h2>
+                <div class="g-tips">
+                    <div class="g-tip"><strong>It's genuinely cheaper</strong><p>Not marketing speak - Ajman hotels really are 30-50% less than Dubai. Same beach, same Gulf, fraction of the price.</p></div>
+                    <div class="g-tip"><strong>Alcohol is available</strong><p>Unlike Sharjah, Ajman has licensed hotels and bars. You can have a beer with your beach sunset.</p></div>
+                    <div class="g-tip"><strong>Dubai is 30 mins away</strong><p>Stay here, day-trip there. You get the best of both: quiet nights, Dubai days. Many expats live this way.</p></div>
+                    <div class="g-tip"><strong>Friday evening is local time</strong><p>Corniche fills with Emirati families on Friday evenings. It's lovely to see - the beach as it should be.</p></div>
+                    <div class="g-tip"><strong>Fish market is legit</strong><p>Early morning fish market is real local life. Buy fish, have a nearby restaurant cook it for 20-30 AED. Classic Gulf experience.</p></div>
+                    <div class="g-tip"><strong>Al Zorah for flamingos</strong><p>The mangrove reserve has wild flamingos. Sunrise kayak tours are genuinely special - not touristy at all.</p></div>
+                </div>
+            </section>
 
-                <div class="faq-accordion">
-                    <details class="faq-item">
+            <section class="g-section" id="faq">
+                <h2><span class="g-num">6.</span> Frequently Asked Questions</h2>
+                <div class="g-faq">
+                    <details>
                         <summary>Why would I stay in Ajman instead of Dubai?</summary>
                         <p>Ajman offers quieter beaches, smaller resorts and lower prices, while still being 30-45 minutes by car from Dubai. It suits travellers who want a relaxed base and are happy to day-trip into Dubai or Sharjah for attractions.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Is Ajman cheaper than Dubai?</summary>
                         <p>Yes. Beachfront hotels and everyday dining in Ajman cost noticeably less than equivalent Dubai options. Western visitors often choose Ajman for better value on all-inclusive or half-board beach stays.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Can tourists drink alcohol in Ajman?</summary>
                         <p>Yes - Ajman is one of the more relaxed emirates. Non-Muslim adults can drink in licensed hotels, bars and some shops without a personal licence. Public drinking and visible drunkenness is still illegal.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>What is the dress code in Ajman?</summary>
                         <p>Similar to other emirates: cover shoulders and knees in malls, markets and public areas. Swimwear is fine on hotel beaches and pools but not for walking around town or shopping.</p>
                     </details>
-
-                    <details class="faq-item">
+                    <details>
                         <summary>Can I day trip to Ajman from Dubai?</summary>
                         <p>Absolutely - many visitors do exactly this. The drive from Dubai is under an hour outside rush hour, making Ajman easy to add to a wider UAE itinerary for a beach day, museum visit, or evening on the Corniche.</p>
                     </details>
                 </div>
             </section>
 
-            <!-- Explore Other Emirates Section -->
-            <section class="content-section related-pages">
+            <section class="g-section">
                 <h2>Explore Other Emirates</h2>
                 <p>Ajman is just one of seven. Consider adding these:</p>
-                <div class="related-grid">
-                    <a href="dubai-travel-guide.html" class="related-card">
+                <div class="g-related">
+                    <a href="dubai-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&auto=format&fit=crop&q=80" alt="Dubai skyline" loading="lazy">
                         <h3>Dubai</h3>
                         <p>30 mins away - the big city when you want it</p>
                     </a>
-                    <a href="sharjah-travel-guide.html" class="related-card">
+                    <a href="sharjah-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1683471546843-3dd6eace89b5?w=600&auto=format&fit=crop&q=80" alt="Sharjah heritage" loading="lazy">
                         <h3>Sharjah</h3>
                         <p>20 mins away - museums and culture</p>
                     </a>
-                    <a href="umm-al-quwain-travel-guide.html" class="related-card">
+                    <a href="umm-al-quwain-travel-guide.html" class="g-rel">
                         <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&auto=format&fit=crop&q=80" alt="Umm Al Quwain mangroves" loading="lazy">
                         <h3>Umm Al Quwain</h3>
                         <p>Even quieter - mangroves and kitesurfing</p>
@@ -401,6 +367,14 @@
                 </div>
             </section>
 
+            <div class="g-author">
+                <div class="g-avatar">US</div>
+                <div>
+                    <strong>Written by a Local Abu Dhabi Resident</strong>
+                    <p>This guide is written and regularly updated by a UAE resident based in Abu Dhabi with first-hand knowledge of life, culture, and travel across all 7 emirates.</p>
+                    <p class="g-updated">Last updated: December 2026</p>
+                </div>
+            </div>
         </div>
     </main>
 
@@ -420,309 +394,8 @@
         </div>
     </footer>
 
-    <style>
-    /* Ajman Guide Specific Styles */
-    .hero-stats {
-        display: flex;
-        gap: 2rem;
-        margin-top: 1.5rem;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .stat-item {
-        background: rgba(255,255,255,0.2);
-        padding: 0.5rem 1rem;
-        border-radius: 20px;
-        font-size: 14px;
-    }
-
-    .at-a-glance {
-        background: #f8f9fa;
-        padding: 2rem;
-        border-radius: 12px;
-        margin-bottom: 2rem;
-    }
-
-    .glance-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1rem;
-        margin-top: 1.5rem;
-    }
-
-    .glance-item {
-        background: white;
-        padding: 1rem;
-        border-radius: 8px;
-        border-left: 4px solid #4091B4;
-    }
-
-    .glance-item strong {
-        display: block;
-        color: var(--text-primary);
-        margin-bottom: 0.25rem;
-    }
-
-    .glance-item span {
-        color: var(--text-secondary);
-        font-size: 14px;
-    }
-
-    .highlight-box {
-        background: linear-gradient(135deg, rgba(64, 145, 180, 0.1), rgba(45, 100, 130, 0.1));
-        border-left: 4px solid #4091B4;
-        padding: 1rem 1.5rem;
-        margin: 1.5rem 0;
-        border-radius: 0 8px 8px 0;
-    }
-
-    .places-table-wrapper {
-        overflow-x: auto;
-        margin: 1.5rem 0;
-    }
-
-    .places-table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 14px;
-        background: white;
-        border-radius: 8px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .places-table th {
-        background: #7C8BD4;
-        color: white;
-        padding: 1rem;
-        text-align: left;
-        font-weight: 600;
-    }
-
-    .places-table td {
-        padding: 1rem;
-        border-bottom: 1px solid #eee;
-        vertical-align: top;
-    }
-
-    .places-table tr:last-child td {
-        border-bottom: none;
-    }
-
-    .places-table tr:hover {
-        background: #f8f9fa;
-    }
-
-    .places-table td:first-child {
-        white-space: nowrap;
-    }
-
-    .table-footer {
-        text-align: center;
-        margin-top: 1.5rem;
-        font-size: 15px;
-    }
-
-    .table-footer a {
-        color: #4091B4;
-        font-weight: 600;
-        text-decoration: none;
-    }
-
-    .table-footer a:hover {
-        text-decoration: underline;
-    }
-
-    .tips-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .tip-item {
-        background: #f8f9fa;
-        padding: 1.25rem;
-        border-radius: 8px;
-    }
-
-    .tip-item strong {
-        display: block;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .tip-item p {
-        margin: 0;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    .itinerary-days {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .itinerary-day {
-        background: white;
-        padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #eee;
-    }
-
-    .itinerary-day h3 {
-        color: #4091B4;
-        margin-bottom: 1rem;
-        font-size: 18px;
-    }
-
-    .itinerary-day ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .itinerary-day li {
-        padding: 0.5rem 0;
-        border-bottom: 1px solid #f0f0f0;
-        font-size: 14px;
-    }
-
-    .itinerary-day li:last-child {
-        border-bottom: none;
-    }
-
-    /* FAQ Accordion Styles */
-    .faq-accordion {
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-        margin-top: 1.5rem;
-    }
-
-    .faq-item {
-        background: white;
-        border: 1px solid #eee;
-        border-radius: 8px;
-        overflow: hidden;
-        transition: box-shadow 0.2s;
-    }
-
-    .faq-item:hover {
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    .faq-item[open] {
-        border-color: #4091B4;
-        box-shadow: 0 4px 12px rgba(64, 145, 180, 0.15);
-    }
-
-    .faq-item summary {
-        padding: 1rem 1.25rem;
-        font-weight: 600;
-        color: var(--text-primary);
-        cursor: pointer;
-        list-style: none;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        transition: background 0.2s;
-    }
-
-    .faq-item summary::-webkit-details-marker {
-        display: none;
-    }
-
-    .faq-item summary::after {
-        content: '+';
-        font-size: 1.25rem;
-        font-weight: 400;
-        color: #4091B4;
-        transition: transform 0.2s;
-    }
-
-    .faq-item[open] summary::after {
-        content: '-';
-    }
-
-    .faq-item summary:hover {
-        background: #f8f9fa;
-    }
-
-    .faq-item p {
-        padding: 0 1.25rem 1.25rem;
-        margin: 0;
-        color: var(--text-secondary);
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    .related-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1.5rem;
-        margin-top: 1.5rem;
-    }
-
-    .related-card {
-        text-decoration: none;
-        color: inherit;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .related-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-    }
-
-    .related-card img {
-        width: 100%;
-        height: 140px;
-        object-fit: cover;
-    }
-
-    .related-card h3 {
-        margin: 1rem;
-        margin-bottom: 0.25rem;
-        font-size: 18px;
-    }
-
-    .related-card p {
-        margin: 0 1rem 1rem;
-        font-size: 14px;
-        color: var(--text-secondary);
-    }
-
-    /* Snippet Answer */
-    .snippet-answer { background: #fff; border: 2px solid #7C8BD4; border-radius: 16px; padding: 2rem; margin: 2rem 0; box-shadow: 0 4px 16px rgba(124, 139, 212, 0.12); }
-    .snippet-answer h2 { margin: 0 0 1rem 0; font-size: 1.4rem; color: #333; font-weight: 700; }
-    .snippet-answer p { margin: 0; color: #444; font-size: 1.05rem; line-height: 1.8; }
-    .snippet-answer .snippet-source { margin-top: 0.75rem; font-size: 0.85rem; color: #888; }
-    .snippet-answer .snippet-source a { color: #7C8BD4; text-decoration: none; }
-    .snippet-answer .snippet-source a:hover { text-decoration: underline; }
-
-    @media (max-width: 768px) {
-        .hero-stats {
-            flex-direction: column;
-            gap: 0.75rem;
-            align-items: center;
-        }
-
-        .glance-grid,
-        .tips-grid,
-        .itinerary-days {
-            grid-template-columns: 1fr;
-        }
-    }
-    </style>
-
     <script src="script.js"></script>
     <script src="search.js"></script>
+    <script src="guide.js?v=1" defer></script>
 </body>
 </html>

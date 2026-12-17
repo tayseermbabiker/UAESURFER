@@ -1,0 +1,332 @@
+{
+  "slug": "things-to-do-in-abu-dhabi",
+  "title": "{n} Best Things to Do in Abu Dhabi in 2027 (Prices & Local Tips)",
+  "h1": "{n} Best Things to Do in Abu Dhabi",
+  "subtitle": "From the Grand Mosque and the Louvre to Yas Island's theme parks: what is worth your time, what is free, and what to book ahead",
+  "meta_description": "{n} best things to do in Abu Dhabi in 2027, picked by a local: the Grand Mosque, Saadiyat museums, Yas Island theme parks, mangroves and day trips. Free options, checked prices and booking tips.",
+  "og_image": "https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=1200&auto=format&fit=crop&q=80",
+  "emirate_name": "Abu Dhabi",
+  "emirate_guide_url": "abu-dhabi-travel-guide.html",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cta_top": "Browse Abu Dhabi attraction tickets",
+  "top_cta_url": "https://abu-dhabi.platinumlist.net/attraction",
+  "answer_heading": "What should you not miss in Abu Dhabi?",
+  "answer": [
+    "For a first visit, the essentials are: the <strong>Sheikh Zayed Grand Mosque</strong> (free), the <strong>Louvre Abu Dhabi</strong>, the <strong>Qasr Al Watan</strong> presidential palace, a day at one of the <strong>Yas Island theme parks</strong>, and a sunset walk on the <strong>Corniche</strong>.",
+    "Below are our picks, grouped so you can plan by day. Free options are marked, prices are only shown where we have checked them on Platinumlist, and attractions that need booking link to tickets."
+  ],
+  "faq_heading": "Things to do in Abu Dhabi: FAQ",
+  "sections": [
+    {
+      "id": "culture",
+      "heading": "Mosques, palaces and museums",
+      "intro": "The Louvre, Zayed National Museum, Natural History Museum, Guggenheim and teamLab are all in the Saadiyat Cultural District, so you can pair two of them in one day.",
+      "items": [
+        {
+          "name": "Visit the Sheikh Zayed Grand Mosque",
+          "text": "One of the world's most beautiful religious buildings: white marble domes, vast chandeliers and reflecting pools. Entry is free.",
+          "tip": "Go at opening time or late afternoon and stay for sunset, when the marble glows and the lights come on. Dress modestly; abayas are provided for women.",
+          "cost": "Free",
+          "best_for": "everyone"
+        },
+        {
+          "name": "See world-class art at the Louvre Abu Dhabi",
+          "text": "A museum under a huge latticed dome on the water, telling the story of human art and civilisation from prehistory to today.",
+          "tip": "Platinumlist also sells a Museums Pass covering the Louvre, Zayed National Museum and the Natural History Museum, worth comparing if you plan to visit two or more.",
+          "price": "from AED 70 (adult; under-18s free)",
+          "price_checked": "2026-12-17",
+          "best_for": "art, culture",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/louvre-abu-dhabi"
+        },
+        {
+          "name": "Tour Qasr Al Watan presidential palace",
+          "text": "A working presidential palace open to visitors, with grand domed halls, a library of Arabic manuscripts and an evening light show.",
+          "price": "from AED 65 (adult)",
+          "price_checked": "2026-12-17",
+          "best_for": "architecture, photos",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-watan"
+        },
+        {
+          "name": "Learn the UAE's story at Zayed National Museum",
+          "text": "The UAE's national museum on Saadiyat Island, telling the story of the country and of its founding father, Sheikh Zayed.",
+          "price": "from AED 70 (adult; under-18s free)",
+          "price_checked": "2026-12-17",
+          "best_for": "history",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/zayed-national-museum"
+        },
+        {
+          "name": "Meet the dinosaurs at the Natural History Museum",
+          "text": "Opened in November 2025 on Saadiyat: 13 billion years of Earth's history across galleries of real dinosaur fossils, meteorites and immersive exhibits.",
+          "price": "from AED 70 (adult; under-18s free)",
+          "price_checked": "2026-12-17",
+          "best_for": "kids, science",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/natural-history-museum-abu-dhabi"
+        },
+        {
+          "name": "Explore modern art at Guggenheim Abu Dhabi",
+          "text": "The newest big museum in the Saadiyat Cultural District, dedicated to modern and contemporary art.",
+          "price": "from AED 70",
+          "price_checked": "2026-12-17",
+          "best_for": "art",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/guggenheim-abu-dhabi"
+        },
+        {
+          "name": "Step into teamLab Phenomena",
+          "text": "An immersive digital-art space on Saadiyat where light, sound and colour respond to the people moving through it.",
+          "price": "from AED 150 (adult, 13+); children 4-12 from AED 67",
+          "price_checked": "2026-12-17",
+          "best_for": "photos, families",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-abu-dhabi"
+        },
+        {
+          "name": "Discover Qasr Al Hosn",
+          "text": "The city's oldest stone building, a restored fort and cultural centre that tells the story of Abu Dhabi's early days.",
+          "price": "from AED 31.50 (adult; under-18s free)",
+          "price_checked": "2026-12-17",
+          "best_for": "history",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-hosn"
+        },
+        {
+          "name": "Visit the Abrahamic Family House",
+          "text": "A modern interfaith complex on Saadiyat with a mosque, a church and a synagogue side by side.",
+          "tip": "Book your visit online in advance, and dress modestly.",
+          "cost": "Free",
+          "best_for": "culture"
+        }
+      ]
+    },
+    {
+      "id": "yas-island",
+      "heading": "Yas Island theme parks and thrills",
+      "intro": "Each park needs a full day, so don't try to squeeze two into one. Doing more than one? Compare the multi-park pass against single tickets.",
+      "items": [
+        {
+          "name": "Ride the world's fastest rollercoaster at Ferrari World",
+          "text": "An indoor Ferrari-themed park under a giant red roof, home to Formula Rossa and other record-breaking rides.",
+          "price": "from AED 345 (1-day single park)",
+          "price_checked": "2026-12-17",
+          "best_for": "thrill-seekers",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/ferrari-world-abu-dhabi"
+        },
+        {
+          "name": "Spend a day at Warner Bros. World",
+          "text": "A huge indoor theme park with Gotham City, Metropolis, Cartoon Junction and Bedrock: DC heroes, Looney Tunes and Scooby-Doo under one roof.",
+          "tip": "Single-park tickets aren't on sale on Platinumlist right now, but the Yas Island multi-park pass includes Warner Bros. World.",
+          "best_for": "families",
+          "guide": "warner-bros-world-abu-dhabi.html",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world",
+          "book_label": "Book the multi-park pass"
+        },
+        {
+          "name": "Meet marine life at SeaWorld Yas Island",
+          "text": "A marine-life theme park built around the world's oceans, with a vast aquarium, shows and rides.",
+          "price": "from AED 375 (1-day single park)",
+          "price_checked": "2026-12-17",
+          "best_for": "families",
+          "guide": "seaworld-abu-dhabi.html",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/sea-world-abu-dhabi"
+        },
+        {
+          "name": "Cool off at Yas Waterworld",
+          "text": "A big outdoor waterpark with slides for every level, a lazy river and wave pools.",
+          "price": "from AED 295",
+          "price_checked": "2026-12-17",
+          "best_for": "families, hot days",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/yas-waterworld-abu-dhabi"
+        },
+        {
+          "name": "Save with the Yas Island multi-park pass",
+          "text": "One pass for more than one of Ferrari World, Yas Waterworld, Warner Bros. World and SeaWorld. The best value if you are spending two or more days on Yas.",
+          "price": "from AED 435",
+          "price_checked": "2026-12-17",
+          "best_for": "theme-park fans",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world"
+        },
+        {
+          "name": "Bungee jump at Yas Bay",
+          "text": "A bungee jump over the Yas Bay waterfront, for those who want more than a rollercoaster.",
+          "price": "from AED 299 (one person)",
+          "price_checked": "2026-12-17",
+          "best_for": "adrenaline",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/bungee-at-yas-bay"
+        },
+        {
+          "name": "Drive the Yas Marina Circuit",
+          "text": "Get behind the wheel, or ride as a passenger, on the Formula 1 track that hosts the Abu Dhabi Grand Prix.",
+          "best_for": "car fans",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/yas-marina-circuit-driving-experience-caterham-seven-express"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "heading": "Aquariums, snow and animals",
+      "intro": "Good options for children and for the hottest part of the day.",
+      "items": [
+        {
+          "name": "Walk through The National Aquarium",
+          "text": "One of the region's biggest aquariums, with sharks, rays and thousands of fish from the Gulf and beyond.",
+          "price": "from AED 110 (adult or child 3+)",
+          "price_checked": "2026-12-17",
+          "best_for": "kids",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/the-national-aquarium-abu-dhabi"
+        },
+        {
+          "name": "Play in real snow at Snow Abu Dhabi",
+          "text": "An indoor snow park with rides, slides and snow play: a fun change from the heat.",
+          "price": "from AED 215 (entry, ages 2+)",
+          "price_checked": "2026-12-17",
+          "best_for": "kids, hot days",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/snow-park-abu-dhabi"
+        },
+        {
+          "name": "Feed the giraffes at Emirates Park Zoo",
+          "text": "A friendly zoo outside the city where children can get close to the animals.",
+          "price": "from AED 65 (entry, ages 2+)",
+          "price_checked": "2026-12-17",
+          "best_for": "young kids",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/emirates-park-zoo-tickets"
+        }
+      ]
+    },
+    {
+      "id": "water-nature",
+      "heading": "Beaches, mangroves and the water",
+      "intro": null,
+      "items": [
+        {
+          "name": "Walk the Corniche at sunset",
+          "text": "An 8-kilometre waterfront promenade with cycle paths, parks and a city-view beach. The easiest way to see everyday Abu Dhabi.",
+          "cost": "Free to walk",
+          "best_for": "sunset, everyone"
+        },
+        {
+          "name": "Swim at Saadiyat Public Beach",
+          "text": "A natural white-sand beach with clear water and a calmer feel than the city beaches.",
+          "cost": "Small entry fee",
+          "best_for": "beach"
+        },
+        {
+          "name": "Stroll the Jubail Mangrove Park boardwalk",
+          "text": "Boardwalks through protected mangroves, where you can spot crabs, herons and small fish below.",
+          "price": "from AED 20 (adult)",
+          "price_checked": "2026-12-17",
+          "best_for": "nature, families",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/jubail-mangrove-park-boardwalk-experience"
+        },
+        {
+          "name": "Kayak through the mangroves",
+          "text": "Guided kayak tours through the calm mangrove channels, a short drive from the city centre.",
+          "price": "from AED 155 (adult, 12+)",
+          "price_checked": "2026-12-17",
+          "best_for": "active travellers",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/guided-kayak-tour-in-the-reem-central-park-mangroves"
+        },
+        {
+          "name": "Paddle around the Louvre Abu Dhabi",
+          "text": "A guided kayak tour on the water around the Louvre's floating dome, with views you can't get from inside.",
+          "best_for": "photos, active",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/guided-kayak-tour-at-louvre-abu-dhabi"
+        },
+        {
+          "name": "Take a sightseeing boat along the Corniche",
+          "text": "A one-hour boat tour for skyline views of the Corniche from the water.",
+          "price": "from AED 199 (adult); children 5-12 from AED 99",
+          "price_checked": "2026-12-17",
+          "best_for": "views, couples",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/60-minute-corniche-abu-dhabi-sightseeing-boat-tour"
+        },
+        {
+          "name": "Cruise Yas Island on a dhow",
+          "text": "A sightseeing cruise on a traditional wooden dhow around Yas Island.",
+          "best_for": "couples, evenings",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/yas-island-sightseeing-dhow-cruise-abu-dhabi"
+        }
+      ]
+    },
+    {
+      "id": "tours-day-trips",
+      "heading": "Tours, desert and day trips",
+      "intro": null,
+      "items": [
+        {
+          "name": "See the city on the hop-on hop-off bus",
+          "text": "An open-top bus loop linking the main sights, so you can get off where you like.",
+          "price": "from AED 175 (adult); children 3-11 from AED 150",
+          "price_checked": "2026-12-17",
+          "best_for": "first-timers",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/hop-on-hop-off-tour-of-abu-dhabi"
+        },
+        {
+          "name": "Join an afternoon city tour",
+          "text": "A guided half-day tour of Abu Dhabi's highlights, good if you are short on time and don't want to drive.",
+          "best_for": "short stays",
+          "book": "https://abu-dhabi.platinumlist.net/event-tickets/abu-dhabi-afternoon-city-tour"
+        },
+        {
+          "name": "Watch the sunset at Al Wathba Fossil Dunes",
+          "text": "Surreal, wind-carved sand formations in the desert outside the city. Quiet and great for photos.",
+          "tip": "You need a car or a tour to get there.",
+          "cost": "Free",
+          "best_for": "photos, sunset"
+        },
+        {
+          "name": "Take a day trip to Al Ain",
+          "text": "The UAE's oasis city: forts, palm groves and the drive up Jebel Hafeet mountain, with cooler evenings than the coast.",
+          "best_for": "culture, nature"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are the top things to do in Abu Dhabi for first-timers?",
+      "a": "The Sheikh Zayed Grand Mosque, the Louvre Abu Dhabi, Qasr Al Watan, a day at one of the Yas Island theme parks, and a sunset walk on the Corniche."
+    },
+    {
+      "q": "What can you do in Abu Dhabi for free?",
+      "a": "Visit the Sheikh Zayed Grand Mosque, walk the Corniche, see the Abrahamic Family House (book ahead) and watch the sunset at Al Wathba Fossil Dunes. Under-18s go free at the Louvre, Zayed National Museum, the Natural History Museum and Qasr Al Hosn."
+    },
+    {
+      "q": "What can you do in Abu Dhabi in one day?",
+      "a": "Start at the Sheikh Zayed Grand Mosque in the morning, spend the afternoon at the Louvre Abu Dhabi, and finish with a sunset walk on the Corniche. Skip the theme parks on a day trip: each one needs a full day."
+    },
+    {
+      "q": "What is there to do in Abu Dhabi with kids?",
+      "a": "Ferrari World, Warner Bros. World, SeaWorld and Yas Waterworld on Yas Island, plus The National Aquarium, Snow Abu Dhabi, Emirates Park Zoo and the Natural History Museum, where under-18s go free."
+    },
+    {
+      "q": "How many days do you need in Abu Dhabi?",
+      "a": "Two to three days covers the mosque, the Saadiyat museums and one theme park. With four or more, add a second park and a day trip to Al Ain."
+    },
+    {
+      "q": "What is the best time of year to visit Abu Dhabi?",
+      "a": "November to March, when it is warm rather than hot (around 20-28°C) and outdoor sights, beaches and the desert are at their best."
+    }
+  ],
+  "end_cta": {
+    "title": "Book Abu Dhabi's most popular experiences",
+    "note": "Tickets on Platinumlist. Check dates and prices for your trip.",
+    "links": [
+      {"label": "Louvre Abu Dhabi", "url": "https://abu-dhabi.platinumlist.net/event-tickets/louvre-abu-dhabi"},
+      {"label": "Qasr Al Watan", "url": "https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-watan"},
+      {"label": "Ferrari World", "url": "https://abu-dhabi.platinumlist.net/event-tickets/ferrari-world-abu-dhabi"},
+      {"label": "Yas multi-park pass", "url": "https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world"},
+      {"label": "All Abu Dhabi attractions", "url": "https://abu-dhabi.platinumlist.net/attraction"}
+    ]
+  },
+  "related": [
+    {"url": "abu-dhabi-travel-guide.html", "title": "Abu Dhabi Travel Guide", "blurb": "Where to stay and day-trip itineraries"},
+    {"url": "seaworld-abu-dhabi.html", "title": "SeaWorld Abu Dhabi", "blurb": "Tickets and marine encounters"},
+    {"url": "warner-bros-world-abu-dhabi.html", "title": "Warner Bros. World Abu Dhabi", "blurb": "Rides and visitor guide"},
+    {"url": "things-to-do-in-dubai.html", "title": "Things to Do in Dubai", "blurb": "Our picks for the city next door"},
+    {"url": "dress-code-uae.html", "title": "UAE Dress Code", "blurb": "What to wear at the mosque and in malls"},
+    {"url": "weather-guide-uae.html", "title": "UAE Weather Guide", "blurb": "Best months to visit"}
+  ],
+  "search": {
+    "title": "Things to Do in Abu Dhabi",
+    "description": "The best things to do in Abu Dhabi: Grand Mosque, Louvre, Qasr Al Watan, Yas Island theme parks, mangroves and day trips.",
+    "keywords": "things to do in abu dhabi attractions activities what to do free kids yas island louvre grand mosque ferrari world day trip"
+  }
+}

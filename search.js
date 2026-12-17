@@ -2,6 +2,12 @@
 (function () {
   var SEARCH_INDEX = [
     {
+      url: 'things-to-do-in-abu-dhabi.html',
+      title: 'Things to Do in Abu Dhabi',
+      description: 'The best things to do in Abu Dhabi: Grand Mosque, Louvre, Qasr Al Watan, Yas Island theme parks, mangroves and day trips.',
+      keywords: 'things to do in abu dhabi attractions activities what to do free kids yas island louvre grand mosque ferrari world day trip'
+    },
+    {
       url: 'things-to-do-in-dubai.html',
       title: 'Things to Do in Dubai',
       description: 'The best things to do in Dubai: icons, old Dubai, desert, theme parks, beaches, free things and day trips.',

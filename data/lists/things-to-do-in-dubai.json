@@ -11,24 +11,61 @@
   "updated": "2026-12-13",
   "cta_top": "Browse Dubai attraction tickets",
   "top_cta_url": "https://dubai.platinumlist.net/attraction",
-
   "answer_heading": "What should you not miss in Dubai?",
   "answer": [
     "For a first visit, the essentials are: <strong>Burj Khalifa at sunset</strong>, the <strong>Dubai Fountain show</strong> (free), a <strong>desert safari</strong>, an <strong>abra ride across the Creek to the souks</strong>, and a night at <strong>Global Village</strong> in winter (October to May).",
     "Below are our picks, grouped so you can plan by day. Free options are marked, prices are only shown where we have checked them, and attractions that need booking link to tickets."
   ],
-
   "sections": [
     {
       "id": "icons",
       "heading": "Icons and city views",
       "items": [
-        {"name": "Go up the Burj Khalifa", "text": "The world's tallest building, with observation decks on Levels 124/125, 148 and a VIP lounge above. The view over Downtown and the Fountain is the classic Dubai moment.", "tip": "Book a slot about 45 minutes before sunset to see day, dusk and night in one visit.", "price": "from AED 161 (Level 124/125, adult)", "price_checked": "2026-12-03", "best_for": "first-timers", "guide": "burj-khalifa-tickets.html", "book": "https://dubai.platinumlist.net/event-tickets/at-the-top"},
-        {"name": "Watch the Dubai Fountain show", "text": "Water jets choreographed to music on the lake below the Burj Khalifa. Evening shows run every 30 minutes, and you can watch from the promenade outside Dubai Mall.", "tip": "The bridge between Dubai Mall and Souk Al Bahar gets the best angle, so arrive a few minutes early.", "cost": "Free", "best_for": "everyone, evenings"},
-        {"name": "Cross the Dubai Frame sky bridge", "text": "A 150-metre gold frame in Zabeel Park, with a glass-floored bridge looking over old Dubai on one side and the modern skyline on the other.", "price": "from AED 52.50 (adult)", "price_checked": "2026-12-03", "best_for": "views on a budget", "guide": "dubai-frame-tickets.html", "book": "https://dubai.platinumlist.net/event-tickets/dubai-frame"},
-        {"name": "See the Palm from The View at the Palm", "text": "An observation deck high in The Palm Tower, and the best place to see the famous palm-tree shape of Palm Jumeirah from above.", "tip": "Go in the late afternoon, when the light picks out the fronds of the Palm.", "best_for": "photos", "book": "https://dubai.platinumlist.net/event-tickets/the-view-at-the-palm"},
-        {"name": "Do the Sky Views Edge Walk", "text": "A harnessed walk around the outside ledge of Address Sky View, high above Downtown. For confident thrill-seekers only.", "best_for": "adrenaline", "book": "https://dubai.platinumlist.net/event-tickets/sky-views-edge-walk"},
-        {"name": "Take a tour inside the Burj Al Arab", "text": "A guided tour inside the sail-shaped hotel, for those who want to see the famous gold interiors without booking a room.", "best_for": "luxury fans", "book": "https://dubai.platinumlist.net/event-tickets/inside-burj-al-arab-tour-experience"}
+        {
+          "name": "Go up the Burj Khalifa",
+          "text": "The world's tallest building, with observation decks on Levels 124/125, 148 and a VIP lounge above. The view over Downtown and the Fountain is the classic Dubai moment.",
+          "tip": "Book a slot about 45 minutes before sunset to see day, dusk and night in one visit.",
+          "price": "from AED 161 (Level 124/125, adult)",
+          "price_checked": "2026-12-03",
+          "best_for": "first-timers",
+          "guide": "burj-khalifa-tickets.html",
+          "book": "https://dubai.platinumlist.net/event-tickets/at-the-top"
+        },
+        {
+          "name": "Watch the Dubai Fountain show",
+          "text": "Water jets choreographed to music on the lake below the Burj Khalifa. Evening shows run every 30 minutes, and you can watch from the promenade outside Dubai Mall.",
+          "tip": "The bridge between Dubai Mall and Souk Al Bahar gets the best angle, so arrive a few minutes early.",
+          "cost": "Free",
+          "best_for": "everyone, evenings"
+        },
+        {
+          "name": "Cross the Dubai Frame sky bridge",
+          "text": "A 150-metre gold frame in Zabeel Park, with a glass-floored bridge looking over old Dubai on one side and the modern skyline on the other.",
+          "price": "from AED 52.50 (adult)",
+          "price_checked": "2026-12-03",
+          "best_for": "views on a budget",
+          "guide": "dubai-frame-tickets.html",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-frame"
+        },
+        {
+          "name": "See the Palm from The View at the Palm",
+          "text": "An observation deck high in The Palm Tower, and the best place to see the famous palm-tree shape of Palm Jumeirah from above.",
+          "tip": "Go in the late afternoon, when the light picks out the fronds of the Palm.",
+          "best_for": "photos",
+          "book": "https://dubai.platinumlist.net/event-tickets/the-view-at-the-palm"
+        },
+        {
+          "name": "Do the Sky Views Edge Walk",
+          "text": "A harnessed walk around the outside ledge of Address Sky View, high above Downtown. For confident thrill-seekers only.",
+          "best_for": "adrenaline",
+          "book": "https://dubai.platinumlist.net/event-tickets/sky-views-edge-walk"
+        },
+        {
+          "name": "Take a tour inside the Burj Al Arab",
+          "text": "A guided tour inside the sail-shaped hotel, for those who want to see the famous gold interiors without booking a room.",
+          "best_for": "luxury fans",
+          "book": "https://dubai.platinumlist.net/event-tickets/inside-burj-al-arab-tour-experience"
+        }
       ]
     },
     {
@@ -36,13 +73,51 @@
       "heading": "Old Dubai and culture",
       "intro": "Plan these together on one morning: Al Fahidi, the abra and the souks are all within walking distance of each other.",
       "items": [
-        {"name": "Wander Al Fahidi Historical District", "text": "Restored wind-tower houses, narrow lanes, small museums, galleries and cafes on the Bur Dubai side of the Creek.", "tip": "Go early in the morning or late in the afternoon. The lanes have little shade at midday.", "cost": "Free to walk around", "best_for": "culture, photos"},
-        {"name": "Ride an abra across Dubai Creek", "text": "The traditional wooden water taxis have carried people between Bur Dubai and Deira for generations. The crossing takes a few minutes.", "cost": "A dirham or two, cash", "best_for": "everyone"},
-        {"name": "Browse the Gold and Spice Souks", "text": "Deira's markets, right where the abra drops you: piles of spices, frankincense and dried fruit, and lanes of gold shops.", "tip": "Haggling is expected in the spice souk, but gold is priced by weight, so negotiate on the making charge.", "cost": "Free to browse", "best_for": "shopping, atmosphere"},
-        {"name": "Visit Al Shindagha Museum", "text": "A museum on the Creek telling the story of Dubai's growth from a fishing and pearling settlement into the city it is today.", "best_for": "history", "book": "https://dubai.platinumlist.net/event-tickets/al-shindagha-museum-entry-ticket"},
-        {"name": "Join a Jumeirah Mosque tour", "text": "Guided tours for non-Muslims are one of the best ways to learn about Islam and Emirati culture, with time for questions.", "tip": "Modest dress is required. Abayas and scarves are provided free.", "cost": "Small fee for the guided tour", "best_for": "culture"},
-        {"name": "Learn the UAE's story at Etihad Museum", "text": "A modern museum on the site where the UAE's union was signed in 1971. It is well designed, air-conditioned and good on a hot afternoon.", "cost": "Small entry fee", "best_for": "history"},
-        {"name": "Explore Alserkal Avenue", "text": "A collection of galleries, independent cafes and creative spaces in warehouses in Al Quoz. It feels nothing like the malls.", "cost": "Free to walk around", "best_for": "art, coffee"}
+        {
+          "name": "Wander Al Fahidi Historical District",
+          "text": "Restored wind-tower houses, narrow lanes, small museums, galleries and cafes on the Bur Dubai side of the Creek.",
+          "tip": "Go early in the morning or late in the afternoon. The lanes have little shade at midday.",
+          "cost": "Free to walk around",
+          "best_for": "culture, photos"
+        },
+        {
+          "name": "Ride an abra across Dubai Creek",
+          "text": "The traditional wooden water taxis have carried people between Bur Dubai and Deira for generations. The crossing takes a few minutes.",
+          "cost": "A dirham or two, cash",
+          "best_for": "everyone"
+        },
+        {
+          "name": "Browse the Gold and Spice Souks",
+          "text": "Deira's markets, right where the abra drops you: piles of spices, frankincense and dried fruit, and lanes of gold shops.",
+          "tip": "Haggling is expected in the spice souk, but gold is priced by weight, so negotiate on the making charge.",
+          "cost": "Free to browse",
+          "best_for": "shopping, atmosphere"
+        },
+        {
+          "name": "Visit Al Shindagha Museum",
+          "text": "A museum on the Creek telling the story of Dubai's growth from a fishing and pearling settlement into the city it is today.",
+          "best_for": "history",
+          "book": "https://dubai.platinumlist.net/event-tickets/al-shindagha-museum-entry-ticket"
+        },
+        {
+          "name": "Join a Jumeirah Mosque tour",
+          "text": "Guided tours for non-Muslims are one of the best ways to learn about Islam and Emirati culture, with time for questions.",
+          "tip": "Modest dress is required. Abayas and scarves are provided free.",
+          "cost": "Small fee for the guided tour",
+          "best_for": "culture"
+        },
+        {
+          "name": "Learn the UAE's story at Etihad Museum",
+          "text": "A modern museum on the site where the UAE's union was signed in 1971. It is well designed, air-conditioned and good on a hot afternoon.",
+          "cost": "Small entry fee",
+          "best_for": "history"
+        },
+        {
+          "name": "Explore Alserkal Avenue",
+          "text": "A collection of galleries, independent cafes and creative spaces in warehouses in Al Quoz. It feels nothing like the malls.",
+          "cost": "Free to walk around",
+          "best_for": "art, coffee"
+        }
       ]
     },
     {
@@ -50,89 +125,282 @@
       "heading": "Desert and winter-season favourites",
       "intro": "Several of these only open in the cooler months, roughly October to May, which is why winter is the best time to visit Dubai.",
       "items": [
-        {"name": "Go on a desert safari", "text": "Dune bashing in a 4x4, sandboarding, a camel ride and, on evening tours, dinner and shows at a desert camp. Choose morning, evening or overnight.", "price": "from AED 99 (evening safari with BBQ dinner)", "price_checked": "2026-12-03", "best_for": "first-timers", "guide": "desert-safari-dubai.html", "book": "https://dubai.platinumlist.net/attraction/desertsafaris", "book_label": "Compare safaris"},
-        {"name": "Spend an evening at Global Village", "text": "A huge seasonal park with country pavilions, hundreds of food stalls, rides and shows. Season 31 runs until May 2027.", "tip": "Tuesday is for ladies, families and couples only.", "price": "from AED 25 (Sunday-Thursday entry)", "price_checked": "2026-12-13", "best_for": "food, families", "guide": "global-village-tickets.html", "book": "https://dubai.platinumlist.net/event-tickets/global-village"},
-        {"name": "Walk through Dubai Miracle Garden", "text": "Millions of flowers shaped into hearts, castles and a full-size Emirates A380. It is very photogenic and only open in the cooler months.", "price": "from AED 105 (skip-the-line entry)", "price_checked": "2026-12-03", "best_for": "photos", "guide": "dubai-miracle-garden-tickets.html", "book": "https://dubai.platinumlist.net/event-tickets/dubai-miracle-garden"},
-        {"name": "Visit Dubai Butterfly Garden", "text": "Domes full of butterflies, right next to Miracle Garden, so it is easy to combine the two in one visit.", "best_for": "kids", "book": "https://dubai.platinumlist.net/event-tickets/butterfly-garden"},
-        {"name": "Picnic at Al Qudra Lakes", "text": "Lakes in the middle of the desert, with birdlife, a long cycling track and sunset picnics. It feels a world away from the city.", "tip": "You need a car, and you should bring everything with you: there are almost no facilities.", "cost": "Free", "best_for": "nature, sunset"}
+        {
+          "name": "Go on a desert safari",
+          "text": "Dune bashing in a 4x4, sandboarding, a camel ride and, on evening tours, dinner and shows at a desert camp. Choose morning, evening or overnight.",
+          "price": "from AED 99 (evening safari with BBQ dinner)",
+          "price_checked": "2026-12-03",
+          "best_for": "first-timers",
+          "guide": "desert-safari-dubai.html",
+          "book": "https://dubai.platinumlist.net/attraction/desertsafaris",
+          "book_label": "Compare safaris"
+        },
+        {
+          "name": "Spend an evening at Global Village",
+          "text": "A huge seasonal park with country pavilions, hundreds of food stalls, rides and shows. Season 31 runs until May 2027.",
+          "tip": "Tuesday is for ladies, families and couples only.",
+          "price": "from AED 25 (Sunday-Thursday entry)",
+          "price_checked": "2026-12-13",
+          "best_for": "food, families",
+          "guide": "global-village-tickets.html",
+          "book": "https://dubai.platinumlist.net/event-tickets/global-village"
+        },
+        {
+          "name": "Walk through Dubai Miracle Garden",
+          "text": "Millions of flowers shaped into hearts, castles and a full-size Emirates A380. It is very photogenic and only open in the cooler months.",
+          "price": "from AED 105 (skip-the-line entry)",
+          "price_checked": "2026-12-03",
+          "best_for": "photos",
+          "guide": "dubai-miracle-garden-tickets.html",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-miracle-garden"
+        },
+        {
+          "name": "Visit Dubai Butterfly Garden",
+          "text": "Domes full of butterflies, right next to Miracle Garden, so it is easy to combine the two in one visit.",
+          "best_for": "kids",
+          "book": "https://dubai.platinumlist.net/event-tickets/butterfly-garden"
+        },
+        {
+          "name": "Picnic at Al Qudra Lakes",
+          "text": "Lakes in the middle of the desert, with birdlife, a long cycling track and sunset picnics. It feels a world away from the city.",
+          "tip": "You need a car, and you should bring everything with you: there are almost no facilities.",
+          "cost": "Free",
+          "best_for": "nature, sunset"
+        }
       ]
     },
     {
       "id": "theme-parks",
       "heading": "Theme parks and water parks",
       "items": [
-        {"name": "Hit the slides at Aquaventure", "text": "The big waterpark at Atlantis The Palm, with record-breaking slides, a lazy river and its own beach.", "best_for": "families, thrill-seekers", "book": "https://dubai.platinumlist.net/event-tickets/aquaventure-atlantis"},
-        {"name": "Spend a day at Wild Wadi", "text": "A classic waterpark next to the Burj Al Arab, smaller and easier to manage than Aquaventure.", "best_for": "families", "book": "https://dubai.platinumlist.net/event-tickets/wild-wadi-waterpark"},
-        {"name": "Ride indoors at IMG Worlds of Adventure", "text": "A giant indoor theme park with Marvel and Cartoon Network zones and a dinosaur area. Fully air-conditioned, so it works in any season.", "best_for": "teens, hot days", "book": "https://dubai.platinumlist.net/event-tickets/img-worlds-of-adventure"},
-        {"name": "Take the kids to Legoland Dubai", "text": "A theme park built for younger children, with gentle rides and huge Lego models of world landmarks, at Dubai Parks and Resorts.", "best_for": "kids", "book": "https://dubai.platinumlist.net/event-tickets/legoland-theme-park-dubai"},
-        {"name": "Visit Dubai Parks and Resorts", "text": "A cluster of parks on the road to Abu Dhabi, including Motiongate and Real Madrid World. Multi-park tickets save money if you are doing more than one.", "best_for": "families", "book": "https://dubai.platinumlist.net/event-tickets/dubai-parks-and-resorts"},
-        {"name": "Ski indoors at Ski Dubai", "text": "Real snow inside Mall of the Emirates: skiing, snowboarding, a snow park for kids and penguin encounters.", "best_for": "novelty, kids", "book": "https://dubai.platinumlist.net/event-tickets/ski-dubai"}
+        {
+          "name": "Hit the slides at Aquaventure",
+          "text": "The big waterpark at Atlantis The Palm, with record-breaking slides, a lazy river and its own beach.",
+          "best_for": "families, thrill-seekers",
+          "book": "https://dubai.platinumlist.net/event-tickets/aquaventure-atlantis"
+        },
+        {
+          "name": "Spend a day at Wild Wadi",
+          "text": "A classic waterpark next to the Burj Al Arab, smaller and easier to manage than Aquaventure.",
+          "best_for": "families",
+          "book": "https://dubai.platinumlist.net/event-tickets/wild-wadi-waterpark"
+        },
+        {
+          "name": "Ride indoors at IMG Worlds of Adventure",
+          "text": "A giant indoor theme park with Marvel and Cartoon Network zones and a dinosaur area. Fully air-conditioned, so it works in any season.",
+          "best_for": "teens, hot days",
+          "book": "https://dubai.platinumlist.net/event-tickets/img-worlds-of-adventure"
+        },
+        {
+          "name": "Take the kids to Legoland Dubai",
+          "text": "A theme park built for younger children, with gentle rides and huge Lego models of world landmarks, at Dubai Parks and Resorts.",
+          "best_for": "kids",
+          "book": "https://dubai.platinumlist.net/event-tickets/legoland-theme-park-dubai"
+        },
+        {
+          "name": "Visit Dubai Parks and Resorts",
+          "text": "A cluster of parks on the road to Abu Dhabi, including Motiongate and Real Madrid World. Multi-park tickets save money if you are doing more than one.",
+          "best_for": "families",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-parks-and-resorts"
+        },
+        {
+          "name": "Ski indoors at Ski Dubai",
+          "text": "Real snow inside Mall of the Emirates: skiing, snowboarding, a snow park for kids and penguin encounters.",
+          "best_for": "novelty, kids",
+          "book": "https://dubai.platinumlist.net/event-tickets/ski-dubai"
+        }
       ]
     },
     {
       "id": "animals",
       "heading": "Aquariums, animals and nature",
       "items": [
-        {"name": "See sharks at Dubai Aquarium", "text": "The huge tank inside Dubai Mall is free to look at from the mall. Paid tickets add the tunnel and the Underwater Zoo upstairs.", "best_for": "kids", "book": "https://dubai.platinumlist.net/event-tickets/dubai-aquarium-underwater-zoo-penguin-cove-nursery-experience"},
-        {"name": "Explore The Lost Chambers Aquarium", "text": "An aquarium at Atlantis The Palm, themed as the ruins of a lost city, with thousands of marine animals.", "best_for": "families", "book": "https://dubai.platinumlist.net/event-tickets/lost-chambers-aquarium"},
-        {"name": "Walk through The Green Planet", "text": "An indoor tropical rainforest in City Walk, with birds, sloths and reptiles over several levels.", "best_for": "kids, hot days", "book": "https://dubai.platinumlist.net/event-tickets/the-green-planet-dubai"},
-        {"name": "Visit Dubai Safari Park", "text": "A large wildlife park with African, Asian and Arabian zones and a safari drive through the animal areas.", "best_for": "families", "book": "https://dubai.platinumlist.net/event-tickets/dubai-safari-park"},
-        {"name": "Meet the crocs at Dubai Crocodile Park", "text": "Nile crocodiles in natural-style habitats, with feeding sessions and an interactive museum.", "best_for": "kids", "book": "https://dubai.platinumlist.net/event-tickets/dubai-crocodile-park"}
+        {
+          "name": "See sharks at Dubai Aquarium",
+          "text": "The huge tank inside Dubai Mall is free to look at from the mall. Paid tickets add the tunnel and the Underwater Zoo upstairs.",
+          "best_for": "kids",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-aquarium-underwater-zoo-penguin-cove-nursery-experience"
+        },
+        {
+          "name": "Explore The Lost Chambers Aquarium",
+          "text": "An aquarium at Atlantis The Palm, themed as the ruins of a lost city, with thousands of marine animals.",
+          "best_for": "families",
+          "book": "https://dubai.platinumlist.net/event-tickets/lost-chambers-aquarium"
+        },
+        {
+          "name": "Walk through The Green Planet",
+          "text": "An indoor tropical rainforest in City Walk, with birds, sloths and reptiles over several levels.",
+          "best_for": "kids, hot days",
+          "book": "https://dubai.platinumlist.net/event-tickets/the-green-planet-dubai"
+        },
+        {
+          "name": "Visit Dubai Safari Park",
+          "text": "A large wildlife park with African, Asian and Arabian zones and a safari drive through the animal areas.",
+          "best_for": "families",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-safari-park"
+        },
+        {
+          "name": "Meet the crocs at Dubai Crocodile Park",
+          "text": "Nile crocodiles in natural-style habitats, with feeding sessions and an interactive museum.",
+          "best_for": "kids",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-crocodile-park"
+        }
       ]
     },
     {
       "id": "water-beaches",
       "heading": "On the water and at the beach",
       "items": [
-        {"name": "Have dinner on a dhow cruise on the Creek", "text": "A traditional wooden dhow lit up at night, with a buffet dinner and the old city drifting by.", "best_for": "couples, evenings", "book": "https://dubai.platinumlist.net/event-tickets/dubai-creek-luxury-dinner-dhow-cruise"},
-        {"name": "Cruise Dubai Marina at night", "text": "Dinner cruises through the skyscraper canyon of Dubai Marina, lit up at night.", "best_for": "couples, groups", "book": "https://dubai.platinumlist.net/event-tickets/dubai-marina-dinner-cruise-with-international-buffet"},
-        {"name": "Kayak or paddleboard by the Palm", "text": "Paddle the calm water around Palm Jumeirah with Atlantis and the skyline as your backdrop.", "best_for": "active travellers", "book": "https://dubai.platinumlist.net/event-tickets/kayak-in-dubai-the-palm"},
-        {"name": "Ride a jet ski past the Burj Al Arab", "text": "Guided jet-ski tours that take you along the coast for photos of the Burj Al Arab and the Dubai skyline from the sea.", "best_for": "thrill-seekers", "book": "https://dubai.platinumlist.net/attraction/water-sports/jet-ski"},
-        {"name": "Spend an afternoon at JBR Beach and The Walk", "text": "A wide public beach in front of the Marina towers, with cafes, shops and a promenade behind it. Lively in the evening.", "cost": "Free beach access", "best_for": "beach, evenings"},
-        {"name": "Watch the sunset at Kite Beach", "text": "A long public beach in Umm Suqeim, with Burj Al Arab views, a running track, food trucks and plenty of kitesurfers.", "cost": "Free", "best_for": "sunset, active"}
+        {
+          "name": "Have dinner on a dhow cruise on the Creek",
+          "text": "A traditional wooden dhow lit up at night, with a buffet dinner and the old city drifting by.",
+          "best_for": "couples, evenings",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-creek-luxury-dinner-dhow-cruise"
+        },
+        {
+          "name": "Cruise Dubai Marina at night",
+          "text": "Dinner cruises through the skyscraper canyon of Dubai Marina, lit up at night.",
+          "best_for": "couples, groups",
+          "book": "https://dubai.platinumlist.net/event-tickets/dubai-marina-dinner-cruise-with-international-buffet"
+        },
+        {
+          "name": "Kayak or paddleboard by the Palm",
+          "text": "Paddle the calm water around Palm Jumeirah with Atlantis and the skyline as your backdrop.",
+          "best_for": "active travellers",
+          "book": "https://dubai.platinumlist.net/event-tickets/kayak-in-dubai-the-palm"
+        },
+        {
+          "name": "Ride a jet ski past the Burj Al Arab",
+          "text": "Guided jet-ski tours that take you along the coast for photos of the Burj Al Arab and the Dubai skyline from the sea.",
+          "best_for": "thrill-seekers",
+          "book": "https://dubai.platinumlist.net/attraction/water-sports/jet-ski"
+        },
+        {
+          "name": "Spend an afternoon at JBR Beach and The Walk",
+          "text": "A wide public beach in front of the Marina towers, with cafes, shops and a promenade behind it. Lively in the evening.",
+          "cost": "Free beach access",
+          "best_for": "beach, evenings"
+        },
+        {
+          "name": "Watch the sunset at Kite Beach",
+          "text": "A long public beach in Umm Suqeim, with Burj Al Arab views, a running track, food trucks and plenty of kitesurfers.",
+          "cost": "Free",
+          "best_for": "sunset, active"
+        }
       ]
     },
     {
       "id": "adventure-day-trips",
       "heading": "Big adventures and day trips",
       "items": [
-        {"name": "Skydive over the Palm", "text": "Tandem skydives over Palm Jumeirah are some of the most famous jumps in the world. Book ahead in season.", "best_for": "bucket list", "book": "https://dubai.platinumlist.net/attraction/skydive-dubai"},
-        {"name": "Take a day trip to Abu Dhabi", "text": "A full-day tour from Dubai to the capital, taking in the Qasr Al Watan presidential palace and the Louvre Abu Dhabi.", "best_for": "culture", "book": "https://dubai.platinumlist.net/event-tickets/from-dubai-abu-dhabi-full-day-tour-with-qasr-al-watan-louvre-museum"},
-        {"name": "Cruise the fjords of Musandam", "text": "A day trip across the border to Oman's Musandam peninsula, with dramatic mountains dropping into the sea, boat trips and lunch.", "tip": "You cross into Oman, so bring your passport and check the visa rules for your nationality.", "best_for": "nature", "book": "https://dubai.platinumlist.net/event-tickets/mussandam-coastal-safari-tour-with-lunch-from-dubai"}
+        {
+          "name": "Skydive over the Palm",
+          "text": "Tandem skydives over Palm Jumeirah are some of the most famous jumps in the world. Book ahead in season.",
+          "best_for": "bucket list",
+          "book": "https://dubai.platinumlist.net/attraction/skydive-dubai"
+        },
+        {
+          "name": "Take a day trip to Abu Dhabi",
+          "text": "A full-day tour from Dubai to the capital, taking in the Qasr Al Watan presidential palace and the Louvre Abu Dhabi.",
+          "best_for": "culture",
+          "book": "https://dubai.platinumlist.net/event-tickets/from-dubai-abu-dhabi-full-day-tour-with-qasr-al-watan-louvre-museum"
+        },
+        {
+          "name": "Cruise the fjords of Musandam",
+          "text": "A day trip across the border to Oman's Musandam peninsula, with dramatic mountains dropping into the sea, boat trips and lunch.",
+          "tip": "You cross into Oman, so bring your passport and check the visa rules for your nationality.",
+          "best_for": "nature",
+          "book": "https://dubai.platinumlist.net/event-tickets/mussandam-coastal-safari-tour-with-lunch-from-dubai"
+        }
       ]
     }
   ],
-
   "faq_heading": "Things to do in Dubai: FAQ",
   "faq": [
-    {"q": "What are the top things to do in Dubai for first-timers?", "a": "Burj Khalifa at sunset, the Dubai Fountain show, a desert safari, an abra ride across the Creek to the Gold and Spice Souks, and, from October to May, an evening at Global Village."},
-    {"q": "What can you do in Dubai for free?", "a": "Watch the Dubai Fountain, walk Al Fahidi Historical District, browse the Gold and Spice Souks, see the big tank at Dubai Aquarium from inside Dubai Mall, and go to public beaches such as JBR and Kite Beach. The abra across the Creek costs only a dirham or two."},
-    {"q": "How many days do you need in Dubai?", "a": "Three to four days covers the highlights: one day Downtown (Burj Khalifa, Dubai Mall, Fountain), one in old Dubai, one for a desert safari, and one for the beach or a theme park. Add more days for Abu Dhabi or Musandam."},
-    {"q": "What is there to do in Dubai with kids?", "a": "Legoland, IMG Worlds of Adventure, Aquaventure, Ski Dubai, Dubai Aquarium, The Green Planet, Dubai Safari Park and Global Village are all very family-friendly."},
-    {"q": "What is the best time of year to visit Dubai?", "a": "November to March, when the weather is warm rather than hot and seasonal attractions such as Global Village, Miracle Garden and outdoor desert camps are open."},
-    {"q": "What can you do in Dubai at night?", "a": "Watch the Fountain shows, take a dhow or Marina dinner cruise, go on an evening desert safari, visit Global Village (open until midnight or later), or walk The Walk at JBR."}
+    {
+      "q": "What are the top things to do in Dubai for first-timers?",
+      "a": "Burj Khalifa at sunset, the Dubai Fountain show, a desert safari, an abra ride across the Creek to the Gold and Spice Souks, and, from October to May, an evening at Global Village."
+    },
+    {
+      "q": "What can you do in Dubai for free?",
+      "a": "Watch the Dubai Fountain, walk Al Fahidi Historical District, browse the Gold and Spice Souks, see the big tank at Dubai Aquarium from inside Dubai Mall, and go to public beaches such as JBR and Kite Beach. The abra across the Creek costs only a dirham or two."
+    },
+    {
+      "q": "How many days do you need in Dubai?",
+      "a": "Three to four days covers the highlights: one day Downtown (Burj Khalifa, Dubai Mall, Fountain), one in old Dubai, one for a desert safari, and one for the beach or a theme park. Add more days for Abu Dhabi or Musandam."
+    },
+    {
+      "q": "What is there to do in Dubai with kids?",
+      "a": "Legoland, IMG Worlds of Adventure, Aquaventure, Ski Dubai, Dubai Aquarium, The Green Planet, Dubai Safari Park and Global Village are all very family-friendly."
+    },
+    {
+      "q": "What is the best time of year to visit Dubai?",
+      "a": "November to March, when the weather is warm rather than hot and seasonal attractions such as Global Village, Miracle Garden and outdoor desert camps are open."
+    },
+    {
+      "q": "What can you do in Dubai at night?",
+      "a": "Watch the Fountain shows, take a dhow or Marina dinner cruise, go on an evening desert safari, visit Global Village (open until midnight or later), or walk The Walk at JBR."
+    }
   ],
-
   "end_cta": {
     "title": "Book Dubai's most popular experiences",
     "note": "Tickets on Platinumlist. Check dates and prices for your trip.",
     "links": [
-      {"label": "Burj Khalifa", "url": "https://dubai.platinumlist.net/event-tickets/at-the-top"},
-      {"label": "Desert safaris", "url": "https://dubai.platinumlist.net/attraction/desertsafaris"},
-      {"label": "Global Village", "url": "https://dubai.platinumlist.net/event-tickets/global-village"},
-      {"label": "All Dubai attractions", "url": "https://dubai.platinumlist.net/attraction"}
+      {
+        "label": "Burj Khalifa",
+        "url": "https://dubai.platinumlist.net/event-tickets/at-the-top"
+      },
+      {
+        "label": "Desert safaris",
+        "url": "https://dubai.platinumlist.net/attraction/desertsafaris"
+      },
+      {
+        "label": "Global Village",
+        "url": "https://dubai.platinumlist.net/event-tickets/global-village"
+      },
+      {
+        "label": "All Dubai attractions",
+        "url": "https://dubai.platinumlist.net/attraction"
+      }
     ]
   },
-
   "related": [
-    {"url": "dubai-travel-guide.html", "title": "Dubai Travel Guide", "blurb": "Where to stay and a 3-day itinerary"},
-    {"url": "burj-khalifa-tickets.html", "title": "Burj Khalifa Tickets", "blurb": "Level 124/125 vs 148: prices and best time"},
-    {"url": "desert-safari-dubai.html", "title": "Desert Safari Dubai", "blurb": "Morning vs evening vs overnight"},
-    {"url": "global-village-tickets.html", "title": "Global Village Tickets", "blurb": "Season 31 prices, hours and free entry"},
-    {"url": "weather-guide-uae.html", "title": "UAE Weather Guide", "blurb": "Best months to visit"},
-    {"url": "transportation-guide-uae.html", "title": "Getting Around Dubai", "blurb": "Metro, taxis and Nol cards"}
+    {
+      "url": "dubai-travel-guide.html",
+      "title": "Dubai Travel Guide",
+      "blurb": "Where to stay and a 3-day itinerary"
+    },
+    {
+      "url": "things-to-do-in-abu-dhabi.html",
+      "title": "Things to Do in Abu Dhabi",
+      "blurb": "Grand Mosque, Louvre and Yas Island"
+    },
+    {
+      "url": "burj-khalifa-tickets.html",
+      "title": "Burj Khalifa Tickets",
+      "blurb": "Level 124/125 vs 148: prices and best time"
+    },
+    {
+      "url": "desert-safari-dubai.html",
+      "title": "Desert Safari Dubai",
+      "blurb": "Morning vs evening vs overnight"
+    },
+    {
+      "url": "global-village-tickets.html",
+      "title": "Global Village Tickets",
+      "blurb": "Season 31 prices, hours and free entry"
+    },
+    {
+      "url": "weather-guide-uae.html",
+      "title": "UAE Weather Guide",
+      "blurb": "Best months to visit"
+    },
+    {
+      "url": "transportation-guide-uae.html",
+      "title": "Getting Around Dubai",
+      "blurb": "Metro, taxis and Nol cards"
+    }
   ],
-
   "search": {
     "title": "Things to Do in Dubai",
     "description": "The best things to do in Dubai: icons, old Dubai, desert, theme parks, beaches, free things and day trips.",
